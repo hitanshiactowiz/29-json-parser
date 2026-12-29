@@ -1,0 +1,2168 @@
+{
+    "data": {
+        "statusMessage": "",
+        "pageOffset": null,
+        "cards": [
+            {
+                "card": {
+                    "card": {
+                        "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.GridWidget",
+                        "header": null,
+                        "layout": {
+                            "rows": 1,
+                            "columns": 1,
+                            "horizontalScrollEnabled": false,
+                            "shouldSnap": false,
+                            "itemSpacing": 0,
+                            "lineSpacing": 0,
+                            "widgetPadding": null,
+                            "containerStyle": {
+                                "containerPadding": {
+                                    "left": 12,
+                                    "top": 0,
+                                    "right": 12,
+                                    "bottom": 18
+                                },
+                                "containerCornerRadius": null,
+                                "containerColor": "",
+                                "containerSeparatorConfig": null,
+                                "containerBackgroundGradient": null,
+                                "elevation": "ELEVATION_LEVEL_INVALID"
+                            },
+                            "viewPort": 0,
+                            "scrollBar": null,
+                            "autoScrollConfig": null,
+                            "separatorConfig": null,
+                            "backgroundColor": "",
+                            "widgetBorderStyle": null,
+                            "widgetTheme": null,
+                            "ordering": "ORDERING_INVALID",
+                            "dotScrollBar": null,
+                            "displayStyle": "",
+                            "backgroundAssetId": "",
+                            "pageScrollBar": null,
+                            "scrollAnimationType": "SCROLL_ANIMATION_TYPE_INVALID",
+                            "foregroundAsset": null,
+                            "isInfiniteScroll": false,
+                            "backgroundInfo": null,
+                            "gyroConfig": null,
+                            "customStyle": null,
+                            "arrowEnabled": false,
+                            "edgeToEdgeScroll": false
+                        },
+                        "id": "",
+                        "gridElements": {
+                            "infoWithStyle": {
+                                "@type": "type.googleapis.com/swiggy.im.v1.ItemCollectionCard",
+                                "viewType": "VIEW_TYPE_FULL_WIDTH",
+                                "items": [
+                                    {
+                                        "displayName": "Patanjali Dalia",
+                                        "brand": "Patanjali",
+                                        "inStock": true,
+                                        "isAvail": true,
+                                        "variations": [
+                                            {
+                                                "skuId": "WUX385AAA7",
+                                                "spinId": "X7GW6AU1IR",
+                                                "quantityDescription": "500 g",
+                                                "displayName": "Patanjali Dalia",
+                                                "brandName": "Patanjali",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/CIW/2026/9/16/c40c6572-dc0c-4648-b71e-4a38e012e64e_84491_1.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/9/16/e283b07c-12ae-43d8-9b9e-5b83fd40579e_84491_2.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/9/16/baca117b-e51e-4272-91b5-77e4a2c67aa0_84491_3.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/9/16/ae025dcd-a0b8-42d2-950b-83a593ee2dc4_84491_4.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/9/16/7b734c17-5f2f-46af-bb7d-6d49c8afcf13_84491_5.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/9/16/8996b64b-c68c-4371-b427-8e3eea63bf36_84491_6.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/9/16/42692069-fb94-4c07-907e-85c9e9bfe764_84491_7.png"
+                                                ],
+                                                "listingVariant": true,
+                                                "superSaver": false,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "35",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "35",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "0",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": []
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Whole Grains and Cereals",
+                                                "dimensions": {
+                                                    "lengthInCm": 21,
+                                                    "widthInCm": 15,
+                                                    "heightInCm": 4,
+                                                    "volumeInCc": 1260
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 6,
+                                                    "quantityLimitBreachedMessage": "Only 6 unit(s) of this item can be added per order."
+                                                },
+                                                "inventory": {
+                                                    "inStock": true,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 500,
+                                                "volumetricWeight": 0,
+                                                "subCategoryType": "Daliya",
+                                                "secondaryQuantityDescription": "",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "Wholesome Daliya, Nutritious Grain.",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/9/16/c40c6572-dc0c-4648-b71e-4a38e012e64e_84491_1.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/9/16/e283b07c-12ae-43d8-9b9e-5b83fd40579e_84491_2.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/9/16/baca117b-e51e-4272-91b5-77e4a2c67aa0_84491_3.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/9/16/ae025dcd-a0b8-42d2-950b-83a593ee2dc4_84491_4.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/9/16/7b734c17-5f2f-46af-bb7d-6d49c8afcf13_84491_5.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/9/16/8996b64b-c68c-4371-b427-8e3eea63bf36_84491_6.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/9/16/42692069-fb94-4c07-907e-85c9e9bfe764_84491_7.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [],
+                                                "rating": {
+                                                    "value": "4.5",
+                                                    "valueColor": "positive",
+                                                    "count": "8.8k",
+                                                    "backgroundColor": "#DFF9EE",
+                                                    "bgGradient": null,
+                                                    "ratingIconColor": "",
+                                                    "ratingCountTextColor": "",
+                                                    "ratingFontName": "FONT_NAME_INVALID",
+                                                    "ratingCountFontName": "FONT_NAME_INVALID"
+                                                },
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [
+                                                    {
+                                                        "type": "OFFER_TYPE_PAYMENT_OFFER",
+                                                        "text": "\u20b9125 OFF",
+                                                        "subText": "Payment Offers",
+                                                        "textColor": "text_color_highest_emphasis",
+                                                        "subTextColor": "text_color_low_emphasis",
+                                                        "offerValue": "125",
+                                                        "icons": [
+                                                            "InstamartAssets/J&K%20Bank%20(400x400)%20Logo.png",
+                                                            "InstamartAssets/ZET-(400-x-400)-Logo.png"
+                                                        ],
+                                                        "cta": {
+                                                            "link": "https://webviews.swiggy.com/portal-static-page/emi_details/?spin_id=X7GW6AU1IR&pod_id=1397624&item_type=ITEM_TYPE_PAYMENT_OFFER",
+                                                            "text": "",
+                                                            "type": "",
+                                                            "metaInfo": null,
+                                                            "subtext": "",
+                                                            "disabledText": "",
+                                                            "additionalInfo": null,
+                                                            "strikethroughText": "",
+                                                            "tooltip": null,
+                                                            "dlsType": "",
+                                                            "analytics": null,
+                                                            "creativeId": "",
+                                                            "variant": "",
+                                                            "showText": false
+                                                        },
+                                                        "additionalInfo": null
+                                                    },
+                                                    {
+                                                        "type": "OFFER_TYPE_CARD_CASHBACK",
+                                                        "text": "Get up to {{10%}} cashback with <b>Swiggy HDFC Bank Cards</b>",
+                                                        "subText": "",
+                                                        "textColor": "text_high_emphasis",
+                                                        "subTextColor": "positive",
+                                                        "offerValue": "",
+                                                        "icons": [
+                                                            "InstamartAssets/Cards%20(2).png"
+                                                        ],
+                                                        "cta": {
+                                                            "link": "swiggy://webviewV2?pushScreen=true&webview_url=https://webviews.swiggy.com/orange-card/application_start/",
+                                                            "text": "",
+                                                            "type": "",
+                                                            "metaInfo": null,
+                                                            "subtext": "",
+                                                            "disabledText": "",
+                                                            "additionalInfo": null,
+                                                            "strikethroughText": "",
+                                                            "tooltip": null,
+                                                            "dlsType": "",
+                                                            "analytics": null,
+                                                            "creativeId": "",
+                                                            "variant": "",
+                                                            "showText": false
+                                                        },
+                                                        "additionalInfo": {
+                                                            "text": "Swiggy HDFC Bank Card",
+                                                            "textColor": "",
+                                                            "backgroundColor": "",
+                                                            "offerValue": ""
+                                                        }
+                                                    }
+                                                ],
+                                                "superCategory": "Atta, Rice and Dals",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            }
+                                        ],
+                                        "badges": [],
+                                        "source": "",
+                                        "analytics": {
+                                            "screenName": "",
+                                            "context": "{\"itemId\":\"WUX385AAA7\",\"slotAvailability\":true}",
+                                            "objectValue": "",
+                                            "impressionObjectName": "item-impression",
+                                            "clickObjectName": "click-item",
+                                            "attributionContext": "",
+                                            "extraFields": {
+                                                "skuAvailable": "true",
+                                                "storeIDflag": "PRIMARY"
+                                            },
+                                            "position": 0
+                                        },
+                                        "productId": "9MWP13YQKE",
+                                        "showQuantity": false,
+                                        "adTrackingContext": "",
+                                        "parentProductId": "5EEI5CRF8Z",
+                                        "listingVariantInfo": null,
+                                        "imageBackground": null,
+                                        "viewSimilarCta": null,
+                                        "callouts": [],
+                                        "overlayImageText": "",
+                                        "type": "PRODUCT_TYPE_INVALID",
+                                        "itemCustomization": null
+                                    }
+                                ],
+                                "itemStyle": {
+                                    "width": {
+                                        "type": "TYPE_RELATIVE",
+                                        "value": 0.5,
+                                        "reference": "RELATIVE_DIMENSION_REFERENCE_DEVICE_WIDTH"
+                                    },
+                                    "height": {
+                                        "type": "TYPE_ABSOLUTE",
+                                        "value": 255,
+                                        "reference": "RELATIVE_DIMENSION_REFERENCE_INVALID"
+                                    }
+                                },
+                                "themedItemStyle": null,
+                                "themeType": "THEME_TYPE_INVALID",
+                                "variantAttributes": null,
+                                "macro": [],
+                                "anchorTag": null,
+                                "itemPlaceholder": null,
+                                "cta": {
+                                    "link": "swiggy://stores/instamart/collection-listing?collectionId=428607&custom_back=true&brand=Patanjali",
+                                    "text": "Explore all Patanjali items",
+                                    "type": "DEEPLINK",
+                                    "metaInfo": null,
+                                    "subtext": "",
+                                    "disabledText": "",
+                                    "additionalInfo": null,
+                                    "strikethroughText": "",
+                                    "tooltip": null,
+                                    "dlsType": "",
+                                    "analytics": {
+                                        "screenName": "",
+                                        "context": "{}",
+                                        "objectValue": "",
+                                        "impressionObjectName": "impression-menu-widget",
+                                        "clickObjectName": "click-cta",
+                                        "attributionContext": "",
+                                        "extraFields": {
+                                            "collectionId": "428607",
+                                            "widgetId": "271014",
+                                            "widgetIdentifier": "BRAND_CTA"
+                                        },
+                                        "position": 0
+                                    },
+                                    "creativeId": "",
+                                    "variant": "",
+                                    "showText": false
+                                },
+                                "refreshConfig": null,
+                                "callout": null,
+                                "styleAttributes": null
+                            }
+                        },
+                        "footer": null,
+                        "meta": null,
+                        "analytics": {
+                            "screenName": "",
+                            "context": "",
+                            "objectValue": "",
+                            "impressionObjectName": "",
+                            "clickObjectName": "",
+                            "attributionContext": "",
+                            "extraFields": {},
+                            "position": 0
+                        },
+                        "animation": null,
+                        "scrollAnchor": null,
+                        "frequencyCapping": null,
+                        "entityId": "",
+                        "entityType": "",
+                        "showArrow": false,
+                        "showScrollIndicator": false,
+                        "disableEntranceAnimation": false,
+                        "scrollIndicatorConfig": null,
+                        "exploreMore": null
+                    },
+                    "relevance": null
+                }
+            },
+            {
+                "card": {
+                    "card": {
+                        "@type": "type.googleapis.com/swiggy.im.v1.TabularCard",
+                        "title": "Highlights",
+                        "content": {
+                            "WUX385AAA7": {
+                                "lineItems": [
+                                    {
+                                        "title": "Box Contents",
+                                        "description": "1 x Dalia"
+                                    },
+                                    {
+                                        "title": "Pack Size",
+                                        "description": "500 g"
+                                    },
+                                    {
+                                        "title": "Product Type",
+                                        "description": "Food"
+                                    },
+                                    {
+                                        "title": "Source",
+                                        "description": "Finest Quality Wheat"
+                                    },
+                                    {
+                                        "title": "Shelf Life (in days)",
+                                        "description": "181"
+                                    },
+                                    {
+                                        "title": "Expiry Date",
+                                        "description": "25 April 2027"
+                                    }
+                                ]
+                            }
+                        },
+                        "expand": true,
+                        "analytics": null
+                    },
+                    "relevance": null
+                }
+            },
+            {
+                "card": {
+                    "card": {
+                        "@type": "type.googleapis.com/swiggy.im.v1.InfoCard",
+                        "title": "Nutritional Information",
+                        "description": "<ul>\n<li>Energy: 359 kcal</li>\n<li>Carbohydrates: 75.96 g</li>\n<li>Of which sugar: 0.12 g</li>\n<li>Protein: 11.45 g</li>\n<li>Total Fat: 1.04 g</li>\n<li>Dietary Fiber: 13.86 g</li>\n<li>Calcium: 29.43 mg</li>\n<li>Cholesterol: 0 mg</li>\n<li>Iron: 5.64 mg</li>\n<li>Sodium: 15.67 mg</li>\n</ul>",
+                        "expand": true,
+                        "viewType": "VIEW_TYPE_INNER",
+                        "analytics": null,
+                        "additionalInfo": [],
+                        "styling": null
+                    },
+                    "relevance": null
+                }
+            },
+            {
+                "card": {
+                    "card": {
+                        "@type": "type.googleapis.com/swiggy.im.v1.InfoCard",
+                        "title": "Description",
+                        "description": "<p>Kickstart your day with Patanjali Dalia the perfect blend of health and taste in a 500gm pack.</p>\n<ul>\n<li>Raw broken coarse wheat.</li>\n<li>Helps with weight loss.</li>\n<li>Promotes a healthy lifestyle.</li>\n</ul>\n\n<ul><li><strong>Returns And Refund Policy:</strong></li></ul>\n<ul><li>- This item is eligible for a refund within 3 days of purchase in the unlikely event of a damaged, defective, or incorrect item.</li><li>- In case of an incorrect item, a refund or replacement request can be raised only if the item is sealed, unopened, and unused.</li></ul>",
+                        "expand": true,
+                        "viewType": "VIEW_TYPE_INNER",
+                        "analytics": null,
+                        "additionalInfo": [],
+                        "styling": null
+                    },
+                    "relevance": null
+                }
+            },
+            {
+                "card": {
+                    "card": {
+                        "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.GridWidget",
+                        "header": {
+                            "title": "Similar Products",
+                            "subtitle": "",
+                            "action": null,
+                            "imageId": "",
+                            "headerStyling": {
+                                "padding": {
+                                    "left": 16,
+                                    "top": 12,
+                                    "right": 16,
+                                    "bottom": 0
+                                },
+                                "titleSize": 0,
+                                "subtitleSize": 0,
+                                "titleColor": "text_color_high_emphasis",
+                                "subtitleColor": "",
+                                "titleFontName": "FONT_NAME_SUBHEADING2_NEUTRAL_BOLD",
+                                "subtitleTopPadding": 0,
+                                "imageStyle": null,
+                                "showSeparator": false,
+                                "subtitleFontName": "FONT_NAME_INVALID",
+                                "colorMap": {},
+                                "gradientStyle": null,
+                                "alignment": "ALIGNMENT_INVALID"
+                            },
+                            "leadingText": "",
+                            "visibility": false,
+                            "tooltip": "",
+                            "analytics": null,
+                            "collapseConfig": null,
+                            "secondaryAction": null,
+                            "shareCta": null,
+                            "isBackNavigation": false,
+                            "chevronHidden": false,
+                            "subtitlePrefixIcon": "",
+                            "hideHeader": false,
+                            "subtitleV2": "",
+                            "headerIconSize": "",
+                            "headerIconId": "",
+                            "mediaConfig": null,
+                            "sectionIntro": null,
+                            "subtitleSuffixIcon": "",
+                            "titleSuffixIconId": "",
+                            "isClickable": false
+                        },
+                        "layout": {
+                            "rows": 1,
+                            "columns": 5,
+                            "horizontalScrollEnabled": true,
+                            "shouldSnap": false,
+                            "itemSpacing": 8,
+                            "lineSpacing": 0,
+                            "widgetPadding": null,
+                            "containerStyle": {
+                                "containerPadding": {
+                                    "left": 16,
+                                    "top": 12,
+                                    "right": 16,
+                                    "bottom": 12
+                                },
+                                "containerCornerRadius": null,
+                                "containerColor": "",
+                                "containerSeparatorConfig": null,
+                                "containerBackgroundGradient": null,
+                                "elevation": "ELEVATION_LEVEL_INVALID"
+                            },
+                            "viewPort": 0,
+                            "scrollBar": null,
+                            "autoScrollConfig": null,
+                            "separatorConfig": null,
+                            "backgroundColor": "",
+                            "widgetBorderStyle": null,
+                            "widgetTheme": null,
+                            "ordering": "ORDERING_INVALID",
+                            "dotScrollBar": null,
+                            "displayStyle": "",
+                            "backgroundAssetId": "",
+                            "pageScrollBar": null,
+                            "scrollAnimationType": "SCROLL_ANIMATION_TYPE_INVALID",
+                            "foregroundAsset": null,
+                            "isInfiniteScroll": false,
+                            "backgroundInfo": null,
+                            "gyroConfig": null,
+                            "customStyle": null,
+                            "arrowEnabled": false,
+                            "edgeToEdgeScroll": false
+                        },
+                        "id": "271015",
+                        "gridElements": {
+                            "infoWithStyle": {
+                                "@type": "type.googleapis.com/swiggy.im.v1.ItemCollectionCard",
+                                "viewType": "VIEW_TYPE_OPEN_ITEM_COLLECTION_V3",
+                                "items": [
+                                    {
+                                        "displayName": "organic tattva Dalia",
+                                        "brand": "organic tattva",
+                                        "inStock": true,
+                                        "isAvail": true,
+                                        "variations": [
+                                            {
+                                                "skuId": "SHBOQNK8KJ",
+                                                "spinId": "L74949VZ9U",
+                                                "quantityDescription": "500 g x 2",
+                                                "displayName": "organic tattva Dalia",
+                                                "brandName": "organic tattva",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/ciw/2025/12/16/a6b50d26-60c3-4316-bc69-f24e1bd2562f_QJDTULLMK3_MN_15122025.png",
+                                                    "342983ac270a6c571ae58cfcc0d1c8ec",
+                                                    "f1ce59ae8c75c6f858ee2c870a18a2f2"
+                                                ],
+                                                "listingVariant": false,
+                                                "superSaver": false,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "160",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "158",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "15.8/100 g",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "2",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "1% OFF",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": [
+                                                            {
+                                                                "text": "1% OFF",
+                                                                "textColor": "colorPositive"
+                                                            }
+                                                        ]
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Whole Grains and Cereals",
+                                                "dimensions": {
+                                                    "lengthInCm": 1000,
+                                                    "widthInCm": 1,
+                                                    "heightInCm": 1,
+                                                    "volumeInCc": 1000
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 1,
+                                                    "quantityLimitBreachedMessage": "Only 1 unit(s) of this item can be added per order."
+                                                },
+                                                "inventory": {
+                                                    "inStock": true,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 1000,
+                                                "volumetricWeight": 0,
+                                                "subCategoryType": "Daliya",
+                                                "secondaryQuantityDescription": "",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "Organic broken wheat for porridge & khichdi",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2025/12/16/a6b50d26-60c3-4316-bc69-f24e1bd2562f_QJDTULLMK3_MN_15122025.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "342983ac270a6c571ae58cfcc0d1c8ec",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "f1ce59ae8c75c6f858ee2c870a18a2f2",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [],
+                                                "rating": {
+                                                    "value": "4.6",
+                                                    "valueColor": "positive",
+                                                    "count": "2.2k",
+                                                    "backgroundColor": "#DFF9EE",
+                                                    "bgGradient": null,
+                                                    "ratingIconColor": "",
+                                                    "ratingCountTextColor": "",
+                                                    "ratingFontName": "FONT_NAME_INVALID",
+                                                    "ratingCountFontName": "FONT_NAME_INVALID"
+                                                },
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [],
+                                                "superCategory": "Atta, Rice and Dals",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            },
+                                            {
+                                                "skuId": "T6WWQUCBKF",
+                                                "spinId": "QJDTULLMK3",
+                                                "quantityDescription": "500 g",
+                                                "displayName": "organic tattva Dalia",
+                                                "brandName": "organic tattva",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/ciw/2025/12/16/a6b50d26-60c3-4316-bc69-f24e1bd2562f_QJDTULLMK3_MN_15122025.png",
+                                                    "342983ac270a6c571ae58cfcc0d1c8ec",
+                                                    "f1ce59ae8c75c6f858ee2c870a18a2f2"
+                                                ],
+                                                "listingVariant": true,
+                                                "superSaver": false,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "80",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "79",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "15.8/100 g",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "1",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "1% OFF",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": [
+                                                            {
+                                                                "text": "1% OFF",
+                                                                "textColor": "colorPositive"
+                                                            }
+                                                        ]
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Whole Grains and Cereals",
+                                                "dimensions": {
+                                                    "lengthInCm": 1000,
+                                                    "widthInCm": 1,
+                                                    "heightInCm": 1,
+                                                    "volumeInCc": 1000
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 1,
+                                                    "quantityLimitBreachedMessage": "Only 1 unit(s) of this item can be added per order."
+                                                },
+                                                "inventory": {
+                                                    "inStock": true,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 500,
+                                                "volumetricWeight": 0,
+                                                "subCategoryType": "Daliya",
+                                                "secondaryQuantityDescription": "",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "Organic broken wheat for porridge & khichdi",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2025/12/16/a6b50d26-60c3-4316-bc69-f24e1bd2562f_QJDTULLMK3_MN_15122025.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "342983ac270a6c571ae58cfcc0d1c8ec",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "f1ce59ae8c75c6f858ee2c870a18a2f2",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [],
+                                                "rating": {
+                                                    "value": "4.6",
+                                                    "valueColor": "positive",
+                                                    "count": "2.2k",
+                                                    "backgroundColor": "#DFF9EE",
+                                                    "bgGradient": null,
+                                                    "ratingIconColor": "",
+                                                    "ratingCountTextColor": "",
+                                                    "ratingFontName": "FONT_NAME_INVALID",
+                                                    "ratingCountFontName": "FONT_NAME_INVALID"
+                                                },
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [],
+                                                "superCategory": "Atta, Rice and Dals",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            }
+                                        ],
+                                        "badges": [],
+                                        "source": "",
+                                        "analytics": {
+                                            "screenName": "",
+                                            "context": "{\"itemId\":\"T6WWQUCBKF\",\"parentPid\":\"9MWP13YQKE\",\"slotAvailability\":true}",
+                                            "objectValue": "",
+                                            "impressionObjectName": "item-impression",
+                                            "clickObjectName": "click-item",
+                                            "attributionContext": "",
+                                            "extraFields": {
+                                                "skuAvailable": "true",
+                                                "storeIDflag": "PRIMARY"
+                                            },
+                                            "position": 0
+                                        },
+                                        "productId": "JINAVE328G",
+                                        "showQuantity": false,
+                                        "adTrackingContext": "",
+                                        "parentProductId": "JBTFGCGHMY",
+                                        "listingVariantInfo": null,
+                                        "imageBackground": null,
+                                        "viewSimilarCta": null,
+                                        "callouts": [],
+                                        "overlayImageText": "",
+                                        "type": "PRODUCT_TYPE_INVALID",
+                                        "itemCustomization": null
+                                    },
+                                    {
+                                        "displayName": "Safe Harvest Wheat Daliya | Rava/Godhi Rave (Durum) | Lab-Tested Pesticide Free",
+                                        "brand": "Safe Harvest",
+                                        "inStock": true,
+                                        "isAvail": true,
+                                        "variations": [
+                                            {
+                                                "skuId": "D004FLRQBM",
+                                                "spinId": "O8KUQOVQ6T",
+                                                "quantityDescription": "500 g x 2",
+                                                "displayName": "Safe Harvest Wheat Daliya | Rava/Godhi Rave (Durum) | Lab-Tested Pesticide Free",
+                                                "brandName": "Safe Harvest",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/CIW/2026/1/12/e6d78a29-bae9-4b87-b88e-19676fe55bb8_3167_1.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/1/12/6895b44e-f298-4965-b0f9-10688e056115_3167_2.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/1/12/df8d5827-b342-4600-9ed5-594ad92083e5_3167_3.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/1/9/86bd86ad-6db7-4635-b8ba-0fd34a5959cc_298396_4.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/1/9/186d0999-d79b-4959-8c7f-1b72cc8d2949_298396_5.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/1/9/64708b04-e2ec-4be4-987f-53b299f2e52d_682205_7.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/1/9/7319e910-f7f3-4afa-ae4b-782e8b6182db_396338_8.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/1/9/56bdaa71-5ec6-45bd-b2d9-be0b14f0d273_396338_6.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/1/12/c0240327-a2e8-42cc-9ffc-32d99032fe4f_3167_9.png"
+                                                ],
+                                                "listingVariant": false,
+                                                "superSaver": false,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "150",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "128",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "12.8/100 g",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "22",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "14% OFF",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": [
+                                                            {
+                                                                "text": "14% OFF",
+                                                                "textColor": "colorPositive"
+                                                            }
+                                                        ]
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Whole Grains and Cereals",
+                                                "dimensions": {
+                                                    "lengthInCm": 17,
+                                                    "widthInCm": 22,
+                                                    "heightInCm": 2,
+                                                    "volumeInCc": 748
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 1,
+                                                    "quantityLimitBreachedMessage": "Only 1 unit(s) of this item can be added per order."
+                                                },
+                                                "inventory": {
+                                                    "inStock": true,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 1000,
+                                                "volumetricWeight": 0,
+                                                "subCategoryType": "Daliya",
+                                                "secondaryQuantityDescription": "",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "Pesticide-free broken wheat for porridge",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/1/12/e6d78a29-bae9-4b87-b88e-19676fe55bb8_3167_1.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/1/12/6895b44e-f298-4965-b0f9-10688e056115_3167_2.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/1/12/df8d5827-b342-4600-9ed5-594ad92083e5_3167_3.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/1/9/86bd86ad-6db7-4635-b8ba-0fd34a5959cc_298396_4.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/1/9/186d0999-d79b-4959-8c7f-1b72cc8d2949_298396_5.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/1/9/64708b04-e2ec-4be4-987f-53b299f2e52d_682205_7.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/1/9/7319e910-f7f3-4afa-ae4b-782e8b6182db_396338_8.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/1/9/56bdaa71-5ec6-45bd-b2d9-be0b14f0d273_396338_6.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/1/12/c0240327-a2e8-42cc-9ffc-32d99032fe4f_3167_9.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [
+                                                    "Pesticide Free"
+                                                ],
+                                                "rating": {
+                                                    "value": "4.4",
+                                                    "valueColor": "positive",
+                                                    "count": "842",
+                                                    "backgroundColor": "#DFF9EE",
+                                                    "bgGradient": null,
+                                                    "ratingIconColor": "",
+                                                    "ratingCountTextColor": "",
+                                                    "ratingFontName": "FONT_NAME_INVALID",
+                                                    "ratingCountFontName": "FONT_NAME_INVALID"
+                                                },
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [],
+                                                "superCategory": "Atta, Rice and Dals",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            },
+                                            {
+                                                "skuId": "52P4TS7F7K",
+                                                "spinId": "TFCZFB0CH2",
+                                                "quantityDescription": "500 g",
+                                                "displayName": "Safe Harvest Wheat Daliya | Rava/Godhi Rave (Durum) | Lab-Tested Pesticide Free",
+                                                "brandName": "Safe Harvest",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/CIW/2026/1/12/e6d78a29-bae9-4b87-b88e-19676fe55bb8_3167_1.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/1/12/6895b44e-f298-4965-b0f9-10688e056115_3167_2.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/1/12/df8d5827-b342-4600-9ed5-594ad92083e5_3167_3.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/1/9/86bd86ad-6db7-4635-b8ba-0fd34a5959cc_298396_4.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/1/9/186d0999-d79b-4959-8c7f-1b72cc8d2949_298396_5.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/1/9/64708b04-e2ec-4be4-987f-53b299f2e52d_682205_7.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/1/9/7319e910-f7f3-4afa-ae4b-782e8b6182db_396338_8.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/1/9/56bdaa71-5ec6-45bd-b2d9-be0b14f0d273_396338_6.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/1/12/c0240327-a2e8-42cc-9ffc-32d99032fe4f_3167_9.png"
+                                                ],
+                                                "listingVariant": true,
+                                                "superSaver": false,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "75",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "68",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "13.6/100 g",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "7",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "9% OFF",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": [
+                                                            {
+                                                                "text": "9% OFF",
+                                                                "textColor": "colorPositive"
+                                                            }
+                                                        ]
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Whole Grains and Cereals",
+                                                "dimensions": {
+                                                    "lengthInCm": 17,
+                                                    "widthInCm": 11,
+                                                    "heightInCm": 2,
+                                                    "volumeInCc": 374
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 8,
+                                                    "quantityLimitBreachedMessage": "That\u2019s all we have in stock at the moment!"
+                                                },
+                                                "inventory": {
+                                                    "inStock": true,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 500,
+                                                "volumetricWeight": 0,
+                                                "subCategoryType": "Daliya",
+                                                "secondaryQuantityDescription": "",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "Pesticide-free broken wheat for porridge",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/1/12/e6d78a29-bae9-4b87-b88e-19676fe55bb8_3167_1.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/1/12/6895b44e-f298-4965-b0f9-10688e056115_3167_2.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/1/12/df8d5827-b342-4600-9ed5-594ad92083e5_3167_3.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/1/9/86bd86ad-6db7-4635-b8ba-0fd34a5959cc_298396_4.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/1/9/186d0999-d79b-4959-8c7f-1b72cc8d2949_298396_5.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/1/9/64708b04-e2ec-4be4-987f-53b299f2e52d_682205_7.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/1/9/7319e910-f7f3-4afa-ae4b-782e8b6182db_396338_8.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/1/9/56bdaa71-5ec6-45bd-b2d9-be0b14f0d273_396338_6.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/1/12/c0240327-a2e8-42cc-9ffc-32d99032fe4f_3167_9.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [
+                                                    "Pesticide Free"
+                                                ],
+                                                "rating": {
+                                                    "value": "4.4",
+                                                    "valueColor": "positive",
+                                                    "count": "842",
+                                                    "backgroundColor": "#DFF9EE",
+                                                    "bgGradient": null,
+                                                    "ratingIconColor": "",
+                                                    "ratingCountTextColor": "",
+                                                    "ratingFontName": "FONT_NAME_INVALID",
+                                                    "ratingCountFontName": "FONT_NAME_INVALID"
+                                                },
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [],
+                                                "superCategory": "Atta, Rice and Dals",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            }
+                                        ],
+                                        "badges": [],
+                                        "source": "",
+                                        "analytics": {
+                                            "screenName": "",
+                                            "context": "{\"itemId\":\"52P4TS7F7K\",\"parentPid\":\"9MWP13YQKE\",\"slotAvailability\":true}",
+                                            "objectValue": "",
+                                            "impressionObjectName": "item-impression",
+                                            "clickObjectName": "click-item",
+                                            "attributionContext": "",
+                                            "extraFields": {
+                                                "skuAvailable": "true",
+                                                "storeIDflag": "PRIMARY"
+                                            },
+                                            "position": 0
+                                        },
+                                        "productId": "YD5M5TTIWD",
+                                        "showQuantity": false,
+                                        "adTrackingContext": "",
+                                        "parentProductId": "PIOPCT9YX4",
+                                        "listingVariantInfo": null,
+                                        "imageBackground": null,
+                                        "viewSimilarCta": null,
+                                        "callouts": [],
+                                        "overlayImageText": "",
+                                        "type": "PRODUCT_TYPE_INVALID",
+                                        "itemCustomization": null
+                                    },
+                                    {
+                                        "displayName": "SUPREME HARVEST BROKEN WHEAT SMALL (LAPSI RAVA)",
+                                        "brand": "Supreme Harvest",
+                                        "inStock": true,
+                                        "isAvail": true,
+                                        "variations": [
+                                            {
+                                                "skuId": "I6YS5T5707",
+                                                "spinId": "9U8NS50NFB",
+                                                "quantityDescription": "500 g x 2",
+                                                "displayName": "SUPREME HARVEST BROKEN WHEAT SMALL (LAPSI RAVA)",
+                                                "brandName": "Supreme Harvest",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/ciw/2025/12/16/deefae67-8c51-4a21-901b-d87b6a152958_3N9RI7KIZA_MN_15122025.png",
+                                                    "61ed8a9bf295d6b89536e0ce5bc93d41",
+                                                    "7c4872992c195bf8f6dca8c5d971475e"
+                                                ],
+                                                "listingVariant": false,
+                                                "superSaver": false,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "100",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "67",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "6.7/100 g",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "33",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "33% OFF",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": [
+                                                            {
+                                                                "text": "33% OFF",
+                                                                "textColor": "colorPositive"
+                                                            }
+                                                        ]
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Whole Grains and Cereals",
+                                                "dimensions": {
+                                                    "lengthInCm": 19,
+                                                    "widthInCm": 30,
+                                                    "heightInCm": 4,
+                                                    "volumeInCc": 2280
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 1,
+                                                    "quantityLimitBreachedMessage": "That\u2019s all we have in stock at the moment!"
+                                                },
+                                                "inventory": {
+                                                    "inStock": true,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 1000,
+                                                "volumetricWeight": 0,
+                                                "subCategoryType": "Daliya",
+                                                "secondaryQuantityDescription": "",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "Fine broken wheat for lapsi and dalia",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2025/12/16/deefae67-8c51-4a21-901b-d87b6a152958_3N9RI7KIZA_MN_15122025.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "61ed8a9bf295d6b89536e0ce5bc93d41",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "7c4872992c195bf8f6dca8c5d971475e",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [],
+                                                "rating": {
+                                                    "value": "4.5",
+                                                    "valueColor": "positive",
+                                                    "count": "5.7k",
+                                                    "backgroundColor": "#DFF9EE",
+                                                    "bgGradient": null,
+                                                    "ratingIconColor": "",
+                                                    "ratingCountTextColor": "",
+                                                    "ratingFontName": "FONT_NAME_INVALID",
+                                                    "ratingCountFontName": "FONT_NAME_INVALID"
+                                                },
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [],
+                                                "superCategory": "Atta, Rice and Dals",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            },
+                                            {
+                                                "skuId": "OH17K9C25F",
+                                                "spinId": "3N9RI7KIZA",
+                                                "quantityDescription": "500 g",
+                                                "displayName": "SUPREME HARVEST BROKEN WHEAT SMALL (LAPSI RAVA)",
+                                                "brandName": "Supreme Harvest",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/ciw/2025/12/16/deefae67-8c51-4a21-901b-d87b6a152958_3N9RI7KIZA_MN_15122025.png",
+                                                    "61ed8a9bf295d6b89536e0ce5bc93d41",
+                                                    "7c4872992c195bf8f6dca8c5d971475e"
+                                                ],
+                                                "listingVariant": true,
+                                                "superSaver": false,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "50",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "34",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "6.8/100 g",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "16",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "32% OFF",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": [
+                                                            {
+                                                                "text": "32% OFF",
+                                                                "textColor": "colorPositive"
+                                                            }
+                                                        ]
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Whole Grains and Cereals",
+                                                "dimensions": {
+                                                    "lengthInCm": 19,
+                                                    "widthInCm": 15,
+                                                    "heightInCm": 4,
+                                                    "volumeInCc": 1140
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 2,
+                                                    "quantityLimitBreachedMessage": "That\u2019s all we have in stock at the moment!"
+                                                },
+                                                "inventory": {
+                                                    "inStock": true,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 500,
+                                                "volumetricWeight": 0,
+                                                "subCategoryType": "Daliya",
+                                                "secondaryQuantityDescription": "",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "Fine broken wheat for lapsi and dalia",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2025/12/16/deefae67-8c51-4a21-901b-d87b6a152958_3N9RI7KIZA_MN_15122025.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "61ed8a9bf295d6b89536e0ce5bc93d41",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "7c4872992c195bf8f6dca8c5d971475e",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [],
+                                                "rating": {
+                                                    "value": "4.5",
+                                                    "valueColor": "positive",
+                                                    "count": "5.7k",
+                                                    "backgroundColor": "#DFF9EE",
+                                                    "bgGradient": null,
+                                                    "ratingIconColor": "",
+                                                    "ratingCountTextColor": "",
+                                                    "ratingFontName": "FONT_NAME_INVALID",
+                                                    "ratingCountFontName": "FONT_NAME_INVALID"
+                                                },
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [],
+                                                "superCategory": "Atta, Rice and Dals",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            }
+                                        ],
+                                        "badges": [],
+                                        "source": "",
+                                        "analytics": {
+                                            "screenName": "",
+                                            "context": "{\"itemId\":\"OH17K9C25F\",\"parentPid\":\"9MWP13YQKE\",\"slotAvailability\":true}",
+                                            "objectValue": "",
+                                            "impressionObjectName": "item-impression",
+                                            "clickObjectName": "click-item",
+                                            "attributionContext": "",
+                                            "extraFields": {
+                                                "skuAvailable": "true",
+                                                "storeIDflag": "PRIMARY"
+                                            },
+                                            "position": 0
+                                        },
+                                        "productId": "2RHVLCZHYP",
+                                        "showQuantity": false,
+                                        "adTrackingContext": "",
+                                        "parentProductId": "SZHGAP8QMK",
+                                        "listingVariantInfo": null,
+                                        "imageBackground": null,
+                                        "viewSimilarCta": null,
+                                        "callouts": [],
+                                        "overlayImageText": "",
+                                        "type": "PRODUCT_TYPE_INVALID",
+                                        "itemCustomization": null
+                                    },
+                                    {
+                                        "displayName": "Better Nutrition Biofortified Daliya | 2X Nutrition",
+                                        "brand": "BETTER NUTRITION",
+                                        "inStock": true,
+                                        "isAvail": true,
+                                        "variations": [
+                                            {
+                                                "skuId": "04D3QZQ526",
+                                                "spinId": "KO9U4RP0NF",
+                                                "quantityDescription": "1 kg x 2",
+                                                "displayName": "Better Nutrition Biofortified Daliya | 2X Nutrition",
+                                                "brandName": "BETTER NUTRITION",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/ciw/2026/10/12/0052e091-a11f-443f-b008-e77967b23d4a_1_d78d6a83-9ff4-4f9b-bbf9-b21643c4cd3b.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/5/20/1e136b61-4175-474b-9187-9a7214a821b2_986343_1.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/4/22/5f4adb83-586d-409a-9955-d2a7ba84d301_986343_2.png",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/10/12/354a2fcd-dc1c-4fc0-a2a6-7c07de3428fd_5147_5f7054be-00a0-4d50-920d-1f011d54503c.png",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/10/12/6b9b5661-9d3f-451b-aaa8-1fa721a3b0fa_5148_98864e6c-a638-4df4-aa7f-e6c77d31d833.png",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/10/12/8449e170-04b4-47f9-84df-eeed0d713ea0_5149_c0de1d97-951b-4b77-90d6-448712878208.png",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/10/12/4d9e06a7-13d7-4a48-9ea0-f2a91c523c3a_5150_d30d0f28-a35e-49ea-8667-bd16420e81cb.png",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/10/12/eefc57f0-9cd1-427a-994a-9d8c2f1856f6_5151_036b212d-fcc6-4a72-bc22-aeb0d0af2839.png",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/10/12/bc1d43e4-73d1-4989-8246-76e9c791a0de_5484_a4f37087-8bb7-4c92-aaf1-087fb2b77ccd.jpg",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/10/12/ce2a5006-8fc1-4a63-bab4-17b2e3b675f2_6995_ac672fe5-024c-4128-b560-c62741c724bf.png",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/10/12/f84450aa-6124-4a54-b37e-98905f8a5bdb_R_2827521f-5779-4517-9d4f-cae3b8c1e3b3.png"
+                                                ],
+                                                "listingVariant": false,
+                                                "superSaver": false,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "250",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "202",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "101/kg",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "48",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "19% OFF",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": [
+                                                            {
+                                                                "text": "19% OFF",
+                                                                "textColor": "colorPositive"
+                                                            }
+                                                        ]
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Whole Grains and Cereals",
+                                                "dimensions": {
+                                                    "lengthInCm": 19,
+                                                    "widthInCm": 16,
+                                                    "heightInCm": 28,
+                                                    "volumeInCc": 8512
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 1,
+                                                    "quantityLimitBreachedMessage": "That\u2019s all we have in stock at the moment!"
+                                                },
+                                                "inventory": {
+                                                    "inStock": true,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 2000,
+                                                "volumetricWeight": 0,
+                                                "subCategoryType": "Daliya",
+                                                "secondaryQuantityDescription": "",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/10/12/0052e091-a11f-443f-b008-e77967b23d4a_1_d78d6a83-9ff4-4f9b-bbf9-b21643c4cd3b.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/5/20/1e136b61-4175-474b-9187-9a7214a821b2_986343_1.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/4/22/5f4adb83-586d-409a-9955-d2a7ba84d301_986343_2.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/10/12/354a2fcd-dc1c-4fc0-a2a6-7c07de3428fd_5147_5f7054be-00a0-4d50-920d-1f011d54503c.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/10/12/6b9b5661-9d3f-451b-aaa8-1fa721a3b0fa_5148_98864e6c-a638-4df4-aa7f-e6c77d31d833.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/10/12/8449e170-04b4-47f9-84df-eeed0d713ea0_5149_c0de1d97-951b-4b77-90d6-448712878208.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/10/12/4d9e06a7-13d7-4a48-9ea0-f2a91c523c3a_5150_d30d0f28-a35e-49ea-8667-bd16420e81cb.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/10/12/eefc57f0-9cd1-427a-994a-9d8c2f1856f6_5151_036b212d-fcc6-4a72-bc22-aeb0d0af2839.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/10/12/bc1d43e4-73d1-4989-8246-76e9c791a0de_5484_a4f37087-8bb7-4c92-aaf1-087fb2b77ccd.jpg",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/10/12/ce2a5006-8fc1-4a63-bab4-17b2e3b675f2_6995_ac672fe5-024c-4128-b560-c62741c724bf.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/10/12/f84450aa-6124-4a54-b37e-98905f8a5bdb_R_2827521f-5779-4517-9d4f-cae3b8c1e3b3.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [],
+                                                "rating": {
+                                                    "value": "4.5",
+                                                    "valueColor": "positive",
+                                                    "count": "277",
+                                                    "backgroundColor": "#DFF9EE",
+                                                    "bgGradient": null,
+                                                    "ratingIconColor": "",
+                                                    "ratingCountTextColor": "",
+                                                    "ratingFontName": "FONT_NAME_INVALID",
+                                                    "ratingCountFontName": "FONT_NAME_INVALID"
+                                                },
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [],
+                                                "superCategory": "Atta, Rice and Dals",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            },
+                                            {
+                                                "skuId": "AK3RLITR37",
+                                                "spinId": "I3EDNA7PYU",
+                                                "quantityDescription": "1 kg",
+                                                "displayName": "Better Nutrition Biofortified Daliya | 2X Nutrition",
+                                                "brandName": "BETTER NUTRITION",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/ciw/2026/10/12/0052e091-a11f-443f-b008-e77967b23d4a_1_d78d6a83-9ff4-4f9b-bbf9-b21643c4cd3b.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/5/20/1e136b61-4175-474b-9187-9a7214a821b2_986343_1.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/4/22/5f4adb83-586d-409a-9955-d2a7ba84d301_986343_2.png",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/10/12/354a2fcd-dc1c-4fc0-a2a6-7c07de3428fd_5147_5f7054be-00a0-4d50-920d-1f011d54503c.png",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/10/12/6b9b5661-9d3f-451b-aaa8-1fa721a3b0fa_5148_98864e6c-a638-4df4-aa7f-e6c77d31d833.png",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/10/12/8449e170-04b4-47f9-84df-eeed0d713ea0_5149_c0de1d97-951b-4b77-90d6-448712878208.png",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/10/12/4d9e06a7-13d7-4a48-9ea0-f2a91c523c3a_5150_d30d0f28-a35e-49ea-8667-bd16420e81cb.png",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/10/12/eefc57f0-9cd1-427a-994a-9d8c2f1856f6_5151_036b212d-fcc6-4a72-bc22-aeb0d0af2839.png",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/10/12/bc1d43e4-73d1-4989-8246-76e9c791a0de_5484_a4f37087-8bb7-4c92-aaf1-087fb2b77ccd.jpg",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/10/12/ce2a5006-8fc1-4a63-bab4-17b2e3b675f2_6995_ac672fe5-024c-4128-b560-c62741c724bf.png",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/10/12/f84450aa-6124-4a54-b37e-98905f8a5bdb_R_2827521f-5779-4517-9d4f-cae3b8c1e3b3.png"
+                                                ],
+                                                "listingVariant": true,
+                                                "superSaver": false,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "125",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "101",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "24",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "19% OFF",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": [
+                                                            {
+                                                                "text": "19% OFF",
+                                                                "textColor": "colorPositive"
+                                                            }
+                                                        ]
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Whole Grains and Cereals",
+                                                "dimensions": {
+                                                    "lengthInCm": 19,
+                                                    "widthInCm": 8,
+                                                    "heightInCm": 28,
+                                                    "volumeInCc": 4256
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 3,
+                                                    "quantityLimitBreachedMessage": "That\u2019s all we have in stock at the moment!"
+                                                },
+                                                "inventory": {
+                                                    "inStock": true,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 1000,
+                                                "volumetricWeight": 0,
+                                                "subCategoryType": "Daliya",
+                                                "secondaryQuantityDescription": "",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/10/12/0052e091-a11f-443f-b008-e77967b23d4a_1_d78d6a83-9ff4-4f9b-bbf9-b21643c4cd3b.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/5/20/1e136b61-4175-474b-9187-9a7214a821b2_986343_1.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/4/22/5f4adb83-586d-409a-9955-d2a7ba84d301_986343_2.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/10/12/354a2fcd-dc1c-4fc0-a2a6-7c07de3428fd_5147_5f7054be-00a0-4d50-920d-1f011d54503c.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/10/12/6b9b5661-9d3f-451b-aaa8-1fa721a3b0fa_5148_98864e6c-a638-4df4-aa7f-e6c77d31d833.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/10/12/8449e170-04b4-47f9-84df-eeed0d713ea0_5149_c0de1d97-951b-4b77-90d6-448712878208.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/10/12/4d9e06a7-13d7-4a48-9ea0-f2a91c523c3a_5150_d30d0f28-a35e-49ea-8667-bd16420e81cb.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/10/12/eefc57f0-9cd1-427a-994a-9d8c2f1856f6_5151_036b212d-fcc6-4a72-bc22-aeb0d0af2839.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/10/12/bc1d43e4-73d1-4989-8246-76e9c791a0de_5484_a4f37087-8bb7-4c92-aaf1-087fb2b77ccd.jpg",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/10/12/ce2a5006-8fc1-4a63-bab4-17b2e3b675f2_6995_ac672fe5-024c-4128-b560-c62741c724bf.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/10/12/f84450aa-6124-4a54-b37e-98905f8a5bdb_R_2827521f-5779-4517-9d4f-cae3b8c1e3b3.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [],
+                                                "rating": {
+                                                    "value": "4.5",
+                                                    "valueColor": "positive",
+                                                    "count": "277",
+                                                    "backgroundColor": "#DFF9EE",
+                                                    "bgGradient": null,
+                                                    "ratingIconColor": "",
+                                                    "ratingCountTextColor": "",
+                                                    "ratingFontName": "FONT_NAME_INVALID",
+                                                    "ratingCountFontName": "FONT_NAME_INVALID"
+                                                },
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [],
+                                                "superCategory": "Atta, Rice and Dals",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            }
+                                        ],
+                                        "badges": [],
+                                        "source": "",
+                                        "analytics": {
+                                            "screenName": "",
+                                            "context": "{\"itemId\":\"AK3RLITR37\",\"parentPid\":\"9MWP13YQKE\",\"slotAvailability\":true}",
+                                            "objectValue": "",
+                                            "impressionObjectName": "item-impression",
+                                            "clickObjectName": "click-item",
+                                            "attributionContext": "",
+                                            "extraFields": {
+                                                "skuAvailable": "true",
+                                                "storeIDflag": "PRIMARY"
+                                            },
+                                            "position": 0
+                                        },
+                                        "productId": "WVF45ELHBG",
+                                        "showQuantity": false,
+                                        "adTrackingContext": "",
+                                        "parentProductId": "FTVBGESHQD",
+                                        "listingVariantInfo": null,
+                                        "imageBackground": null,
+                                        "viewSimilarCta": null,
+                                        "callouts": [],
+                                        "overlayImageText": "",
+                                        "type": "PRODUCT_TYPE_INVALID",
+                                        "itemCustomization": null
+                                    },
+                                    {
+                                        "displayName": "HealthFields Organic Rozana Dalia Bhuna (Roasted Dalia)",
+                                        "brand": "HealthFields",
+                                        "inStock": true,
+                                        "isAvail": true,
+                                        "variations": [
+                                            {
+                                                "skuId": "D2J51BPTIV",
+                                                "spinId": "649G9P84H7",
+                                                "quantityDescription": "500 g",
+                                                "displayName": "HealthFields Organic Rozana Dalia Bhuna (Roasted Dalia)",
+                                                "brandName": "HealthFields",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/ciw/2025/12/16/150ac1d9-f043-485a-b75f-9f221039b924_649G9P84H7_MN_16122025.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2025/2/27/bf38fd35-4310-4429-a67c-237275bf5545_536606_2.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2025/2/27/ed8265dd-a0d3-4e70-9a97-01b1e5e96536_536606_3.png"
+                                                ],
+                                                "listingVariant": true,
+                                                "superSaver": false,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "90",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "73",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "17",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "18% OFF",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": [
+                                                            {
+                                                                "text": "18% OFF",
+                                                                "textColor": "colorPositive"
+                                                            }
+                                                        ]
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Whole Grains and Cereals",
+                                                "dimensions": {
+                                                    "lengthInCm": 20,
+                                                    "widthInCm": 15,
+                                                    "heightInCm": 5,
+                                                    "volumeInCc": 1500
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 1,
+                                                    "quantityLimitBreachedMessage": "That\u2019s all we have in stock at the moment!"
+                                                },
+                                                "inventory": {
+                                                    "inStock": true,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 500,
+                                                "volumetricWeight": 0,
+                                                "subCategoryType": "Daliya",
+                                                "secondaryQuantityDescription": "",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "Roasted organic dalia for healthy porridge",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2025/12/16/150ac1d9-f043-485a-b75f-9f221039b924_649G9P84H7_MN_16122025.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2025/2/27/bf38fd35-4310-4429-a67c-237275bf5545_536606_2.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2025/2/27/ed8265dd-a0d3-4e70-9a97-01b1e5e96536_536606_3.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [],
+                                                "rating": null,
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [],
+                                                "superCategory": "Atta, Rice and Dals",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            }
+                                        ],
+                                        "badges": [],
+                                        "source": "",
+                                        "analytics": {
+                                            "screenName": "",
+                                            "context": "{\"itemId\":\"D2J51BPTIV\",\"parentPid\":\"9MWP13YQKE\",\"slotAvailability\":true}",
+                                            "objectValue": "",
+                                            "impressionObjectName": "item-impression",
+                                            "clickObjectName": "click-item",
+                                            "attributionContext": "",
+                                            "extraFields": {
+                                                "skuAvailable": "true",
+                                                "storeIDflag": "PRIMARY"
+                                            },
+                                            "position": 0
+                                        },
+                                        "productId": "6JOZOZI2BD",
+                                        "showQuantity": false,
+                                        "adTrackingContext": "",
+                                        "parentProductId": "2ZHYQ1OJBS",
+                                        "listingVariantInfo": null,
+                                        "imageBackground": null,
+                                        "viewSimilarCta": null,
+                                        "callouts": [],
+                                        "overlayImageText": "",
+                                        "type": "PRODUCT_TYPE_INVALID",
+                                        "itemCustomization": null
+                                    }
+                                ],
+                                "itemStyle": {
+                                    "width": {
+                                        "type": "TYPE_RELATIVE",
+                                        "value": 0.333,
+                                        "reference": "RELATIVE_DIMENSION_REFERENCE_CONTAINER_WIDTH"
+                                    },
+                                    "height": {
+                                        "type": "TYPE_RELATIVE",
+                                        "value": 1,
+                                        "reference": "RELATIVE_DIMENSION_REFERENCE_WIDTH"
+                                    }
+                                },
+                                "themedItemStyle": null,
+                                "themeType": "THEME_TYPE_INVALID",
+                                "variantAttributes": null,
+                                "macro": [],
+                                "anchorTag": null,
+                                "itemPlaceholder": null,
+                                "cta": null,
+                                "refreshConfig": null,
+                                "callout": null,
+                                "styleAttributes": null
+                            }
+                        },
+                        "footer": null,
+                        "meta": null,
+                        "analytics": {
+                            "screenName": "",
+                            "context": "{\"parentPid\":\"9MWP13YQKE\"}",
+                            "objectValue": "",
+                            "impressionObjectName": "impression-menu-widget",
+                            "clickObjectName": "click-cta",
+                            "attributionContext": "",
+                            "extraFields": {
+                                "collectionId": "95131",
+                                "widgetId": "271015"
+                            },
+                            "position": 0
+                        },
+                        "animation": null,
+                        "scrollAnchor": null,
+                        "frequencyCapping": null,
+                        "entityId": "271015",
+                        "entityType": "IM_WIDGET",
+                        "showArrow": false,
+                        "showScrollIndicator": false,
+                        "disableEntranceAnimation": false,
+                        "scrollIndicatorConfig": null,
+                        "exploreMore": null
+                    },
+                    "relevance": null
+                }
+            },
+            {
+                "card": {
+                    "card": {
+                        "@type": "type.googleapis.com/swiggy.im.v1.InfoCard",
+                        "title": "Seller Details",
+                        "description": "<p>Seller Name: Swinsta Ent Pvt Ltd - Dharampeth<br>FSSAI Number: 11525056000034<br>Address: Gf,CTS No. 135, Village Pandhrabodi, Nagpur, Maharashtra, 440010<br><br>Customer Care: instamart.support@swiggy.in</p>",
+                        "expand": true,
+                        "viewType": "VIEW_TYPE_OUTER",
+                        "analytics": null,
+                        "additionalInfo": [],
+                        "styling": null
+                    },
+                    "relevance": null
+                }
+            },
+            {
+                "card": {
+                    "card": {
+                        "@type": "type.googleapis.com/swiggy.im.v1.InfoCard",
+                        "title": "Other Information",
+                        "description": "<p>Country Of Origin: India. The Shelf life of this product is 120 days from the date of manufacture\u00a0or packed by.The image(s) shown are representative of the actual product. While every effort has been made to maintain accurate and up to date product related content, it is recommended to read product labels, batch and manufacturing/packing\u00a0details along with warnings and directions before using or consuming a packed product. For other products or any additional information, please contact the seller and in case you wish to contact the manufacturer/packer, the address mentioned on the product label should be used.</p>",
+                        "expand": true,
+                        "viewType": "VIEW_TYPE_OUTER",
+                        "analytics": null,
+                        "additionalInfo": [],
+                        "styling": null
+                    },
+                    "relevance": null
+                }
+            }
+        ],
+        "communication": null,
+        "firstOffsetRequest": true,
+        "ribbons": [],
+        "cacheExpiryTime": 300,
+        "nextFetch": 0,
+        "configs": {
+            "IM_PAGE_CONFIGS": {
+                "configInfo": [
+                    {
+                        "card": {
+                            "@type": "type.googleapis.com/swiggy.im.v1.PageConfigs",
+                            "serviceabilityStatus": "",
+                            "serviceabilityType": "",
+                            "layoutId": 31250,
+                            "podDetails": {
+                                "podId": "1397624",
+                                "cartConstraints": {
+                                    "maxAllowedItemCount": 200,
+                                    "maxAllowedWeightInGrams": 38000,
+                                    "maxAllowedVolumeInCc": 100000,
+                                    "bulkCartConstraints": {
+                                        "minItemCount": 200,
+                                        "minWeightInGrams": 15000
+                                    }
+                                },
+                                "priority": "PRIORITY_INVALID",
+                                "serviceabilityDetails": null,
+                                "bucketId": "",
+                                "itemFulfilmentPriority": 0
+                            },
+                            "podDetailsList": [
+                                {
+                                    "podId": "1397624",
+                                    "cartConstraints": {
+                                        "maxAllowedItemCount": 200,
+                                        "maxAllowedWeightInGrams": 38000,
+                                        "maxAllowedVolumeInCc": 100000,
+                                        "bulkCartConstraints": {
+                                            "minItemCount": 200,
+                                            "minWeightInGrams": 15000
+                                        }
+                                    },
+                                    "priority": "PRIORITY_PRIMARY",
+                                    "serviceabilityDetails": null,
+                                    "bucketId": "",
+                                    "itemFulfilmentPriority": 0
+                                }
+                            ],
+                            "discountInfo": null,
+                            "showImLauncherDialog": false,
+                            "metaInfo": "",
+                            "showAiSearchResults": false,
+                            "contextualDiscoveryWidgetShownOnSrp": false,
+                            "cartConstraints": {
+                                "maxAllowedItemCount": 200,
+                                "maxAllowedWeightInGrams": 38000,
+                                "maxAllowedVolumeInCc": 100000,
+                                "bulkCartConstraints": {
+                                    "minItemCount": 200,
+                                    "minWeightInGrams": 15000
+                                }
+                            },
+                            "featureFlags": null,
+                            "printDetails": null,
+                            "encodedLoyaltyCtx": "",
+                            "themeConfig": null,
+                            "widgetPaginationState": "",
+                            "userPassDetails": null,
+                            "eligibleForTobaccoHalfCard": false,
+                            "aiSearchEligible": false,
+                            "bxgyVersion": "BXGY_VERSION_INVALID"
+                        },
+                        "relevance": null
+                    }
+                ]
+            }
+        },
+        "hasFooter": false,
+        "encodedIrctcInfo": "",
+        "searchResultsOffset": "0",
+        "isOnboarded": false,
+        "poiType": "",
+        "analytics": null,
+        "requestId": "b932b9d3-797a-499e-a542-bc26baa55bdb",
+        "statusCode": 0
+    },
+    "statusCode": 0
+}

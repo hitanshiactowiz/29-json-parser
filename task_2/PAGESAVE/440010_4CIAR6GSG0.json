@@ -1,0 +1,1946 @@
+{
+    "data": {
+        "statusMessage": "",
+        "pageOffset": null,
+        "cards": [
+            {
+                "card": {
+                    "card": {
+                        "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.GridWidget",
+                        "header": null,
+                        "layout": {
+                            "rows": 1,
+                            "columns": 1,
+                            "horizontalScrollEnabled": false,
+                            "shouldSnap": false,
+                            "itemSpacing": 0,
+                            "lineSpacing": 0,
+                            "widgetPadding": null,
+                            "containerStyle": {
+                                "containerPadding": {
+                                    "left": 12,
+                                    "top": 0,
+                                    "right": 12,
+                                    "bottom": 18
+                                },
+                                "containerCornerRadius": null,
+                                "containerColor": "",
+                                "containerSeparatorConfig": null,
+                                "containerBackgroundGradient": null,
+                                "elevation": "ELEVATION_LEVEL_INVALID"
+                            },
+                            "viewPort": 0,
+                            "scrollBar": null,
+                            "autoScrollConfig": null,
+                            "separatorConfig": null,
+                            "backgroundColor": "",
+                            "widgetBorderStyle": null,
+                            "widgetTheme": null,
+                            "ordering": "ORDERING_INVALID",
+                            "dotScrollBar": null,
+                            "displayStyle": "",
+                            "backgroundAssetId": "",
+                            "pageScrollBar": null,
+                            "scrollAnimationType": "SCROLL_ANIMATION_TYPE_INVALID",
+                            "foregroundAsset": null,
+                            "isInfiniteScroll": false,
+                            "backgroundInfo": null,
+                            "gyroConfig": null,
+                            "customStyle": null,
+                            "arrowEnabled": false,
+                            "edgeToEdgeScroll": false
+                        },
+                        "id": "",
+                        "gridElements": {
+                            "infoWithStyle": {
+                                "@type": "type.googleapis.com/swiggy.im.v1.ItemCollectionCard",
+                                "viewType": "VIEW_TYPE_FULL_WIDTH",
+                                "items": [
+                                    {
+                                        "displayName": "Green Kiwi",
+                                        "brand": "Fruits and Vegetables",
+                                        "inStock": true,
+                                        "isAvail": true,
+                                        "variations": [
+                                            {
+                                                "skuId": "IMVH9074CK",
+                                                "spinId": "VODG6HASR0",
+                                                "quantityDescription": "3 Pieces",
+                                                "displayName": "Green Kiwi",
+                                                "brandName": "Fruits and Vegetables",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/CIW/2026/6/22/20668402-1bfc-42e0-b3e8-4851dfb3056e_1083_1.jpg",
+                                                    "961904c19b2d85708c234827402ade30",
+                                                    "93f040a3d5601537c7d1da690d33fa83"
+                                                ],
+                                                "listingVariant": true,
+                                                "superSaver": false,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "166",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "114",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "52",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "31% OFF",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": [
+                                                            {
+                                                                "text": "31% OFF",
+                                                                "textColor": "colorPositive"
+                                                            }
+                                                        ]
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Fruits",
+                                                "dimensions": {
+                                                    "lengthInCm": 720,
+                                                    "widthInCm": 1,
+                                                    "heightInCm": 1,
+                                                    "volumeInCc": 720
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 1,
+                                                    "quantityLimitBreachedMessage": "That\u2019s all we have in stock at the moment!"
+                                                },
+                                                "inventory": {
+                                                    "inStock": true,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 360,
+                                                "volumetricWeight": 0,
+                                                "subCategoryType": "Kiwi",
+                                                "secondaryQuantityDescription": "200 - 300 g",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "Soft, seedy center with sweet-sour freshness",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/6/22/20668402-1bfc-42e0-b3e8-4851dfb3056e_1083_1.jpg",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "961904c19b2d85708c234827402ade30",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "93f040a3d5601537c7d1da690d33fa83",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [
+                                                    "Vit C Loaded"
+                                                ],
+                                                "rating": null,
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [
+                                                    {
+                                                        "type": "OFFER_TYPE_PAYMENT_OFFER",
+                                                        "text": "\u20b9125 OFF",
+                                                        "subText": "Payment Offers",
+                                                        "textColor": "text_color_highest_emphasis",
+                                                        "subTextColor": "text_color_low_emphasis",
+                                                        "offerValue": "125",
+                                                        "icons": [
+                                                            "InstamartAssets/J&K%20Bank%20(400x400)%20Logo.png",
+                                                            "InstamartAssets/ZET-(400-x-400)-Logo.png"
+                                                        ],
+                                                        "cta": {
+                                                            "link": "https://webviews.swiggy.com/portal-static-page/emi_details/?spin_id=VODG6HASR0&pod_id=1397624&item_type=ITEM_TYPE_PAYMENT_OFFER",
+                                                            "text": "",
+                                                            "type": "",
+                                                            "metaInfo": null,
+                                                            "subtext": "",
+                                                            "disabledText": "",
+                                                            "additionalInfo": null,
+                                                            "strikethroughText": "",
+                                                            "tooltip": null,
+                                                            "dlsType": "",
+                                                            "analytics": null,
+                                                            "creativeId": "",
+                                                            "variant": "",
+                                                            "showText": false
+                                                        },
+                                                        "additionalInfo": null
+                                                    },
+                                                    {
+                                                        "type": "OFFER_TYPE_CARD_CASHBACK",
+                                                        "text": "Get up to {{10%}} cashback with <b>Swiggy HDFC Bank Cards</b>",
+                                                        "subText": "",
+                                                        "textColor": "text_high_emphasis",
+                                                        "subTextColor": "positive",
+                                                        "offerValue": "",
+                                                        "icons": [
+                                                            "InstamartAssets/Cards%20(2).png"
+                                                        ],
+                                                        "cta": {
+                                                            "link": "swiggy://webviewV2?pushScreen=true&webview_url=https://webviews.swiggy.com/orange-card/application_start/",
+                                                            "text": "",
+                                                            "type": "",
+                                                            "metaInfo": null,
+                                                            "subtext": "",
+                                                            "disabledText": "",
+                                                            "additionalInfo": null,
+                                                            "strikethroughText": "",
+                                                            "tooltip": null,
+                                                            "dlsType": "",
+                                                            "analytics": null,
+                                                            "creativeId": "",
+                                                            "variant": "",
+                                                            "showText": false
+                                                        },
+                                                        "additionalInfo": {
+                                                            "text": "Swiggy HDFC Bank Card",
+                                                            "textColor": "",
+                                                            "backgroundColor": "",
+                                                            "offerValue": ""
+                                                        }
+                                                    }
+                                                ],
+                                                "superCategory": "Fruits and Vegetables",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            }
+                                        ],
+                                        "badges": [],
+                                        "source": "",
+                                        "analytics": {
+                                            "screenName": "",
+                                            "context": "{\"itemId\":\"IMVH9074CK\",\"slotAvailability\":true}",
+                                            "objectValue": "",
+                                            "impressionObjectName": "item-impression",
+                                            "clickObjectName": "click-item",
+                                            "attributionContext": "",
+                                            "extraFields": {
+                                                "skuAvailable": "true",
+                                                "storeIDflag": "PRIMARY"
+                                            },
+                                            "position": 0
+                                        },
+                                        "productId": "4CIAR6GSG0",
+                                        "showQuantity": false,
+                                        "adTrackingContext": "",
+                                        "parentProductId": "QB587PUEB5",
+                                        "listingVariantInfo": null,
+                                        "imageBackground": null,
+                                        "viewSimilarCta": null,
+                                        "callouts": [],
+                                        "overlayImageText": "",
+                                        "type": "PRODUCT_TYPE_INVALID",
+                                        "itemCustomization": null
+                                    }
+                                ],
+                                "itemStyle": {
+                                    "width": {
+                                        "type": "TYPE_RELATIVE",
+                                        "value": 0.5,
+                                        "reference": "RELATIVE_DIMENSION_REFERENCE_DEVICE_WIDTH"
+                                    },
+                                    "height": {
+                                        "type": "TYPE_ABSOLUTE",
+                                        "value": 255,
+                                        "reference": "RELATIVE_DIMENSION_REFERENCE_INVALID"
+                                    }
+                                },
+                                "themedItemStyle": null,
+                                "themeType": "THEME_TYPE_INVALID",
+                                "variantAttributes": null,
+                                "macro": [],
+                                "anchorTag": null,
+                                "itemPlaceholder": null,
+                                "cta": {
+                                    "link": "swiggy://stores/instamart/collection-listing?collectionId=428607&custom_back=true&brand=Fruits%20and%20Vegetables",
+                                    "text": "Explore all Fruits and Vegetables items",
+                                    "type": "DEEPLINK",
+                                    "metaInfo": null,
+                                    "subtext": "",
+                                    "disabledText": "",
+                                    "additionalInfo": null,
+                                    "strikethroughText": "",
+                                    "tooltip": null,
+                                    "dlsType": "",
+                                    "analytics": {
+                                        "screenName": "",
+                                        "context": "{}",
+                                        "objectValue": "",
+                                        "impressionObjectName": "impression-menu-widget",
+                                        "clickObjectName": "click-cta",
+                                        "attributionContext": "",
+                                        "extraFields": {
+                                            "collectionId": "428607",
+                                            "widgetId": "271014",
+                                            "widgetIdentifier": "BRAND_CTA"
+                                        },
+                                        "position": 0
+                                    },
+                                    "creativeId": "",
+                                    "variant": "",
+                                    "showText": false
+                                },
+                                "refreshConfig": null,
+                                "callout": null,
+                                "styleAttributes": null
+                            }
+                        },
+                        "footer": null,
+                        "meta": null,
+                        "analytics": {
+                            "screenName": "",
+                            "context": "",
+                            "objectValue": "",
+                            "impressionObjectName": "",
+                            "clickObjectName": "",
+                            "attributionContext": "",
+                            "extraFields": {},
+                            "position": 0
+                        },
+                        "animation": null,
+                        "scrollAnchor": null,
+                        "frequencyCapping": null,
+                        "entityId": "",
+                        "entityType": "",
+                        "showArrow": false,
+                        "showScrollIndicator": false,
+                        "disableEntranceAnimation": false,
+                        "scrollIndicatorConfig": null,
+                        "exploreMore": null
+                    },
+                    "relevance": null
+                }
+            },
+            {
+                "card": {
+                    "card": {
+                        "@type": "type.googleapis.com/swiggy.im.v1.TabularCard",
+                        "title": "Highlights",
+                        "content": {
+                            "IMVH9074CK": {
+                                "lineItems": [
+                                    {
+                                        "title": "Health Benefits",
+                                        "description": "Rich in Beneficial Nutrients that Support a Balanced Diet"
+                                    },
+                                    {
+                                        "title": "Box Contents",
+                                        "description": "1 x Green Kiwi (3 Pieces)"
+                                    },
+                                    {
+                                        "title": "Pack Size",
+                                        "description": "3 Pieces"
+                                    },
+                                    {
+                                        "title": "Packaging Type",
+                                        "description": "Punnet"
+                                    },
+                                    {
+                                        "title": "Source From",
+                                        "description": "Chile"
+                                    },
+                                    {
+                                        "title": "Storage Tip",
+                                        "description": "Refrigerate To Maintain Freshness"
+                                    },
+                                    {
+                                        "title": "Shelf Life (in days)",
+                                        "description": "6"
+                                    },
+                                    {
+                                        "title": "Expiry Date",
+                                        "description": "20 December 2026"
+                                    }
+                                ]
+                            }
+                        },
+                        "expand": false,
+                        "analytics": null
+                    },
+                    "relevance": null
+                }
+            },
+            {
+                "card": {
+                    "card": {
+                        "@type": "type.googleapis.com/swiggy.im.v1.InfoCard",
+                        "title": "Description",
+                        "description": "<ul><li><strong>Sourced from</strong> : Groves of Chile</li><li><strong>Flavour Profile : Vibrantly Tangy and Refreshing -</strong> Features the classic, invigorating \"zing\" of a green kiwi. This bright tartness is beautifully balanced by a sweet, fruity base.</li><li><strong>Texture Profile</strong> : Firm and Juicy, with Crunchy Black Seeds.</li></ul>",
+                        "expand": false,
+                        "viewType": "VIEW_TYPE_INNER",
+                        "analytics": null,
+                        "additionalInfo": [],
+                        "styling": null
+                    },
+                    "relevance": null
+                }
+            },
+            {
+                "card": {
+                    "card": {
+                        "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.GridWidget",
+                        "header": {
+                            "title": "Similar Products",
+                            "subtitle": "",
+                            "action": null,
+                            "imageId": "",
+                            "headerStyling": {
+                                "padding": {
+                                    "left": 16,
+                                    "top": 12,
+                                    "right": 16,
+                                    "bottom": 0
+                                },
+                                "titleSize": 0,
+                                "subtitleSize": 0,
+                                "titleColor": "text_color_high_emphasis",
+                                "subtitleColor": "",
+                                "titleFontName": "FONT_NAME_SUBHEADING2_NEUTRAL_BOLD",
+                                "subtitleTopPadding": 0,
+                                "imageStyle": null,
+                                "showSeparator": false,
+                                "subtitleFontName": "FONT_NAME_INVALID",
+                                "colorMap": {},
+                                "gradientStyle": null,
+                                "alignment": "ALIGNMENT_INVALID"
+                            },
+                            "leadingText": "",
+                            "visibility": false,
+                            "tooltip": "",
+                            "analytics": null,
+                            "collapseConfig": null,
+                            "secondaryAction": null,
+                            "shareCta": null,
+                            "isBackNavigation": false,
+                            "chevronHidden": false,
+                            "subtitlePrefixIcon": "",
+                            "hideHeader": false,
+                            "subtitleV2": "",
+                            "headerIconSize": "",
+                            "headerIconId": "",
+                            "mediaConfig": null,
+                            "sectionIntro": null,
+                            "subtitleSuffixIcon": "",
+                            "titleSuffixIconId": "",
+                            "isClickable": false
+                        },
+                        "layout": {
+                            "rows": 1,
+                            "columns": 8,
+                            "horizontalScrollEnabled": true,
+                            "shouldSnap": false,
+                            "itemSpacing": 8,
+                            "lineSpacing": 0,
+                            "widgetPadding": null,
+                            "containerStyle": {
+                                "containerPadding": {
+                                    "left": 16,
+                                    "top": 12,
+                                    "right": 16,
+                                    "bottom": 12
+                                },
+                                "containerCornerRadius": null,
+                                "containerColor": "",
+                                "containerSeparatorConfig": null,
+                                "containerBackgroundGradient": null,
+                                "elevation": "ELEVATION_LEVEL_INVALID"
+                            },
+                            "viewPort": 0,
+                            "scrollBar": null,
+                            "autoScrollConfig": null,
+                            "separatorConfig": null,
+                            "backgroundColor": "",
+                            "widgetBorderStyle": null,
+                            "widgetTheme": null,
+                            "ordering": "ORDERING_INVALID",
+                            "dotScrollBar": null,
+                            "displayStyle": "",
+                            "backgroundAssetId": "",
+                            "pageScrollBar": null,
+                            "scrollAnimationType": "SCROLL_ANIMATION_TYPE_INVALID",
+                            "foregroundAsset": null,
+                            "isInfiniteScroll": false,
+                            "backgroundInfo": null,
+                            "gyroConfig": null,
+                            "customStyle": null,
+                            "arrowEnabled": false,
+                            "edgeToEdgeScroll": false
+                        },
+                        "id": "271015",
+                        "gridElements": {
+                            "infoWithStyle": {
+                                "@type": "type.googleapis.com/swiggy.im.v1.ItemCollectionCard",
+                                "viewType": "VIEW_TYPE_OPEN_ITEM_COLLECTION_V3",
+                                "items": [
+                                    {
+                                        "displayName": "Imported Red Globe Grapes (Drakshi)",
+                                        "brand": "Fruits and Vegetables",
+                                        "inStock": true,
+                                        "isAvail": true,
+                                        "variations": [
+                                            {
+                                                "skuId": "DAN27N823I",
+                                                "spinId": "VTTLHHZTTK",
+                                                "quantityDescription": "250 g",
+                                                "displayName": "Imported Red Globe Grapes (Drakshi)",
+                                                "brandName": "Fruits and Vegetables",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/ciw/2025/11/20/624d54d4-1fa1-41c8-8ba8-e15d1ca1c6d1_VTTLHHZTTK_MN_20112025.jpg",
+                                                    "e7b183391a0cdcad81c016f751b82f05",
+                                                    "9a9e6b32defd150c44634accaaebc0cb"
+                                                ],
+                                                "listingVariant": true,
+                                                "superSaver": false,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "165",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "132",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "33",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "20% OFF",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": [
+                                                            {
+                                                                "text": "20% OFF",
+                                                                "textColor": "colorPositive"
+                                                            }
+                                                        ]
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Fruits",
+                                                "dimensions": {
+                                                    "lengthInCm": 14,
+                                                    "widthInCm": 11,
+                                                    "heightInCm": 7,
+                                                    "volumeInCc": 1078
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 4,
+                                                    "quantityLimitBreachedMessage": "That\u2019s all we have in stock at the moment!"
+                                                },
+                                                "inventory": {
+                                                    "inStock": true,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 250,
+                                                "volumetricWeight": 0,
+                                                "subCategoryType": "Grapes",
+                                                "secondaryQuantityDescription": "",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "Rich honeyed sweetness with large, plump pulp and a snappy outer skin.",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2025/11/20/624d54d4-1fa1-41c8-8ba8-e15d1ca1c6d1_VTTLHHZTTK_MN_20112025.jpg",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "e7b183391a0cdcad81c016f751b82f05",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "9a9e6b32defd150c44634accaaebc0cb",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [],
+                                                "rating": null,
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [],
+                                                "superCategory": "Fruits and Vegetables",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            }
+                                        ],
+                                        "badges": [],
+                                        "source": "",
+                                        "analytics": {
+                                            "screenName": "",
+                                            "context": "{\"itemId\":\"DAN27N823I\",\"parentPid\":\"4CIAR6GSG0\",\"slotAvailability\":true}",
+                                            "objectValue": "",
+                                            "impressionObjectName": "item-impression",
+                                            "clickObjectName": "click-item",
+                                            "attributionContext": "",
+                                            "extraFields": {
+                                                "skuAvailable": "true",
+                                                "storeIDflag": "PRIMARY"
+                                            },
+                                            "position": 0
+                                        },
+                                        "productId": "OHLFU8GV7P",
+                                        "showQuantity": false,
+                                        "adTrackingContext": "",
+                                        "parentProductId": "COS2AVKNBC",
+                                        "listingVariantInfo": null,
+                                        "imageBackground": null,
+                                        "viewSimilarCta": null,
+                                        "callouts": [],
+                                        "overlayImageText": "",
+                                        "type": "PRODUCT_TYPE_INVALID",
+                                        "itemCustomization": null
+                                    },
+                                    {
+                                        "displayName": "Muscat Shine Green Grapes (Drakshi)",
+                                        "brand": "Fruits and Vegetables",
+                                        "inStock": true,
+                                        "isAvail": true,
+                                        "variations": [
+                                            {
+                                                "skuId": "X6KML2BL90",
+                                                "spinId": "1NN4QYS1M8",
+                                                "quantityDescription": "1 Pack",
+                                                "displayName": "Muscat Shine Green Grapes (Drakshi)",
+                                                "brandName": "Fruits and Vegetables",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/CIW/2026/7/11/25aee220-8bdf-4066-bd1c-7c7d28d6cb29_1NN4QYS1M8_1.jpg",
+                                                    "NI_CATALOG/IMAGES/CIW/2025/9/9/01eb8924-c5bd-4839-87d0-3ed36a57cf8f_26727_2.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2025/9/9/ea635760-7f5c-40e3-a422-5a3d14b248d7_26727_3.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2025/9/9/17030760-6a68-4e70-89d0-d7a179fda7ea_26727_4.png"
+                                                ],
+                                                "listingVariant": true,
+                                                "superSaver": false,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "209",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "130",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "79",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "37% OFF",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": [
+                                                            {
+                                                                "text": "37% OFF",
+                                                                "textColor": "colorPositive"
+                                                            }
+                                                        ]
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Fruits",
+                                                "dimensions": {
+                                                    "lengthInCm": 500,
+                                                    "widthInCm": 1,
+                                                    "heightInCm": 1,
+                                                    "volumeInCc": 500
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 1,
+                                                    "quantityLimitBreachedMessage": "That\u2019s all we have in stock at the moment!"
+                                                },
+                                                "inventory": {
+                                                    "inStock": true,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 250,
+                                                "volumetricWeight": 0,
+                                                "subCategoryType": "Grapes",
+                                                "secondaryQuantityDescription": "200 - 250 g",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "Crisp & ultra\u2011sweet, fragrant aroma, pop\u2011in snack.",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/7/11/25aee220-8bdf-4066-bd1c-7c7d28d6cb29_1NN4QYS1M8_1.jpg",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2025/9/9/01eb8924-c5bd-4839-87d0-3ed36a57cf8f_26727_2.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2025/9/9/ea635760-7f5c-40e3-a422-5a3d14b248d7_26727_3.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2025/9/9/17030760-6a68-4e70-89d0-d7a179fda7ea_26727_4.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [],
+                                                "rating": null,
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [],
+                                                "superCategory": "Fruits and Vegetables",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            }
+                                        ],
+                                        "badges": [],
+                                        "source": "",
+                                        "analytics": {
+                                            "screenName": "",
+                                            "context": "{\"itemId\":\"X6KML2BL90\",\"parentPid\":\"4CIAR6GSG0\",\"slotAvailability\":true}",
+                                            "objectValue": "",
+                                            "impressionObjectName": "item-impression",
+                                            "clickObjectName": "click-item",
+                                            "attributionContext": "",
+                                            "extraFields": {
+                                                "skuAvailable": "true",
+                                                "storeIDflag": "PRIMARY"
+                                            },
+                                            "position": 0
+                                        },
+                                        "productId": "GYM0AVLB4G",
+                                        "showQuantity": false,
+                                        "adTrackingContext": "",
+                                        "parentProductId": "SGUSM4RHBW",
+                                        "listingVariantInfo": null,
+                                        "imageBackground": null,
+                                        "viewSimilarCta": null,
+                                        "callouts": [],
+                                        "overlayImageText": "",
+                                        "type": "PRODUCT_TYPE_INVALID",
+                                        "itemCustomization": null
+                                    },
+                                    {
+                                        "displayName": "Lady Red Papaya (Kappalanga (Omakka)",
+                                        "brand": "Fruits and Vegetables",
+                                        "inStock": true,
+                                        "isAvail": true,
+                                        "variations": [
+                                            {
+                                                "skuId": "18MXGAHPI9",
+                                                "spinId": "CGNMT6PLI2",
+                                                "quantityDescription": "1 Medium",
+                                                "displayName": "Lady Red Papaya (Kappalanga (Omakka)",
+                                                "brandName": "Fruits and Vegetables",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/ciw/2025/12/19/9a5aec9b-6715-4766-a0da-992f87c68ad6_CGNMT6PLI2_MN_18122025.png",
+                                                    "f2809b3126086a83c90962bbf70efb0c"
+                                                ],
+                                                "listingVariant": true,
+                                                "superSaver": false,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "121",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "93",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "28",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "23% OFF",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": [
+                                                            {
+                                                                "text": "23% OFF",
+                                                                "textColor": "colorPositive"
+                                                            }
+                                                        ]
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Fruits",
+                                                "dimensions": {
+                                                    "lengthInCm": 2000,
+                                                    "widthInCm": 1,
+                                                    "heightInCm": 1,
+                                                    "volumeInCc": 2000
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 1,
+                                                    "quantityLimitBreachedMessage": "That\u2019s all we have in stock at the moment!"
+                                                },
+                                                "inventory": {
+                                                    "inStock": true,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 1000,
+                                                "volumetricWeight": 0,
+                                                "subCategoryType": "Papaya",
+                                                "secondaryQuantityDescription": "1 - 1.6 kg",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "Ripens in 1-2 days",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2025/12/19/9a5aec9b-6715-4766-a0da-992f87c68ad6_CGNMT6PLI2_MN_18122025.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "f2809b3126086a83c90962bbf70efb0c",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [
+                                                    "Vit C Loaded"
+                                                ],
+                                                "rating": null,
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [],
+                                                "superCategory": "Fruits and Vegetables",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            }
+                                        ],
+                                        "badges": [],
+                                        "source": "",
+                                        "analytics": {
+                                            "screenName": "",
+                                            "context": "{\"itemId\":\"18MXGAHPI9\",\"parentPid\":\"4CIAR6GSG0\",\"slotAvailability\":true}",
+                                            "objectValue": "",
+                                            "impressionObjectName": "item-impression",
+                                            "clickObjectName": "click-item",
+                                            "attributionContext": "",
+                                            "extraFields": {
+                                                "skuAvailable": "true",
+                                                "storeIDflag": "PRIMARY"
+                                            },
+                                            "position": 0
+                                        },
+                                        "productId": "X6SSJHKVRS",
+                                        "showQuantity": false,
+                                        "adTrackingContext": "",
+                                        "parentProductId": "2SNUC5UB30",
+                                        "listingVariantInfo": null,
+                                        "imageBackground": null,
+                                        "viewSimilarCta": null,
+                                        "callouts": [],
+                                        "overlayImageText": "",
+                                        "type": "PRODUCT_TYPE_INVALID",
+                                        "itemCustomization": null
+                                    },
+                                    {
+                                        "displayName": "Semi ripe Chikoo (Sapota)",
+                                        "brand": "Fruits and Vegetables",
+                                        "inStock": true,
+                                        "isAvail": true,
+                                        "variations": [
+                                            {
+                                                "skuId": "42KDJ32L2O",
+                                                "spinId": "870FD4TH6C",
+                                                "quantityDescription": "500 g",
+                                                "displayName": "Semi ripe Chikoo (Sapota)",
+                                                "brandName": "Fruits and Vegetables",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/CIW/2026/3/24/dd4d0c30-12e9-4a20-a0f0-42edaa0ece8e_1116_1.JPG",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/3/24/bbcf97ce-28d2-4dfa-8107-c44b4b40d7d5_1116_2.JPG",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/3/24/b556ba16-9755-4e7b-9436-5fd3dde8f099_1116_3.JPG",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/3/24/ca66c4c4-c385-417b-bac9-28af3803dfb4_1116_4.JPG"
+                                                ],
+                                                "listingVariant": true,
+                                                "superSaver": false,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "100",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "80",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "20",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "20% OFF",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": [
+                                                            {
+                                                                "text": "20% OFF",
+                                                                "textColor": "colorPositive"
+                                                            }
+                                                        ]
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Fruits",
+                                                "dimensions": {
+                                                    "lengthInCm": 19,
+                                                    "widthInCm": 13,
+                                                    "heightInCm": 8,
+                                                    "volumeInCc": 1976
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 1,
+                                                    "quantityLimitBreachedMessage": "That\u2019s all we have in stock at the moment!"
+                                                },
+                                                "inventory": {
+                                                    "inStock": true,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 500,
+                                                "volumetricWeight": 0,
+                                                "subCategoryType": "Chikoo",
+                                                "secondaryQuantityDescription": "",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "Brown Skin, grainy texture, rich malty caramel taste",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/3/24/dd4d0c30-12e9-4a20-a0f0-42edaa0ece8e_1116_1.JPG",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/3/24/bbcf97ce-28d2-4dfa-8107-c44b4b40d7d5_1116_2.JPG",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/3/24/b556ba16-9755-4e7b-9436-5fd3dde8f099_1116_3.JPG",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/3/24/ca66c4c4-c385-417b-bac9-28af3803dfb4_1116_4.JPG",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [],
+                                                "rating": null,
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [],
+                                                "superCategory": "Fruits and Vegetables",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            }
+                                        ],
+                                        "badges": [],
+                                        "source": "",
+                                        "analytics": {
+                                            "screenName": "",
+                                            "context": "{\"itemId\":\"42KDJ32L2O\",\"parentPid\":\"4CIAR6GSG0\",\"slotAvailability\":true}",
+                                            "objectValue": "",
+                                            "impressionObjectName": "item-impression",
+                                            "clickObjectName": "click-item",
+                                            "attributionContext": "",
+                                            "extraFields": {
+                                                "skuAvailable": "true",
+                                                "storeIDflag": "PRIMARY"
+                                            },
+                                            "position": 0
+                                        },
+                                        "productId": "QM6TKWBHJ9",
+                                        "showQuantity": false,
+                                        "adTrackingContext": "",
+                                        "parentProductId": "AN87IO6JC4",
+                                        "listingVariantInfo": null,
+                                        "imageBackground": null,
+                                        "viewSimilarCta": null,
+                                        "callouts": [],
+                                        "overlayImageText": "",
+                                        "type": "PRODUCT_TYPE_INVALID",
+                                        "itemCustomization": null
+                                    },
+                                    {
+                                        "displayName": "Nagpur Orange (Kittale Hannu)",
+                                        "brand": "Fruits and Vegetables",
+                                        "inStock": true,
+                                        "isAvail": true,
+                                        "variations": [
+                                            {
+                                                "skuId": "FYI3HKYHU6",
+                                                "spinId": "81IPPGQMG9",
+                                                "quantityDescription": "500 g",
+                                                "displayName": "Nagpur Orange (Kittale Hannu)",
+                                                "brandName": "Fruits and Vegetables",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/ciw/2026/10/9/6df9acc4-0223-4d8b-ba1f-0499cd90986c_1100_1_MN_e0494e90-af57-4d19-a527-ecb6c3653ee2.jpg",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/10/9/09ae07b1-20c4-4dc1-babc-50465f6a5344_1100_2_AL1_73401cee-ff4f-4f88-8d5b-c62051bd5c49.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/3/24/a453cf27-3f85-4f53-9da8-30c211f286ad_1100_3.JPG",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/3/24/76b8a2ae-1829-45ba-bccb-5ea64b032ff5_1100_4.JPG"
+                                                ],
+                                                "listingVariant": true,
+                                                "superSaver": false,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "68",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "64",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "4",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "5% OFF",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": [
+                                                            {
+                                                                "text": "5% OFF",
+                                                                "textColor": "colorPositive"
+                                                            }
+                                                        ]
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Fruits",
+                                                "dimensions": {
+                                                    "lengthInCm": 7,
+                                                    "widthInCm": 7,
+                                                    "heightInCm": 7,
+                                                    "volumeInCc": 343
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 2,
+                                                    "quantityLimitBreachedMessage": "That\u2019s all we have in stock at the moment!"
+                                                },
+                                                "inventory": {
+                                                    "inStock": true,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 500,
+                                                "volumetricWeight": 0,
+                                                "subCategoryType": "Orange",
+                                                "secondaryQuantityDescription": "3 - 4 Pieces",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "Sharp and tangy with mild sourness, loose peel, and tender, fibrous pulp.",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/10/9/6df9acc4-0223-4d8b-ba1f-0499cd90986c_1100_1_MN_e0494e90-af57-4d19-a527-ecb6c3653ee2.jpg",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/10/9/09ae07b1-20c4-4dc1-babc-50465f6a5344_1100_2_AL1_73401cee-ff4f-4f88-8d5b-c62051bd5c49.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/3/24/a453cf27-3f85-4f53-9da8-30c211f286ad_1100_3.JPG",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/3/24/76b8a2ae-1829-45ba-bccb-5ea64b032ff5_1100_4.JPG",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [
+                                                    "Vit C Loaded"
+                                                ],
+                                                "rating": null,
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [],
+                                                "superCategory": "Fruits and Vegetables",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            }
+                                        ],
+                                        "badges": [],
+                                        "source": "",
+                                        "analytics": {
+                                            "screenName": "",
+                                            "context": "{\"itemId\":\"FYI3HKYHU6\",\"parentPid\":\"4CIAR6GSG0\",\"slotAvailability\":true}",
+                                            "objectValue": "",
+                                            "impressionObjectName": "item-impression",
+                                            "clickObjectName": "click-item",
+                                            "attributionContext": "",
+                                            "extraFields": {
+                                                "skuAvailable": "true",
+                                                "storeIDflag": "PRIMARY"
+                                            },
+                                            "position": 0
+                                        },
+                                        "productId": "83V60OMYK2",
+                                        "showQuantity": false,
+                                        "adTrackingContext": "",
+                                        "parentProductId": "0Z0JTCKL5D",
+                                        "listingVariantInfo": null,
+                                        "imageBackground": null,
+                                        "viewSimilarCta": null,
+                                        "callouts": [],
+                                        "overlayImageText": "",
+                                        "type": "PRODUCT_TYPE_INVALID",
+                                        "itemCustomization": null
+                                    },
+                                    {
+                                        "displayName": "Muskmelon (Karbuja)",
+                                        "brand": "Fruits and Vegetables",
+                                        "inStock": true,
+                                        "isAvail": true,
+                                        "variations": [
+                                            {
+                                                "skuId": "PDFMMQQYV1",
+                                                "spinId": "IBGAYN9L2N",
+                                                "quantityDescription": "1 Piece x 2",
+                                                "displayName": "Muskmelon (Karbuja)",
+                                                "brandName": "Fruits and Vegetables",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/CIW/2026/7/11/6895eaa1-01fc-4b58-969b-9ea17b6513d0_PC7T7WC9K1_1.jpg",
+                                                    "fea1e9721c3a9211062a98dd409c3730"
+                                                ],
+                                                "listingVariant": false,
+                                                "superSaver": true,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "152",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "150",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "75/piece",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "2",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "1% OFF",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": [
+                                                            {
+                                                                "text": "1% OFF",
+                                                                "textColor": "colorPositive"
+                                                            }
+                                                        ]
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Fruits",
+                                                "dimensions": {
+                                                    "lengthInCm": 15,
+                                                    "widthInCm": 30,
+                                                    "heightInCm": 15,
+                                                    "volumeInCc": 6750
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 1,
+                                                    "quantityLimitBreachedMessage": "That\u2019s all we have in stock at the moment!"
+                                                },
+                                                "inventory": {
+                                                    "inStock": true,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 1600,
+                                                "volumetricWeight": 0,
+                                                "subCategoryType": "Muskmelon",
+                                                "secondaryQuantityDescription": "600 - 900 g",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "Musky aroma, thick vibrant orange flesh and melt in mouth refreshing bite",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/7/11/6895eaa1-01fc-4b58-969b-9ea17b6513d0_PC7T7WC9K1_1.jpg",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "fea1e9721c3a9211062a98dd409c3730",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [],
+                                                "rating": null,
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [],
+                                                "superCategory": "Fruits and Vegetables",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            },
+                                            {
+                                                "skuId": "0BNW5ULLSA",
+                                                "spinId": "PC7T7WC9K1",
+                                                "quantityDescription": "1 Piece",
+                                                "displayName": "Muskmelon (Karbuja)",
+                                                "brandName": "Fruits and Vegetables",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/CIW/2026/7/11/6895eaa1-01fc-4b58-969b-9ea17b6513d0_PC7T7WC9K1_1.jpg",
+                                                    "fea1e9721c3a9211062a98dd409c3730"
+                                                ],
+                                                "listingVariant": true,
+                                                "superSaver": false,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "76",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "76",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "0",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": []
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Fruits",
+                                                "dimensions": {
+                                                    "lengthInCm": 15,
+                                                    "widthInCm": 15,
+                                                    "heightInCm": 15,
+                                                    "volumeInCc": 3375
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 2,
+                                                    "quantityLimitBreachedMessage": "That\u2019s all we have in stock at the moment!"
+                                                },
+                                                "inventory": {
+                                                    "inStock": true,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 800,
+                                                "volumetricWeight": 0,
+                                                "subCategoryType": "Muskmelon",
+                                                "secondaryQuantityDescription": "600 - 900 g",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "Musky aroma, thick vibrant orange flesh and melt in mouth refreshing bite",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/7/11/6895eaa1-01fc-4b58-969b-9ea17b6513d0_PC7T7WC9K1_1.jpg",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "fea1e9721c3a9211062a98dd409c3730",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [],
+                                                "rating": null,
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [],
+                                                "superCategory": "Fruits and Vegetables",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            }
+                                        ],
+                                        "badges": [],
+                                        "source": "",
+                                        "analytics": {
+                                            "screenName": "",
+                                            "context": "{\"itemId\":\"0BNW5ULLSA\",\"parentPid\":\"4CIAR6GSG0\",\"slotAvailability\":true}",
+                                            "objectValue": "",
+                                            "impressionObjectName": "item-impression",
+                                            "clickObjectName": "click-item",
+                                            "attributionContext": "",
+                                            "extraFields": {
+                                                "skuAvailable": "true",
+                                                "storeIDflag": "PRIMARY"
+                                            },
+                                            "position": 0
+                                        },
+                                        "productId": "I0UKZ781P5",
+                                        "showQuantity": false,
+                                        "adTrackingContext": "",
+                                        "parentProductId": "LT3G5592SV",
+                                        "listingVariantInfo": null,
+                                        "imageBackground": null,
+                                        "viewSimilarCta": null,
+                                        "callouts": [],
+                                        "overlayImageText": "",
+                                        "type": "PRODUCT_TYPE_INVALID",
+                                        "itemCustomization": null
+                                    },
+                                    {
+                                        "displayName": "Sweet Royal Gala Apple (Sebu)",
+                                        "brand": "Fruits and Vegetables",
+                                        "inStock": true,
+                                        "isAvail": true,
+                                        "variations": [
+                                            {
+                                                "skuId": "6MRDX0CT6J",
+                                                "spinId": "6ZO1QRS8O3",
+                                                "quantityDescription": "2 Pieces",
+                                                "displayName": "Sweet Royal Gala Apple (Sebu)",
+                                                "brandName": "Fruits and Vegetables",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/CIW/2026/7/11/d15d5317-eb6b-4a1b-b5d3-79a01f81fb12_6ZO1QRS8O3_1.jpg",
+                                                    "NI_CATALOG/IMAGES/CIW/2025/11/18/ae0124e1-9fd9-4be0-b184-b8da7151ffef_Apple1.png",
+                                                    "fc0521206ea0ed3c550f4d9a729644ec"
+                                                ],
+                                                "listingVariant": true,
+                                                "superSaver": false,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "160",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "103",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "57",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "35% OFF",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": [
+                                                            {
+                                                                "text": "35% OFF",
+                                                                "textColor": "colorPositive"
+                                                            }
+                                                        ]
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Fruits",
+                                                "dimensions": {
+                                                    "lengthInCm": 15,
+                                                    "widthInCm": 8,
+                                                    "heightInCm": 8,
+                                                    "volumeInCc": 960
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 1,
+                                                    "quantityLimitBreachedMessage": "That\u2019s all we have in stock at the moment!"
+                                                },
+                                                "inventory": {
+                                                    "inStock": true,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 320,
+                                                "volumetricWeight": 0,
+                                                "subCategoryType": "Apple",
+                                                "secondaryQuantityDescription": "250 - 350 g",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "Bright red, crisp, and sweet with a smooth texture",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/7/11/d15d5317-eb6b-4a1b-b5d3-79a01f81fb12_6ZO1QRS8O3_1.jpg",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2025/11/18/ae0124e1-9fd9-4be0-b184-b8da7151ffef_Apple1.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "fc0521206ea0ed3c550f4d9a729644ec",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [],
+                                                "rating": null,
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [],
+                                                "superCategory": "Fruits and Vegetables",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            }
+                                        ],
+                                        "badges": [],
+                                        "source": "",
+                                        "analytics": {
+                                            "screenName": "",
+                                            "context": "{\"itemId\":\"6MRDX0CT6J\",\"parentPid\":\"4CIAR6GSG0\",\"slotAvailability\":true}",
+                                            "objectValue": "",
+                                            "impressionObjectName": "item-impression",
+                                            "clickObjectName": "click-item",
+                                            "attributionContext": "",
+                                            "extraFields": {
+                                                "skuAvailable": "true",
+                                                "storeIDflag": "PRIMARY"
+                                            },
+                                            "position": 0
+                                        },
+                                        "productId": "X7L4VSY9CN",
+                                        "showQuantity": false,
+                                        "adTrackingContext": "",
+                                        "parentProductId": "PYP0REILK8",
+                                        "listingVariantInfo": null,
+                                        "imageBackground": null,
+                                        "viewSimilarCta": null,
+                                        "callouts": [],
+                                        "overlayImageText": "",
+                                        "type": "PRODUCT_TYPE_INVALID",
+                                        "itemCustomization": null
+                                    },
+                                    {
+                                        "displayName": "Guava Indian (Seebe Hannu)",
+                                        "brand": "Fruits and Vegetables",
+                                        "inStock": true,
+                                        "isAvail": true,
+                                        "variations": [
+                                            {
+                                                "skuId": "ILHD463GTP",
+                                                "spinId": "T7Q5SLDT4M",
+                                                "quantityDescription": "500 g",
+                                                "displayName": "Guava Indian (Seebe Hannu)",
+                                                "brandName": "Fruits and Vegetables",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/CIW/2026/7/11/acd18bb7-7d99-4c54-a0fd-8e9b0a208e61_T7Q5SLDT4M_1.jpg",
+                                                    "e25752e7da31b3040e8815a5ad7f2df5"
+                                                ],
+                                                "listingVariant": true,
+                                                "superSaver": false,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "121",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "62",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "59",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "48% OFF",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": [
+                                                            {
+                                                                "text": "48% OFF",
+                                                                "textColor": "colorPositive"
+                                                            }
+                                                        ]
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Fruits",
+                                                "dimensions": {
+                                                    "lengthInCm": 20,
+                                                    "widthInCm": 14,
+                                                    "heightInCm": 8,
+                                                    "volumeInCc": 2240
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 1,
+                                                    "quantityLimitBreachedMessage": "That\u2019s all we have in stock at the moment!"
+                                                },
+                                                "inventory": {
+                                                    "inStock": true,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 500,
+                                                "volumetricWeight": 0,
+                                                "subCategoryType": "Guava",
+                                                "secondaryQuantityDescription": "",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "Crispy, edible seeds with moderate juiciness, pair with salt and chilli powder.",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/7/11/acd18bb7-7d99-4c54-a0fd-8e9b0a208e61_T7Q5SLDT4M_1.jpg",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "e25752e7da31b3040e8815a5ad7f2df5",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [
+                                                    "Vit C Loaded"
+                                                ],
+                                                "rating": null,
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [],
+                                                "superCategory": "Fruits and Vegetables",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            }
+                                        ],
+                                        "badges": [],
+                                        "source": "",
+                                        "analytics": {
+                                            "screenName": "",
+                                            "context": "{\"itemId\":\"ILHD463GTP\",\"parentPid\":\"4CIAR6GSG0\",\"slotAvailability\":true}",
+                                            "objectValue": "",
+                                            "impressionObjectName": "item-impression",
+                                            "clickObjectName": "click-item",
+                                            "attributionContext": "",
+                                            "extraFields": {
+                                                "skuAvailable": "true",
+                                                "storeIDflag": "PRIMARY"
+                                            },
+                                            "position": 0
+                                        },
+                                        "productId": "NIRO6Q3U17",
+                                        "showQuantity": false,
+                                        "adTrackingContext": "",
+                                        "parentProductId": "B82HO2MNEF",
+                                        "listingVariantInfo": null,
+                                        "imageBackground": null,
+                                        "viewSimilarCta": null,
+                                        "callouts": [],
+                                        "overlayImageText": "",
+                                        "type": "PRODUCT_TYPE_INVALID",
+                                        "itemCustomization": null
+                                    }
+                                ],
+                                "itemStyle": {
+                                    "width": {
+                                        "type": "TYPE_RELATIVE",
+                                        "value": 0.333,
+                                        "reference": "RELATIVE_DIMENSION_REFERENCE_CONTAINER_WIDTH"
+                                    },
+                                    "height": {
+                                        "type": "TYPE_RELATIVE",
+                                        "value": 1,
+                                        "reference": "RELATIVE_DIMENSION_REFERENCE_WIDTH"
+                                    }
+                                },
+                                "themedItemStyle": null,
+                                "themeType": "THEME_TYPE_INVALID",
+                                "variantAttributes": null,
+                                "macro": [],
+                                "anchorTag": null,
+                                "itemPlaceholder": null,
+                                "cta": null,
+                                "refreshConfig": null,
+                                "callout": null,
+                                "styleAttributes": null
+                            }
+                        },
+                        "footer": null,
+                        "meta": null,
+                        "analytics": {
+                            "screenName": "",
+                            "context": "{\"parentPid\":\"4CIAR6GSG0\"}",
+                            "objectValue": "",
+                            "impressionObjectName": "impression-menu-widget",
+                            "clickObjectName": "click-cta",
+                            "attributionContext": "",
+                            "extraFields": {
+                                "collectionId": "95131",
+                                "widgetId": "271015"
+                            },
+                            "position": 0
+                        },
+                        "animation": null,
+                        "scrollAnchor": null,
+                        "frequencyCapping": null,
+                        "entityId": "271015",
+                        "entityType": "IM_WIDGET",
+                        "showArrow": false,
+                        "showScrollIndicator": false,
+                        "disableEntranceAnimation": false,
+                        "scrollIndicatorConfig": null,
+                        "exploreMore": null
+                    },
+                    "relevance": null
+                }
+            },
+            {
+                "card": {
+                    "card": {
+                        "@type": "type.googleapis.com/swiggy.im.v1.InfoCard",
+                        "title": "Seller Details",
+                        "description": "<p>Seller Name: Swinsta Ent Pvt Ltd - Dharampeth<br>FSSAI Number: 11525056000034<br>Address: Gf,CTS No. 135, Village Pandhrabodi, Nagpur, Maharashtra, 440010<br><br>Customer Care: instamart.support@swiggy.in</p>",
+                        "expand": true,
+                        "viewType": "VIEW_TYPE_OUTER",
+                        "analytics": null,
+                        "additionalInfo": [],
+                        "styling": null
+                    },
+                    "relevance": null
+                }
+            },
+            {
+                "card": {
+                    "card": {
+                        "@type": "type.googleapis.com/swiggy.im.v1.InfoCard",
+                        "title": "Other Information",
+                        "description": "<p>Country Of Origin: India. The Shelf life of this product is 4 days from the date of manufacture or packed by.The image(s) shown are representative of the actual product. While every effort has been made to maintain accurate and up to date product related content, it is recommended to read product labels, batch and manufacturing/packing details along with warnings and directions before using or consuming a packed product. For other products or any additional information, please contact the seller and in case you wish to contact the manufacturer/packer, the address mentioned on the product label should be used.</p>",
+                        "expand": true,
+                        "viewType": "VIEW_TYPE_OUTER",
+                        "analytics": null,
+                        "additionalInfo": [],
+                        "styling": null
+                    },
+                    "relevance": null
+                }
+            }
+        ],
+        "communication": null,
+        "firstOffsetRequest": true,
+        "ribbons": [],
+        "cacheExpiryTime": 300,
+        "nextFetch": 0,
+        "configs": {
+            "IM_PAGE_CONFIGS": {
+                "configInfo": [
+                    {
+                        "card": {
+                            "@type": "type.googleapis.com/swiggy.im.v1.PageConfigs",
+                            "serviceabilityStatus": "",
+                            "serviceabilityType": "",
+                            "layoutId": 31250,
+                            "podDetails": {
+                                "podId": "1397624",
+                                "cartConstraints": {
+                                    "maxAllowedItemCount": 200,
+                                    "maxAllowedWeightInGrams": 38000,
+                                    "maxAllowedVolumeInCc": 100000,
+                                    "bulkCartConstraints": {
+                                        "minItemCount": 200,
+                                        "minWeightInGrams": 15000
+                                    }
+                                },
+                                "priority": "PRIORITY_INVALID",
+                                "serviceabilityDetails": null,
+                                "bucketId": "",
+                                "itemFulfilmentPriority": 0
+                            },
+                            "podDetailsList": [
+                                {
+                                    "podId": "1397624",
+                                    "cartConstraints": {
+                                        "maxAllowedItemCount": 200,
+                                        "maxAllowedWeightInGrams": 38000,
+                                        "maxAllowedVolumeInCc": 100000,
+                                        "bulkCartConstraints": {
+                                            "minItemCount": 200,
+                                            "minWeightInGrams": 15000
+                                        }
+                                    },
+                                    "priority": "PRIORITY_PRIMARY",
+                                    "serviceabilityDetails": null,
+                                    "bucketId": "",
+                                    "itemFulfilmentPriority": 0
+                                }
+                            ],
+                            "discountInfo": null,
+                            "showImLauncherDialog": false,
+                            "metaInfo": "",
+                            "showAiSearchResults": false,
+                            "contextualDiscoveryWidgetShownOnSrp": false,
+                            "cartConstraints": {
+                                "maxAllowedItemCount": 200,
+                                "maxAllowedWeightInGrams": 38000,
+                                "maxAllowedVolumeInCc": 100000,
+                                "bulkCartConstraints": {
+                                    "minItemCount": 200,
+                                    "minWeightInGrams": 15000
+                                }
+                            },
+                            "featureFlags": null,
+                            "printDetails": null,
+                            "encodedLoyaltyCtx": "",
+                            "themeConfig": null,
+                            "widgetPaginationState": "",
+                            "userPassDetails": null,
+                            "eligibleForTobaccoHalfCard": false,
+                            "aiSearchEligible": false,
+                            "bxgyVersion": "BXGY_VERSION_INVALID"
+                        },
+                        "relevance": null
+                    }
+                ]
+            }
+        },
+        "hasFooter": false,
+        "encodedIrctcInfo": "",
+        "searchResultsOffset": "0",
+        "isOnboarded": false,
+        "poiType": "",
+        "analytics": null,
+        "requestId": "97336853-50a9-4286-8e50-a265a4639e9a",
+        "statusCode": 0
+    },
+    "statusCode": 0
+}

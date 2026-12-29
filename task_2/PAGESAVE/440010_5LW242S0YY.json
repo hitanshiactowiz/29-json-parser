@@ -1,0 +1,721 @@
+{
+    "data": {
+        "statusMessage": "",
+        "pageOffset": null,
+        "cards": [
+            {
+                "card": {
+                    "card": {
+                        "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.GridWidget",
+                        "header": null,
+                        "layout": {
+                            "rows": 1,
+                            "columns": 1,
+                            "horizontalScrollEnabled": false,
+                            "shouldSnap": false,
+                            "itemSpacing": 0,
+                            "lineSpacing": 0,
+                            "widgetPadding": null,
+                            "containerStyle": {
+                                "containerPadding": {
+                                    "left": 12,
+                                    "top": 0,
+                                    "right": 12,
+                                    "bottom": 18
+                                },
+                                "containerCornerRadius": null,
+                                "containerColor": "",
+                                "containerSeparatorConfig": null,
+                                "containerBackgroundGradient": null,
+                                "elevation": "ELEVATION_LEVEL_INVALID"
+                            },
+                            "viewPort": 0,
+                            "scrollBar": null,
+                            "autoScrollConfig": null,
+                            "separatorConfig": null,
+                            "backgroundColor": "",
+                            "widgetBorderStyle": null,
+                            "widgetTheme": null,
+                            "ordering": "ORDERING_INVALID",
+                            "dotScrollBar": null,
+                            "displayStyle": "",
+                            "backgroundAssetId": "",
+                            "pageScrollBar": null,
+                            "scrollAnimationType": "SCROLL_ANIMATION_TYPE_INVALID",
+                            "foregroundAsset": null,
+                            "isInfiniteScroll": false,
+                            "backgroundInfo": null,
+                            "gyroConfig": null,
+                            "customStyle": null,
+                            "arrowEnabled": false,
+                            "edgeToEdgeScroll": false
+                        },
+                        "id": "",
+                        "gridElements": {
+                            "infoWithStyle": {
+                                "@type": "type.googleapis.com/swiggy.im.v1.ItemCollectionCard",
+                                "viewType": "VIEW_TYPE_FULL_WIDTH",
+                                "items": [
+                                    {
+                                        "displayName": "iD Fresh Soft & Creamy Paneer",
+                                        "brand": "iD Fresh",
+                                        "inStock": false,
+                                        "isAvail": true,
+                                        "variations": [
+                                            {
+                                                "skuId": "0D9QMHF2R5",
+                                                "spinId": "F225Z4ST2U",
+                                                "quantityDescription": "200 g x 2",
+                                                "displayName": "iD Fresh Soft & Creamy Paneer",
+                                                "brandName": "iD Fresh",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/ciw/2025/12/17/5ce1e87a-da43-4823-9bcc-2c662b19f9fd_YCL3VS7SEO_MN_17122025.png",
+                                                    "3d01c5d91a9bfbe0848b8366a260f8db",
+                                                    "oxvbhcmt3a3ka6sdnxul",
+                                                    "bkyxg0z4by4gskfkuyni"
+                                                ],
+                                                "listingVariant": true,
+                                                "superSaver": true,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "280",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "255",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "63.8/100 g",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "25",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "8% OFF",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": [
+                                                            {
+                                                                "text": "8% OFF",
+                                                                "textColor": "colorPositive"
+                                                            }
+                                                        ]
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Paneer and Cream",
+                                                "dimensions": {
+                                                    "lengthInCm": 15,
+                                                    "widthInCm": 24,
+                                                    "heightInCm": 3,
+                                                    "volumeInCc": 1080
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 0,
+                                                    "quantityLimitBreachedMessage": "That\u2019s all we have in stock at the moment!"
+                                                },
+                                                "inventory": {
+                                                    "inStock": false,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 400,
+                                                "volumetricWeight": 0,
+                                                "subCategoryType": "Paneer",
+                                                "secondaryQuantityDescription": "",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "Fresh & Silky Soft Paneer",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2025/12/17/5ce1e87a-da43-4823-9bcc-2c662b19f9fd_YCL3VS7SEO_MN_17122025.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "3d01c5d91a9bfbe0848b8366a260f8db",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "oxvbhcmt3a3ka6sdnxul",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "bkyxg0z4by4gskfkuyni",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [],
+                                                "rating": {
+                                                    "value": "4.4",
+                                                    "valueColor": "positive",
+                                                    "count": "8.4k",
+                                                    "backgroundColor": "#DFF9EE",
+                                                    "bgGradient": null,
+                                                    "ratingIconColor": "",
+                                                    "ratingCountTextColor": "",
+                                                    "ratingFontName": "FONT_NAME_INVALID",
+                                                    "ratingCountFontName": "FONT_NAME_INVALID"
+                                                },
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [
+                                                    {
+                                                        "type": "OFFER_TYPE_PAYMENT_OFFER",
+                                                        "text": "\u20b9125 OFF",
+                                                        "subText": "Payment Offers",
+                                                        "textColor": "text_color_highest_emphasis",
+                                                        "subTextColor": "text_color_low_emphasis",
+                                                        "offerValue": "125",
+                                                        "icons": [
+                                                            "InstamartAssets/J&K%20Bank%20(400x400)%20Logo.png",
+                                                            "InstamartAssets/ZET-(400-x-400)-Logo.png"
+                                                        ],
+                                                        "cta": {
+                                                            "link": "https://webviews.swiggy.com/portal-static-page/emi_details/?spin_id=F225Z4ST2U&pod_id=1397624&item_type=ITEM_TYPE_PAYMENT_OFFER",
+                                                            "text": "",
+                                                            "type": "",
+                                                            "metaInfo": null,
+                                                            "subtext": "",
+                                                            "disabledText": "",
+                                                            "additionalInfo": null,
+                                                            "strikethroughText": "",
+                                                            "tooltip": null,
+                                                            "dlsType": "",
+                                                            "analytics": null,
+                                                            "creativeId": "",
+                                                            "variant": "",
+                                                            "showText": false
+                                                        },
+                                                        "additionalInfo": null
+                                                    },
+                                                    {
+                                                        "type": "OFFER_TYPE_CARD_CASHBACK",
+                                                        "text": "Get up to {{10%}} cashback with <b>Swiggy HDFC Bank Cards</b>",
+                                                        "subText": "",
+                                                        "textColor": "text_high_emphasis",
+                                                        "subTextColor": "positive",
+                                                        "offerValue": "",
+                                                        "icons": [
+                                                            "InstamartAssets/Cards%20(2).png"
+                                                        ],
+                                                        "cta": {
+                                                            "link": "swiggy://webviewV2?pushScreen=true&webview_url=https://webviews.swiggy.com/orange-card/application_start/",
+                                                            "text": "",
+                                                            "type": "",
+                                                            "metaInfo": null,
+                                                            "subtext": "",
+                                                            "disabledText": "",
+                                                            "additionalInfo": null,
+                                                            "strikethroughText": "",
+                                                            "tooltip": null,
+                                                            "dlsType": "",
+                                                            "analytics": null,
+                                                            "creativeId": "",
+                                                            "variant": "",
+                                                            "showText": false
+                                                        },
+                                                        "additionalInfo": {
+                                                            "text": "Swiggy HDFC Bank Card",
+                                                            "textColor": "",
+                                                            "backgroundColor": "",
+                                                            "offerValue": ""
+                                                        }
+                                                    }
+                                                ],
+                                                "superCategory": "Dairy, Bread and Eggs",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            },
+                                            {
+                                                "skuId": "QBOBV7GSGJ",
+                                                "spinId": "YCL3VS7SEO",
+                                                "quantityDescription": "200 g",
+                                                "displayName": "iD Fresh Soft & Creamy Paneer",
+                                                "brandName": "iD Fresh",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/ciw/2025/12/17/5ce1e87a-da43-4823-9bcc-2c662b19f9fd_YCL3VS7SEO_MN_17122025.png",
+                                                    "3d01c5d91a9bfbe0848b8366a260f8db",
+                                                    "oxvbhcmt3a3ka6sdnxul",
+                                                    "bkyxg0z4by4gskfkuyni"
+                                                ],
+                                                "listingVariant": false,
+                                                "superSaver": false,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "140",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "140",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "70/100 g",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "0",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": []
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Paneer and Cream",
+                                                "dimensions": {
+                                                    "lengthInCm": 15,
+                                                    "widthInCm": 12,
+                                                    "heightInCm": 3,
+                                                    "volumeInCc": 540
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 0,
+                                                    "quantityLimitBreachedMessage": "That\u2019s all we have in stock at the moment!"
+                                                },
+                                                "inventory": {
+                                                    "inStock": false,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 200,
+                                                "volumetricWeight": 0,
+                                                "subCategoryType": "Paneer",
+                                                "secondaryQuantityDescription": "",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "Fresh & Silky Soft Paneer",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2025/12/17/5ce1e87a-da43-4823-9bcc-2c662b19f9fd_YCL3VS7SEO_MN_17122025.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "3d01c5d91a9bfbe0848b8366a260f8db",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "oxvbhcmt3a3ka6sdnxul",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "bkyxg0z4by4gskfkuyni",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [],
+                                                "rating": {
+                                                    "value": "4.4",
+                                                    "valueColor": "positive",
+                                                    "count": "8.4k",
+                                                    "backgroundColor": "#DFF9EE",
+                                                    "bgGradient": null,
+                                                    "ratingIconColor": "",
+                                                    "ratingCountTextColor": "",
+                                                    "ratingFontName": "FONT_NAME_INVALID",
+                                                    "ratingCountFontName": "FONT_NAME_INVALID"
+                                                },
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [
+                                                    {
+                                                        "type": "OFFER_TYPE_CARD_CASHBACK",
+                                                        "text": "Get up to {{10%}} cashback with <b>Swiggy HDFC Bank Cards</b>",
+                                                        "subText": "",
+                                                        "textColor": "text_high_emphasis",
+                                                        "subTextColor": "positive",
+                                                        "offerValue": "",
+                                                        "icons": [
+                                                            "InstamartAssets/Cards%20(2).png"
+                                                        ],
+                                                        "cta": {
+                                                            "link": "swiggy://webviewV2?pushScreen=true&webview_url=https://webviews.swiggy.com/orange-card/application_start/",
+                                                            "text": "",
+                                                            "type": "",
+                                                            "metaInfo": null,
+                                                            "subtext": "",
+                                                            "disabledText": "",
+                                                            "additionalInfo": null,
+                                                            "strikethroughText": "",
+                                                            "tooltip": null,
+                                                            "dlsType": "",
+                                                            "analytics": null,
+                                                            "creativeId": "",
+                                                            "variant": "",
+                                                            "showText": false
+                                                        },
+                                                        "additionalInfo": {
+                                                            "text": "Swiggy HDFC Bank Card",
+                                                            "textColor": "",
+                                                            "backgroundColor": "",
+                                                            "offerValue": ""
+                                                        }
+                                                    }
+                                                ],
+                                                "superCategory": "Dairy, Bread and Eggs",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            }
+                                        ],
+                                        "badges": [],
+                                        "source": "",
+                                        "analytics": {
+                                            "screenName": "",
+                                            "context": "{\"itemId\":\"0D9QMHF2R5\",\"slotAvailability\":true}",
+                                            "objectValue": "",
+                                            "impressionObjectName": "item-impression",
+                                            "clickObjectName": "click-item",
+                                            "attributionContext": "",
+                                            "extraFields": {
+                                                "skuAvailable": "false",
+                                                "storeIDflag": "PRIMARY"
+                                            },
+                                            "position": 0
+                                        },
+                                        "productId": "5LW242S0YY",
+                                        "showQuantity": false,
+                                        "adTrackingContext": "",
+                                        "parentProductId": "OBX9EZN2O3",
+                                        "listingVariantInfo": null,
+                                        "imageBackground": null,
+                                        "viewSimilarCta": null,
+                                        "callouts": [],
+                                        "overlayImageText": "",
+                                        "type": "PRODUCT_TYPE_INVALID",
+                                        "itemCustomization": null
+                                    }
+                                ],
+                                "itemStyle": {
+                                    "width": {
+                                        "type": "TYPE_RELATIVE",
+                                        "value": 0.5,
+                                        "reference": "RELATIVE_DIMENSION_REFERENCE_DEVICE_WIDTH"
+                                    },
+                                    "height": {
+                                        "type": "TYPE_ABSOLUTE",
+                                        "value": 255,
+                                        "reference": "RELATIVE_DIMENSION_REFERENCE_INVALID"
+                                    }
+                                },
+                                "themedItemStyle": null,
+                                "themeType": "THEME_TYPE_INVALID",
+                                "variantAttributes": null,
+                                "macro": [],
+                                "anchorTag": null,
+                                "itemPlaceholder": null,
+                                "cta": {
+                                    "link": "swiggy://stores/instamart/collection-listing?collectionId=428607&custom_back=true&brand=iD%20Fresh",
+                                    "text": "Explore all iD Fresh items",
+                                    "type": "DEEPLINK",
+                                    "metaInfo": null,
+                                    "subtext": "",
+                                    "disabledText": "",
+                                    "additionalInfo": null,
+                                    "strikethroughText": "",
+                                    "tooltip": null,
+                                    "dlsType": "",
+                                    "analytics": {
+                                        "screenName": "",
+                                        "context": "{}",
+                                        "objectValue": "",
+                                        "impressionObjectName": "impression-menu-widget",
+                                        "clickObjectName": "click-cta",
+                                        "attributionContext": "",
+                                        "extraFields": {
+                                            "collectionId": "428607",
+                                            "widgetId": "271014",
+                                            "widgetIdentifier": "BRAND_CTA"
+                                        },
+                                        "position": 0
+                                    },
+                                    "creativeId": "",
+                                    "variant": "",
+                                    "showText": false
+                                },
+                                "refreshConfig": null,
+                                "callout": null,
+                                "styleAttributes": null
+                            }
+                        },
+                        "footer": null,
+                        "meta": null,
+                        "analytics": {
+                            "screenName": "",
+                            "context": "",
+                            "objectValue": "",
+                            "impressionObjectName": "",
+                            "clickObjectName": "",
+                            "attributionContext": "",
+                            "extraFields": {},
+                            "position": 0
+                        },
+                        "animation": null,
+                        "scrollAnchor": null,
+                        "frequencyCapping": null,
+                        "entityId": "",
+                        "entityType": "",
+                        "showArrow": false,
+                        "showScrollIndicator": false,
+                        "disableEntranceAnimation": false,
+                        "scrollIndicatorConfig": null,
+                        "exploreMore": null
+                    },
+                    "relevance": null
+                }
+            },
+            {
+                "card": {
+                    "card": {
+                        "@type": "type.googleapis.com/swiggy.im.v1.TabularCard",
+                        "title": "Highlights",
+                        "content": {
+                            "0D9QMHF2R5": {
+                                "lineItems": [
+                                    {
+                                        "title": "Box Contents",
+                                        "description": "1 X Paneer"
+                                    },
+                                    {
+                                        "title": "Pack Size",
+                                        "description": "2 x 200 g"
+                                    },
+                                    {
+                                        "title": "Packaging Type",
+                                        "description": "Wrapper"
+                                    },
+                                    {
+                                        "title": "Shelf Life (in days)",
+                                        "description": "30"
+                                    }
+                                ]
+                            },
+                            "QBOBV7GSGJ": {
+                                "lineItems": [
+                                    {
+                                        "title": "Box Contents",
+                                        "description": "1 X Paneer"
+                                    },
+                                    {
+                                        "title": "Pack Size",
+                                        "description": "200 g"
+                                    },
+                                    {
+                                        "title": "Packaging Type",
+                                        "description": "Wrapper"
+                                    },
+                                    {
+                                        "title": "Shelf Life (in days)",
+                                        "description": "30"
+                                    }
+                                ]
+                            }
+                        },
+                        "expand": true,
+                        "analytics": null
+                    },
+                    "relevance": null
+                }
+            },
+            {
+                "card": {
+                    "card": {
+                        "@type": "type.googleapis.com/swiggy.im.v1.InfoCard",
+                        "title": "Nutritional Information",
+                        "description": "<ul> \n<li>Energy: 301.72 kilocalories (kcal)</li> \n<li>Protein: 18 grams</li> \n<li>Carbohydrates: 1.18 grams</li> \n<li>Total sugar: 0 grams</li> \n<li>Added sugar: 0 grams</li> \n<li>Total fat: 23 grams</li> \n<li>Saturated fat: 15.37 grams</li> \n<li>MUFA: 6.8 grams</li> \n<li>PUFA: 1.4 grams</li> \n<li>Trans fat: 0.52 grams</li> \n<li>Cholesterol: 51.42 milligrams (mg)</li> \n<li>Sodium: 21 mg</li> \n<li>Calcium: 188 mg</li> \n</ul>",
+                        "expand": true,
+                        "viewType": "VIEW_TYPE_INNER",
+                        "analytics": null,
+                        "additionalInfo": [],
+                        "styling": null
+                    },
+                    "relevance": null
+                }
+            },
+            {
+                "card": {
+                    "card": {
+                        "@type": "type.googleapis.com/swiggy.im.v1.InfoCard",
+                        "title": "Description",
+                        "description": "<p>Indulge in natural, wholesome, and creamy paneer with iD Fresho. Perfect for all health enthusiasts.</p> \n<ul> \n<li>Fresh creamy paneer by iD Fresho, made with natural lemon juice</li> \n<li>High in protein, selenium, and potassium a wholesome choice for health enthusiasts</li> \n<li>No artificial chemicals or preservatives, crafted with the finest ingredients</li> \n</ul>\n<ul>\n<li><strong>Returns And Refund Policy:</strong>\nThis item is eligible for a refund or replacement within 4 days of purchase, in an unlikely event of a damaged/defective/incorrect item. In case of an incorrect item , you may raise a refund or replacement request only if the item is sealed/unopened/unused.</li>\n</ul>",
+                        "expand": true,
+                        "viewType": "VIEW_TYPE_INNER",
+                        "analytics": null,
+                        "additionalInfo": [],
+                        "styling": null
+                    },
+                    "relevance": null
+                }
+            },
+            {
+                "card": {
+                    "card": {
+                        "@type": "type.googleapis.com/swiggy.im.v1.InfoCard",
+                        "title": "Seller Details",
+                        "description": "<p>Seller Name: Swinsta Ent Pvt Ltd - Dharampeth<br>FSSAI Number: 11525056000034<br>Address: Gf,CTS No. 135, Village Pandhrabodi, Nagpur, Maharashtra, 440010<br><br>Customer Care: instamart.support@swiggy.in</p>",
+                        "expand": true,
+                        "viewType": "VIEW_TYPE_OUTER",
+                        "analytics": null,
+                        "additionalInfo": [],
+                        "styling": null
+                    },
+                    "relevance": null
+                }
+            },
+            {
+                "card": {
+                    "card": {
+                        "@type": "type.googleapis.com/swiggy.im.v1.InfoCard",
+                        "title": "Other Information",
+                        "description": "<p>Country Of Origin: India. The Shelf life of this product is 30 days from the date of manufacture or packed by.The image(s) shown are representative of the actual product. While every effort has been made to maintain accurate and up to date product related content, it is recommended to read product labels, batch and manufacturing/packing details along with warnings and directions before using or consuming a packed product. For other products or any additional information, please contact the seller and in case you wish to contact the manufacturer/packer, the address mentioned on the product label should be used.</p>",
+                        "expand": true,
+                        "viewType": "VIEW_TYPE_OUTER",
+                        "analytics": null,
+                        "additionalInfo": [],
+                        "styling": null
+                    },
+                    "relevance": null
+                }
+            }
+        ],
+        "communication": null,
+        "firstOffsetRequest": true,
+        "ribbons": [],
+        "cacheExpiryTime": 300,
+        "nextFetch": 0,
+        "configs": {
+            "IM_PAGE_CONFIGS": {
+                "configInfo": [
+                    {
+                        "card": {
+                            "@type": "type.googleapis.com/swiggy.im.v1.PageConfigs",
+                            "serviceabilityStatus": "",
+                            "serviceabilityType": "",
+                            "layoutId": 31250,
+                            "podDetails": {
+                                "podId": "1397624",
+                                "cartConstraints": {
+                                    "maxAllowedItemCount": 200,
+                                    "maxAllowedWeightInGrams": 38000,
+                                    "maxAllowedVolumeInCc": 100000,
+                                    "bulkCartConstraints": {
+                                        "minItemCount": 200,
+                                        "minWeightInGrams": 15000
+                                    }
+                                },
+                                "priority": "PRIORITY_INVALID",
+                                "serviceabilityDetails": null,
+                                "bucketId": "",
+                                "itemFulfilmentPriority": 0
+                            },
+                            "podDetailsList": [
+                                {
+                                    "podId": "1397624",
+                                    "cartConstraints": {
+                                        "maxAllowedItemCount": 200,
+                                        "maxAllowedWeightInGrams": 38000,
+                                        "maxAllowedVolumeInCc": 100000,
+                                        "bulkCartConstraints": {
+                                            "minItemCount": 200,
+                                            "minWeightInGrams": 15000
+                                        }
+                                    },
+                                    "priority": "PRIORITY_PRIMARY",
+                                    "serviceabilityDetails": null,
+                                    "bucketId": "",
+                                    "itemFulfilmentPriority": 0
+                                }
+                            ],
+                            "discountInfo": null,
+                            "showImLauncherDialog": false,
+                            "metaInfo": "",
+                            "showAiSearchResults": false,
+                            "contextualDiscoveryWidgetShownOnSrp": false,
+                            "cartConstraints": {
+                                "maxAllowedItemCount": 200,
+                                "maxAllowedWeightInGrams": 38000,
+                                "maxAllowedVolumeInCc": 100000,
+                                "bulkCartConstraints": {
+                                    "minItemCount": 200,
+                                    "minWeightInGrams": 15000
+                                }
+                            },
+                            "featureFlags": null,
+                            "printDetails": null,
+                            "encodedLoyaltyCtx": "",
+                            "themeConfig": null,
+                            "widgetPaginationState": "",
+                            "userPassDetails": null,
+                            "eligibleForTobaccoHalfCard": false,
+                            "aiSearchEligible": false,
+                            "bxgyVersion": "BXGY_VERSION_INVALID"
+                        },
+                        "relevance": null
+                    }
+                ]
+            }
+        },
+        "hasFooter": false,
+        "encodedIrctcInfo": "",
+        "searchResultsOffset": "0",
+        "isOnboarded": false,
+        "poiType": "",
+        "analytics": null,
+        "requestId": "19414c69-1f9f-4f50-819e-e69c78743499",
+        "statusCode": 0
+    },
+    "statusCode": 0
+}

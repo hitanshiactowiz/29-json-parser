@@ -1,0 +1,2535 @@
+{
+    "data": {
+        "statusMessage": "",
+        "pageOffset": null,
+        "cards": [
+            {
+                "card": {
+                    "card": {
+                        "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.GridWidget",
+                        "header": null,
+                        "layout": {
+                            "rows": 1,
+                            "columns": 1,
+                            "horizontalScrollEnabled": false,
+                            "shouldSnap": false,
+                            "itemSpacing": 0,
+                            "lineSpacing": 0,
+                            "widgetPadding": null,
+                            "containerStyle": {
+                                "containerPadding": {
+                                    "left": 12,
+                                    "top": 0,
+                                    "right": 12,
+                                    "bottom": 18
+                                },
+                                "containerCornerRadius": null,
+                                "containerColor": "",
+                                "containerSeparatorConfig": null,
+                                "containerBackgroundGradient": null,
+                                "elevation": "ELEVATION_LEVEL_INVALID"
+                            },
+                            "viewPort": 0,
+                            "scrollBar": null,
+                            "autoScrollConfig": null,
+                            "separatorConfig": null,
+                            "backgroundColor": "",
+                            "widgetBorderStyle": null,
+                            "widgetTheme": null,
+                            "ordering": "ORDERING_INVALID",
+                            "dotScrollBar": null,
+                            "displayStyle": "",
+                            "backgroundAssetId": "",
+                            "pageScrollBar": null,
+                            "scrollAnimationType": "SCROLL_ANIMATION_TYPE_INVALID",
+                            "foregroundAsset": null,
+                            "isInfiniteScroll": false,
+                            "backgroundInfo": null,
+                            "gyroConfig": null,
+                            "customStyle": null,
+                            "arrowEnabled": false,
+                            "edgeToEdgeScroll": false
+                        },
+                        "id": "",
+                        "gridElements": {
+                            "infoWithStyle": {
+                                "@type": "type.googleapis.com/swiggy.im.v1.ItemCollectionCard",
+                                "viewType": "VIEW_TYPE_FULL_WIDTH",
+                                "items": [
+                                    {
+                                        "displayName": "Fresh Garland & Tulsi",
+                                        "brand": "Fruits and Vegetables",
+                                        "inStock": false,
+                                        "isAvail": true,
+                                        "variations": [
+                                            {
+                                                "skuId": "NDDDI8C8AF",
+                                                "spinId": "41X8QTKUX5",
+                                                "quantityDescription": "1 Combo",
+                                                "displayName": "Fresh Garland & Tulsi",
+                                                "brandName": "Fruits and Vegetables",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/CIW/2024/10/4/3298dfdb-109f-49e3-8798-33292f088540_971104.png"
+                                                ],
+                                                "listingVariant": true,
+                                                "superSaver": false,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "119",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "81",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "38",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "31% OFF",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": [
+                                                            {
+                                                                "text": "31% OFF",
+                                                                "textColor": "colorPositive"
+                                                            }
+                                                        ]
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Flowers",
+                                                "dimensions": {
+                                                    "lengthInCm": 22,
+                                                    "widthInCm": 11,
+                                                    "heightInCm": 20,
+                                                    "volumeInCc": 3198
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 0,
+                                                    "quantityLimitBreachedMessage": "That\u2019s all we have in stock at the moment!"
+                                                },
+                                                "inventory": {
+                                                    "inStock": false,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 1,
+                                                "volumetricWeight": 0,
+                                                "subCategoryType": "Combo Kit",
+                                                "secondaryQuantityDescription": "",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "Holy combo for temple & home rituals",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2024/10/4/3298dfdb-109f-49e3-8798-33292f088540_971104.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [],
+                                                "rating": null,
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [
+                                                    {
+                                                        "type": "OFFER_TYPE_PAYMENT_OFFER",
+                                                        "text": "\u20b9125 OFF",
+                                                        "subText": "Payment Offers",
+                                                        "textColor": "text_color_highest_emphasis",
+                                                        "subTextColor": "text_color_low_emphasis",
+                                                        "offerValue": "125",
+                                                        "icons": [
+                                                            "InstamartAssets/J&K%20Bank%20(400x400)%20Logo.png",
+                                                            "InstamartAssets/ZET-(400-x-400)-Logo.png"
+                                                        ],
+                                                        "cta": {
+                                                            "link": "https://webviews.swiggy.com/portal-static-page/emi_details/?spin_id=41X8QTKUX5&pod_id=1397624&item_type=ITEM_TYPE_PAYMENT_OFFER",
+                                                            "text": "",
+                                                            "type": "",
+                                                            "metaInfo": null,
+                                                            "subtext": "",
+                                                            "disabledText": "",
+                                                            "additionalInfo": null,
+                                                            "strikethroughText": "",
+                                                            "tooltip": null,
+                                                            "dlsType": "",
+                                                            "analytics": null,
+                                                            "creativeId": "",
+                                                            "variant": "",
+                                                            "showText": false
+                                                        },
+                                                        "additionalInfo": null
+                                                    },
+                                                    {
+                                                        "type": "OFFER_TYPE_CARD_CASHBACK",
+                                                        "text": "Get up to {{10%}} cashback with <b>Swiggy HDFC Bank Cards</b>",
+                                                        "subText": "",
+                                                        "textColor": "text_high_emphasis",
+                                                        "subTextColor": "positive",
+                                                        "offerValue": "",
+                                                        "icons": [
+                                                            "InstamartAssets/Cards%20(2).png"
+                                                        ],
+                                                        "cta": {
+                                                            "link": "swiggy://webviewV2?pushScreen=true&webview_url=https://webviews.swiggy.com/orange-card/application_start/",
+                                                            "text": "",
+                                                            "type": "",
+                                                            "metaInfo": null,
+                                                            "subtext": "",
+                                                            "disabledText": "",
+                                                            "additionalInfo": null,
+                                                            "strikethroughText": "",
+                                                            "tooltip": null,
+                                                            "dlsType": "",
+                                                            "analytics": null,
+                                                            "creativeId": "",
+                                                            "variant": "",
+                                                            "showText": false
+                                                        },
+                                                        "additionalInfo": {
+                                                            "text": "Swiggy HDFC Bank Card",
+                                                            "textColor": "",
+                                                            "backgroundColor": "",
+                                                            "offerValue": ""
+                                                        }
+                                                    }
+                                                ],
+                                                "superCategory": "Fruits and Vegetables",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            }
+                                        ],
+                                        "badges": [],
+                                        "source": "",
+                                        "analytics": {
+                                            "screenName": "",
+                                            "context": "{\"itemId\":\"NDDDI8C8AF\",\"slotAvailability\":true}",
+                                            "objectValue": "",
+                                            "impressionObjectName": "item-impression",
+                                            "clickObjectName": "click-item",
+                                            "attributionContext": "",
+                                            "extraFields": {
+                                                "skuAvailable": "false",
+                                                "storeIDflag": "PRIMARY"
+                                            },
+                                            "position": 0
+                                        },
+                                        "productId": "8HU2QT0Q6U",
+                                        "showQuantity": false,
+                                        "adTrackingContext": "",
+                                        "parentProductId": "IFNVADG0GE",
+                                        "listingVariantInfo": null,
+                                        "imageBackground": null,
+                                        "viewSimilarCta": null,
+                                        "callouts": [],
+                                        "overlayImageText": "",
+                                        "type": "PRODUCT_TYPE_INVALID",
+                                        "itemCustomization": null
+                                    }
+                                ],
+                                "itemStyle": {
+                                    "width": {
+                                        "type": "TYPE_RELATIVE",
+                                        "value": 0.5,
+                                        "reference": "RELATIVE_DIMENSION_REFERENCE_DEVICE_WIDTH"
+                                    },
+                                    "height": {
+                                        "type": "TYPE_ABSOLUTE",
+                                        "value": 255,
+                                        "reference": "RELATIVE_DIMENSION_REFERENCE_INVALID"
+                                    }
+                                },
+                                "themedItemStyle": null,
+                                "themeType": "THEME_TYPE_INVALID",
+                                "variantAttributes": null,
+                                "macro": [],
+                                "anchorTag": null,
+                                "itemPlaceholder": null,
+                                "cta": {
+                                    "link": "swiggy://stores/instamart/collection-listing?collectionId=428607&custom_back=true&brand=Fruits%20and%20Vegetables",
+                                    "text": "Explore all Fruits and Vegetables items",
+                                    "type": "DEEPLINK",
+                                    "metaInfo": null,
+                                    "subtext": "",
+                                    "disabledText": "",
+                                    "additionalInfo": null,
+                                    "strikethroughText": "",
+                                    "tooltip": null,
+                                    "dlsType": "",
+                                    "analytics": {
+                                        "screenName": "",
+                                        "context": "{}",
+                                        "objectValue": "",
+                                        "impressionObjectName": "impression-menu-widget",
+                                        "clickObjectName": "click-cta",
+                                        "attributionContext": "",
+                                        "extraFields": {
+                                            "collectionId": "428607",
+                                            "widgetId": "271014",
+                                            "widgetIdentifier": "BRAND_CTA"
+                                        },
+                                        "position": 0
+                                    },
+                                    "creativeId": "",
+                                    "variant": "",
+                                    "showText": false
+                                },
+                                "refreshConfig": null,
+                                "callout": null,
+                                "styleAttributes": null
+                            }
+                        },
+                        "footer": null,
+                        "meta": null,
+                        "analytics": {
+                            "screenName": "",
+                            "context": "",
+                            "objectValue": "",
+                            "impressionObjectName": "",
+                            "clickObjectName": "",
+                            "attributionContext": "",
+                            "extraFields": {},
+                            "position": 0
+                        },
+                        "animation": null,
+                        "scrollAnchor": null,
+                        "frequencyCapping": null,
+                        "entityId": "",
+                        "entityType": "",
+                        "showArrow": false,
+                        "showScrollIndicator": false,
+                        "disableEntranceAnimation": false,
+                        "scrollIndicatorConfig": null,
+                        "exploreMore": null
+                    },
+                    "relevance": null
+                }
+            },
+            {
+                "card": {
+                    "card": {
+                        "@type": "type.googleapis.com/swiggy.im.v1.TabularCard",
+                        "title": "Highlights",
+                        "content": {
+                            "NDDDI8C8AF": {
+                                "lineItems": [
+                                    {
+                                        "title": "Box Contents",
+                                        "description": "1 x Marigold Garland, 1 x Mint Leaves"
+                                    },
+                                    {
+                                        "title": "Pack Size",
+                                        "description": "1 Combo"
+                                    },
+                                    {
+                                        "title": "Shelf Life (in days)",
+                                        "description": "Mixed Marigold Garland (1.7 - 2 ft)<br><b>2</b><br><br>Tulsi Leaves<br><b>2</b><br><br>Orange Marigold Flowers<br><b>2</b>"
+                                    },
+                                    {
+                                        "title": "Expiry Date",
+                                        "description": "Tulsi Leaves<br><b>16 December 2026</b><br><br>Orange Marigold Flowers<br><b>16 December 2026</b>"
+                                    }
+                                ]
+                            }
+                        },
+                        "expand": false,
+                        "analytics": null
+                    },
+                    "relevance": null
+                }
+            },
+            {
+                "card": {
+                    "card": {
+                        "@type": "type.googleapis.com/swiggy.im.v1.InfoCard",
+                        "title": "Description",
+                        "description": "<ul><li>A spiritual combination of Marigold Garland, Tulsi, and Orange Marigold Flowers, this pack is perfect for festivals, pooja, and temple offerings. The Tulsi leaves add spiritual purity, while the Marigold Garland brings grandeur and brightness to your rituals. Fresh Marigold Flowers enhance the offering with fragrance and devotion, making this combo ideal for creating a divine and auspicious atmosphere at home or temple.</li></ul>",
+                        "expand": false,
+                        "viewType": "VIEW_TYPE_INNER",
+                        "analytics": null,
+                        "additionalInfo": [],
+                        "styling": null
+                    },
+                    "relevance": null
+                }
+            },
+            {
+                "card": {
+                    "card": {
+                        "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.GridWidget",
+                        "header": {
+                            "title": "Similar Products",
+                            "subtitle": "",
+                            "action": null,
+                            "imageId": "",
+                            "headerStyling": {
+                                "padding": {
+                                    "left": 16,
+                                    "top": 12,
+                                    "right": 16,
+                                    "bottom": 0
+                                },
+                                "titleSize": 0,
+                                "subtitleSize": 0,
+                                "titleColor": "text_color_high_emphasis",
+                                "subtitleColor": "",
+                                "titleFontName": "FONT_NAME_SUBHEADING2_NEUTRAL_BOLD",
+                                "subtitleTopPadding": 0,
+                                "imageStyle": null,
+                                "showSeparator": false,
+                                "subtitleFontName": "FONT_NAME_INVALID",
+                                "colorMap": {},
+                                "gradientStyle": null,
+                                "alignment": "ALIGNMENT_INVALID"
+                            },
+                            "leadingText": "",
+                            "visibility": false,
+                            "tooltip": "",
+                            "analytics": null,
+                            "collapseConfig": null,
+                            "secondaryAction": null,
+                            "shareCta": null,
+                            "isBackNavigation": false,
+                            "chevronHidden": false,
+                            "subtitlePrefixIcon": "",
+                            "hideHeader": false,
+                            "subtitleV2": "",
+                            "headerIconSize": "",
+                            "headerIconId": "",
+                            "mediaConfig": null,
+                            "sectionIntro": null,
+                            "subtitleSuffixIcon": "",
+                            "titleSuffixIconId": "",
+                            "isClickable": false
+                        },
+                        "layout": {
+                            "rows": 1,
+                            "columns": 13,
+                            "horizontalScrollEnabled": true,
+                            "shouldSnap": false,
+                            "itemSpacing": 8,
+                            "lineSpacing": 0,
+                            "widgetPadding": null,
+                            "containerStyle": {
+                                "containerPadding": {
+                                    "left": 16,
+                                    "top": 12,
+                                    "right": 16,
+                                    "bottom": 12
+                                },
+                                "containerCornerRadius": null,
+                                "containerColor": "",
+                                "containerSeparatorConfig": null,
+                                "containerBackgroundGradient": null,
+                                "elevation": "ELEVATION_LEVEL_INVALID"
+                            },
+                            "viewPort": 0,
+                            "scrollBar": null,
+                            "autoScrollConfig": null,
+                            "separatorConfig": null,
+                            "backgroundColor": "",
+                            "widgetBorderStyle": null,
+                            "widgetTheme": null,
+                            "ordering": "ORDERING_INVALID",
+                            "dotScrollBar": null,
+                            "displayStyle": "",
+                            "backgroundAssetId": "",
+                            "pageScrollBar": null,
+                            "scrollAnimationType": "SCROLL_ANIMATION_TYPE_INVALID",
+                            "foregroundAsset": null,
+                            "isInfiniteScroll": false,
+                            "backgroundInfo": null,
+                            "gyroConfig": null,
+                            "customStyle": null,
+                            "arrowEnabled": false,
+                            "edgeToEdgeScroll": false
+                        },
+                        "id": "271015",
+                        "gridElements": {
+                            "infoWithStyle": {
+                                "@type": "type.googleapis.com/swiggy.im.v1.ItemCollectionCard",
+                                "viewType": "VIEW_TYPE_OPEN_ITEM_COLLECTION_V3",
+                                "items": [
+                                    {
+                                        "displayName": "Shevanti & Marigold Special",
+                                        "brand": "Fruits and Vegetables",
+                                        "inStock": true,
+                                        "isAvail": true,
+                                        "variations": [
+                                            {
+                                                "skuId": "K6M7TQAZ23",
+                                                "spinId": "X5F8VY5JJ8",
+                                                "quantityDescription": "1 Combo",
+                                                "displayName": "Shevanti & Marigold Special",
+                                                "brandName": "Fruits and Vegetables",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/CIW/2024/10/4/3ea23833-513a-4d4d-9354-cd16bea70ed5_868422.png"
+                                                ],
+                                                "listingVariant": true,
+                                                "superSaver": false,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "108",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "68",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "40",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "37% OFF",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": [
+                                                            {
+                                                                "text": "37% OFF",
+                                                                "textColor": "colorPositive"
+                                                            }
+                                                        ]
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Flowers",
+                                                "dimensions": {
+                                                    "lengthInCm": 22,
+                                                    "widthInCm": 11,
+                                                    "heightInCm": 20,
+                                                    "volumeInCc": 4800
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 1,
+                                                    "quantityLimitBreachedMessage": "That\u2019s all we have in stock at the moment!"
+                                                },
+                                                "inventory": {
+                                                    "inStock": true,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 300,
+                                                "volumetricWeight": 0,
+                                                "subCategoryType": "Combo Kit",
+                                                "secondaryQuantityDescription": "",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "Special Shevanti and marigold mix.",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2024/10/4/3ea23833-513a-4d4d-9354-cd16bea70ed5_868422.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [],
+                                                "rating": null,
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [],
+                                                "superCategory": "Fruits and Vegetables",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            }
+                                        ],
+                                        "badges": [],
+                                        "source": "",
+                                        "analytics": {
+                                            "screenName": "",
+                                            "context": "{\"itemId\":\"K6M7TQAZ23\",\"parentPid\":\"8HU2QT0Q6U\",\"slotAvailability\":true}",
+                                            "objectValue": "",
+                                            "impressionObjectName": "item-impression",
+                                            "clickObjectName": "click-item",
+                                            "attributionContext": "",
+                                            "extraFields": {
+                                                "skuAvailable": "true",
+                                                "storeIDflag": "PRIMARY"
+                                            },
+                                            "position": 0
+                                        },
+                                        "productId": "NYB9PTYF4Q",
+                                        "showQuantity": false,
+                                        "adTrackingContext": "",
+                                        "parentProductId": "KYZQ3X3EJD",
+                                        "listingVariantInfo": null,
+                                        "imageBackground": null,
+                                        "viewSimilarCta": null,
+                                        "callouts": [],
+                                        "overlayImageText": "",
+                                        "type": "PRODUCT_TYPE_INVALID",
+                                        "itemCustomization": null
+                                    },
+                                    {
+                                        "displayName": "Marigold Orange & Yellow Flowers",
+                                        "brand": "Fruits and Vegetables",
+                                        "inStock": true,
+                                        "isAvail": true,
+                                        "variations": [
+                                            {
+                                                "skuId": "P7ACLCSYP9",
+                                                "spinId": "DM4TKTTS7D",
+                                                "quantityDescription": "1 Combo",
+                                                "displayName": "Marigold Orange & Yellow Flowers",
+                                                "brandName": "Fruits and Vegetables",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/CIW/2024/10/3/e4475c43-8050-4b27-9c3f-d6d126c84940_911805.png"
+                                                ],
+                                                "listingVariant": true,
+                                                "superSaver": false,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "61",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "31",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "30",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "49% OFF",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": [
+                                                            {
+                                                                "text": "49% OFF",
+                                                                "textColor": "colorPositive"
+                                                            }
+                                                        ]
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Flowers",
+                                                "dimensions": {
+                                                    "lengthInCm": 22,
+                                                    "widthInCm": 11,
+                                                    "heightInCm": 20,
+                                                    "volumeInCc": 2550
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 1,
+                                                    "quantityLimitBreachedMessage": "That\u2019s all we have in stock at the moment!"
+                                                },
+                                                "inventory": {
+                                                    "inStock": true,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 200,
+                                                "volumetricWeight": 0,
+                                                "subCategoryType": "Combo Kit",
+                                                "secondaryQuantityDescription": "",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "Orange and yellow marigold flowers.",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2024/10/3/e4475c43-8050-4b27-9c3f-d6d126c84940_911805.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [],
+                                                "rating": null,
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [],
+                                                "superCategory": "Fruits and Vegetables",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            }
+                                        ],
+                                        "badges": [],
+                                        "source": "",
+                                        "analytics": {
+                                            "screenName": "",
+                                            "context": "{\"itemId\":\"P7ACLCSYP9\",\"parentPid\":\"8HU2QT0Q6U\",\"slotAvailability\":true}",
+                                            "objectValue": "",
+                                            "impressionObjectName": "item-impression",
+                                            "clickObjectName": "click-item",
+                                            "attributionContext": "",
+                                            "extraFields": {
+                                                "skuAvailable": "true",
+                                                "storeIDflag": "PRIMARY"
+                                            },
+                                            "position": 0
+                                        },
+                                        "productId": "IB4NUV354X",
+                                        "showQuantity": false,
+                                        "adTrackingContext": "",
+                                        "parentProductId": "B9EW4TXEK5",
+                                        "listingVariantInfo": null,
+                                        "imageBackground": null,
+                                        "viewSimilarCta": null,
+                                        "callouts": [],
+                                        "overlayImageText": "",
+                                        "type": "PRODUCT_TYPE_INVALID",
+                                        "itemCustomization": null
+                                    },
+                                    {
+                                        "displayName": "Button Roses & Tulsi",
+                                        "brand": "Fruits and Vegetables",
+                                        "inStock": true,
+                                        "isAvail": true,
+                                        "variations": [
+                                            {
+                                                "skuId": "8PO5UZ691K",
+                                                "spinId": "FJAG6GZMYS",
+                                                "quantityDescription": "1 Combo",
+                                                "displayName": "Button Roses & Tulsi",
+                                                "brandName": "Fruits and Vegetables",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/CIW/2024/10/3/edfb1b37-7861-4da3-b4fb-a6c7c925308a_634237.png"
+                                                ],
+                                                "listingVariant": true,
+                                                "superSaver": false,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "97",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "65",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "32",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "32% OFF",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": [
+                                                            {
+                                                                "text": "32% OFF",
+                                                                "textColor": "colorPositive"
+                                                            }
+                                                        ]
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Flowers",
+                                                "dimensions": {
+                                                    "lengthInCm": 22,
+                                                    "widthInCm": 11,
+                                                    "heightInCm": 20,
+                                                    "volumeInCc": 2268
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 1,
+                                                    "quantityLimitBreachedMessage": "That\u2019s all we have in stock at the moment!"
+                                                },
+                                                "inventory": {
+                                                    "inStock": true,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 110,
+                                                "volumetricWeight": 0,
+                                                "subCategoryType": "Combo Kit",
+                                                "secondaryQuantityDescription": "",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "Button roses paired with tulsi.",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2024/10/3/edfb1b37-7861-4da3-b4fb-a6c7c925308a_634237.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [],
+                                                "rating": null,
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [],
+                                                "superCategory": "Fruits and Vegetables",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            }
+                                        ],
+                                        "badges": [],
+                                        "source": "",
+                                        "analytics": {
+                                            "screenName": "",
+                                            "context": "{\"itemId\":\"8PO5UZ691K\",\"parentPid\":\"8HU2QT0Q6U\",\"slotAvailability\":true}",
+                                            "objectValue": "",
+                                            "impressionObjectName": "item-impression",
+                                            "clickObjectName": "click-item",
+                                            "attributionContext": "",
+                                            "extraFields": {
+                                                "skuAvailable": "true",
+                                                "storeIDflag": "PRIMARY"
+                                            },
+                                            "position": 0
+                                        },
+                                        "productId": "TVM1BRXEG7",
+                                        "showQuantity": false,
+                                        "adTrackingContext": "",
+                                        "parentProductId": "GWL4GDV3VA",
+                                        "listingVariantInfo": null,
+                                        "imageBackground": null,
+                                        "viewSimilarCta": null,
+                                        "callouts": [],
+                                        "overlayImageText": "",
+                                        "type": "PRODUCT_TYPE_INVALID",
+                                        "itemCustomization": null
+                                    },
+                                    {
+                                        "displayName": "Tulsi Rose Mix",
+                                        "brand": "Fruits and Vegetables",
+                                        "inStock": true,
+                                        "isAvail": true,
+                                        "variations": [
+                                            {
+                                                "skuId": "KKA58H5W1N",
+                                                "spinId": "V8P08UGSV0",
+                                                "quantityDescription": "1 Combo",
+                                                "displayName": "Tulsi Rose Mix",
+                                                "brandName": "Fruits and Vegetables",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/CIW/2026/6/22/6da83fb0-be57-4126-b020-dea421403c6b_84011_1.png"
+                                                ],
+                                                "listingVariant": true,
+                                                "superSaver": false,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "112",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "87",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "25",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "22% OFF",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": [
+                                                            {
+                                                                "text": "22% OFF",
+                                                                "textColor": "colorPositive"
+                                                            }
+                                                        ]
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Flowers",
+                                                "dimensions": {
+                                                    "lengthInCm": 22,
+                                                    "widthInCm": 10,
+                                                    "heightInCm": 21,
+                                                    "volumeInCc": 3948
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 1,
+                                                    "quantityLimitBreachedMessage": "That\u2019s all we have in stock at the moment!"
+                                                },
+                                                "inventory": {
+                                                    "inStock": true,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 61,
+                                                "volumetricWeight": 0,
+                                                "subCategoryType": "Combo Kit",
+                                                "secondaryQuantityDescription": "",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "Herbal Floral Blend",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/6/22/6da83fb0-be57-4126-b020-dea421403c6b_84011_1.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [],
+                                                "rating": null,
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [],
+                                                "superCategory": "Fruits and Vegetables",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            }
+                                        ],
+                                        "badges": [],
+                                        "source": "",
+                                        "analytics": {
+                                            "screenName": "",
+                                            "context": "{\"itemId\":\"KKA58H5W1N\",\"parentPid\":\"8HU2QT0Q6U\",\"slotAvailability\":true}",
+                                            "objectValue": "",
+                                            "impressionObjectName": "item-impression",
+                                            "clickObjectName": "click-item",
+                                            "attributionContext": "",
+                                            "extraFields": {
+                                                "skuAvailable": "true",
+                                                "storeIDflag": "PRIMARY"
+                                            },
+                                            "position": 0
+                                        },
+                                        "productId": "MF9K9H0VFI",
+                                        "showQuantity": false,
+                                        "adTrackingContext": "",
+                                        "parentProductId": "9Q2FVX2N5A",
+                                        "listingVariantInfo": null,
+                                        "imageBackground": null,
+                                        "viewSimilarCta": null,
+                                        "callouts": [],
+                                        "overlayImageText": "",
+                                        "type": "PRODUCT_TYPE_INVALID",
+                                        "itemCustomization": null
+                                    },
+                                    {
+                                        "displayName": "Button Roses & Shevanti Flower Mix",
+                                        "brand": "Fruits and Vegetables",
+                                        "inStock": true,
+                                        "isAvail": true,
+                                        "variations": [
+                                            {
+                                                "skuId": "2D5JA2PH8M",
+                                                "spinId": "GXHSMJJG2N",
+                                                "quantityDescription": "1 Combo",
+                                                "displayName": "Button Roses & Shevanti Flower Mix",
+                                                "brandName": "Fruits and Vegetables",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/CIW/2024/9/24/a28e3fbe-b244-416b-ac1e-23277b848fe9_305803.png"
+                                                ],
+                                                "listingVariant": true,
+                                                "superSaver": false,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "112",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "69",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "43",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "38% OFF",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": [
+                                                            {
+                                                                "text": "38% OFF",
+                                                                "textColor": "colorPositive"
+                                                            }
+                                                        ]
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Flowers",
+                                                "dimensions": {
+                                                    "lengthInCm": 22,
+                                                    "widthInCm": 11,
+                                                    "heightInCm": 20,
+                                                    "volumeInCc": 3120
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 2,
+                                                    "quantityLimitBreachedMessage": "That\u2019s all we have in stock at the moment!"
+                                                },
+                                                "inventory": {
+                                                    "inStock": true,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 200,
+                                                "volumetricWeight": 0,
+                                                "subCategoryType": "Combo Kit",
+                                                "secondaryQuantityDescription": "",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "Floral mix for puja or home decor",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2024/9/24/a28e3fbe-b244-416b-ac1e-23277b848fe9_305803.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [],
+                                                "rating": null,
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [],
+                                                "superCategory": "Fruits and Vegetables",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            }
+                                        ],
+                                        "badges": [],
+                                        "source": "",
+                                        "analytics": {
+                                            "screenName": "",
+                                            "context": "{\"itemId\":\"2D5JA2PH8M\",\"parentPid\":\"8HU2QT0Q6U\",\"slotAvailability\":true}",
+                                            "objectValue": "",
+                                            "impressionObjectName": "item-impression",
+                                            "clickObjectName": "click-item",
+                                            "attributionContext": "",
+                                            "extraFields": {
+                                                "skuAvailable": "true",
+                                                "storeIDflag": "PRIMARY"
+                                            },
+                                            "position": 0
+                                        },
+                                        "productId": "AHIBR2HSVV",
+                                        "showQuantity": false,
+                                        "adTrackingContext": "",
+                                        "parentProductId": "F4V4EYW2DZ",
+                                        "listingVariantInfo": null,
+                                        "imageBackground": null,
+                                        "viewSimilarCta": null,
+                                        "callouts": [],
+                                        "overlayImageText": "",
+                                        "type": "PRODUCT_TYPE_INVALID",
+                                        "itemCustomization": null
+                                    },
+                                    {
+                                        "displayName": "Assorted Flower Mix",
+                                        "brand": "Fruits and Vegetables",
+                                        "inStock": true,
+                                        "isAvail": true,
+                                        "variations": [
+                                            {
+                                                "skuId": "XI9TPNYH0A",
+                                                "spinId": "CMBGBK2IV5",
+                                                "quantityDescription": "1 Combo",
+                                                "displayName": "Assorted Flower Mix",
+                                                "brandName": "Fruits and Vegetables",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/CIW/2026/7/11/2aba27b5-a5bb-4131-b092-b6b803e9f308_CMBGBK2IV5_1.png"
+                                                ],
+                                                "listingVariant": true,
+                                                "superSaver": false,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "136",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "78",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "58",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "42% OFF",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": [
+                                                            {
+                                                                "text": "42% OFF",
+                                                                "textColor": "colorPositive"
+                                                            }
+                                                        ]
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Flowers",
+                                                "dimensions": {
+                                                    "lengthInCm": 22,
+                                                    "widthInCm": 10,
+                                                    "heightInCm": 21,
+                                                    "volumeInCc": 3720
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 1,
+                                                    "quantityLimitBreachedMessage": "That\u2019s all we have in stock at the moment!"
+                                                },
+                                                "inventory": {
+                                                    "inStock": true,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 300,
+                                                "volumetricWeight": 0,
+                                                "subCategoryType": "Combo Kit",
+                                                "secondaryQuantityDescription": "",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "Fresh flowers for decor or rituals",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/7/11/2aba27b5-a5bb-4131-b092-b6b803e9f308_CMBGBK2IV5_1.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [],
+                                                "rating": null,
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [],
+                                                "superCategory": "Fruits and Vegetables",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            }
+                                        ],
+                                        "badges": [],
+                                        "source": "",
+                                        "analytics": {
+                                            "screenName": "",
+                                            "context": "{\"itemId\":\"XI9TPNYH0A\",\"parentPid\":\"8HU2QT0Q6U\",\"slotAvailability\":true}",
+                                            "objectValue": "",
+                                            "impressionObjectName": "item-impression",
+                                            "clickObjectName": "click-item",
+                                            "attributionContext": "",
+                                            "extraFields": {
+                                                "skuAvailable": "true",
+                                                "storeIDflag": "PRIMARY"
+                                            },
+                                            "position": 0
+                                        },
+                                        "productId": "03HMZ5KZ8O",
+                                        "showQuantity": false,
+                                        "adTrackingContext": "",
+                                        "parentProductId": "LGF3UZAEKB",
+                                        "listingVariantInfo": null,
+                                        "imageBackground": null,
+                                        "viewSimilarCta": null,
+                                        "callouts": [],
+                                        "overlayImageText": "",
+                                        "type": "PRODUCT_TYPE_INVALID",
+                                        "itemCustomization": null
+                                    },
+                                    {
+                                        "displayName": "Flower Mix & Betel Leaf",
+                                        "brand": "Fruits and Vegetables",
+                                        "inStock": true,
+                                        "isAvail": true,
+                                        "variations": [
+                                            {
+                                                "skuId": "PAJFW847UW",
+                                                "spinId": "9G1G2RZ4WG",
+                                                "quantityDescription": "1 Combo",
+                                                "displayName": "Flower Mix & Betel Leaf",
+                                                "brandName": "Fruits and Vegetables",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/CIW/2024/10/3/90cbba95-4703-47e7-8900-10a6dd0f9b58_585883.png"
+                                                ],
+                                                "listingVariant": true,
+                                                "superSaver": false,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "79",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "54",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "25",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "31% OFF",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": [
+                                                            {
+                                                                "text": "31% OFF",
+                                                                "textColor": "colorPositive"
+                                                            }
+                                                        ]
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Flowers",
+                                                "dimensions": {
+                                                    "lengthInCm": 22,
+                                                    "widthInCm": 11,
+                                                    "heightInCm": 20,
+                                                    "volumeInCc": 3300
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 1,
+                                                    "quantityLimitBreachedMessage": "That\u2019s all we have in stock at the moment!"
+                                                },
+                                                "inventory": {
+                                                    "inStock": true,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 51,
+                                                "volumetricWeight": 0,
+                                                "subCategoryType": "Combo Kit",
+                                                "secondaryQuantityDescription": "",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "Floral mix with betel leaves for offering.",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2024/10/3/90cbba95-4703-47e7-8900-10a6dd0f9b58_585883.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [],
+                                                "rating": null,
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [],
+                                                "superCategory": "Fruits and Vegetables",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            }
+                                        ],
+                                        "badges": [],
+                                        "source": "",
+                                        "analytics": {
+                                            "screenName": "",
+                                            "context": "{\"itemId\":\"PAJFW847UW\",\"parentPid\":\"8HU2QT0Q6U\",\"slotAvailability\":true}",
+                                            "objectValue": "",
+                                            "impressionObjectName": "item-impression",
+                                            "clickObjectName": "click-item",
+                                            "attributionContext": "",
+                                            "extraFields": {
+                                                "skuAvailable": "true",
+                                                "storeIDflag": "PRIMARY"
+                                            },
+                                            "position": 0
+                                        },
+                                        "productId": "5TI5YRQOE5",
+                                        "showQuantity": false,
+                                        "adTrackingContext": "",
+                                        "parentProductId": "EKGG2H70P9",
+                                        "listingVariantInfo": null,
+                                        "imageBackground": null,
+                                        "viewSimilarCta": null,
+                                        "callouts": [],
+                                        "overlayImageText": "",
+                                        "type": "PRODUCT_TYPE_INVALID",
+                                        "itemCustomization": null
+                                    },
+                                    {
+                                        "displayName": "Tulsi Leaves",
+                                        "brand": "Fruits and Vegetables",
+                                        "inStock": true,
+                                        "isAvail": true,
+                                        "variations": [
+                                            {
+                                                "skuId": "LGYNRTCLTD",
+                                                "spinId": "OW6UWS0DYK",
+                                                "quantityDescription": "25 g",
+                                                "displayName": "Tulsi Leaves",
+                                                "brandName": "Fruits and Vegetables",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/ciw/2025/11/20/c31baac8-0b4f-44b7-bceb-5cd961d8e44e_OW6UWS0DYK_MN_20112025.jpg",
+                                                    "850565b6f7708c682c113d334f1b1ba6"
+                                                ],
+                                                "listingVariant": true,
+                                                "superSaver": false,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "33",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "33",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "0",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": []
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Flowers",
+                                                "dimensions": {
+                                                    "lengthInCm": 18,
+                                                    "widthInCm": 12,
+                                                    "heightInCm": 3,
+                                                    "volumeInCc": 648
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 1,
+                                                    "quantityLimitBreachedMessage": "That\u2019s all we have in stock at the moment!"
+                                                },
+                                                "inventory": {
+                                                    "inStock": true,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 25,
+                                                "volumetricWeight": 0,
+                                                "subCategoryType": "Pooja Leaves",
+                                                "secondaryQuantityDescription": "25 g",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "Fresh & aromatic leaves, perfect for pooja and daily use",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2025/11/20/c31baac8-0b4f-44b7-bceb-5cd961d8e44e_OW6UWS0DYK_MN_20112025.jpg",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "850565b6f7708c682c113d334f1b1ba6",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [],
+                                                "rating": null,
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [],
+                                                "superCategory": "Fruits and Vegetables",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            }
+                                        ],
+                                        "badges": [],
+                                        "source": "",
+                                        "analytics": {
+                                            "screenName": "",
+                                            "context": "{\"itemId\":\"LGYNRTCLTD\",\"parentPid\":\"8HU2QT0Q6U\",\"slotAvailability\":true}",
+                                            "objectValue": "",
+                                            "impressionObjectName": "item-impression",
+                                            "clickObjectName": "click-item",
+                                            "attributionContext": "",
+                                            "extraFields": {
+                                                "skuAvailable": "true",
+                                                "storeIDflag": "PRIMARY"
+                                            },
+                                            "position": 0
+                                        },
+                                        "productId": "MWEBJWBTIU",
+                                        "showQuantity": false,
+                                        "adTrackingContext": "",
+                                        "parentProductId": "ZDG2MPZ385",
+                                        "listingVariantInfo": null,
+                                        "imageBackground": null,
+                                        "viewSimilarCta": null,
+                                        "callouts": [],
+                                        "overlayImageText": "",
+                                        "type": "PRODUCT_TYPE_INVALID",
+                                        "itemCustomization": null
+                                    },
+                                    {
+                                        "displayName": "Yellow Marigold Flowers",
+                                        "brand": "Fruits and Vegetables",
+                                        "inStock": true,
+                                        "isAvail": true,
+                                        "variations": [
+                                            {
+                                                "skuId": "347QODTKYG",
+                                                "spinId": "05945GK5AZ",
+                                                "quantityDescription": "100 g",
+                                                "displayName": "Yellow Marigold Flowers",
+                                                "brandName": "Fruits and Vegetables",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/CIW/2026/7/11/e2a81b5c-9a0c-4f1f-a7f4-7ce91eda5739_N5GCFKCME9_1.jpg",
+                                                    "e4511672ea219bb7cc4fb1f3995c76b7"
+                                                ],
+                                                "listingVariant": true,
+                                                "superSaver": false,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "35",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "16",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "19",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "54% OFF",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": [
+                                                            {
+                                                                "text": "54% OFF",
+                                                                "textColor": "colorPositive"
+                                                            }
+                                                        ]
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Flowers",
+                                                "dimensions": {
+                                                    "lengthInCm": 15,
+                                                    "widthInCm": 10,
+                                                    "heightInCm": 10,
+                                                    "volumeInCc": 1500
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 1,
+                                                    "quantityLimitBreachedMessage": "That\u2019s all we have in stock at the moment!"
+                                                },
+                                                "inventory": {
+                                                    "inStock": true,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 100,
+                                                "volumetricWeight": 0,
+                                                "subCategoryType": "Marigold",
+                                                "secondaryQuantityDescription": "",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "Puja & decor essential",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/7/11/e2a81b5c-9a0c-4f1f-a7f4-7ce91eda5739_N5GCFKCME9_1.jpg",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "e4511672ea219bb7cc4fb1f3995c76b7",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [],
+                                                "rating": null,
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [],
+                                                "superCategory": "Fruits and Vegetables",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            }
+                                        ],
+                                        "badges": [],
+                                        "source": "",
+                                        "analytics": {
+                                            "screenName": "",
+                                            "context": "{\"itemId\":\"347QODTKYG\",\"parentPid\":\"8HU2QT0Q6U\",\"slotAvailability\":true}",
+                                            "objectValue": "",
+                                            "impressionObjectName": "item-impression",
+                                            "clickObjectName": "click-item",
+                                            "attributionContext": "",
+                                            "extraFields": {
+                                                "skuAvailable": "true",
+                                                "storeIDflag": "PRIMARY"
+                                            },
+                                            "position": 0
+                                        },
+                                        "productId": "OTJVRKM38X",
+                                        "showQuantity": false,
+                                        "adTrackingContext": "",
+                                        "parentProductId": "YHDOJ1O04Y",
+                                        "listingVariantInfo": null,
+                                        "imageBackground": null,
+                                        "viewSimilarCta": null,
+                                        "callouts": [],
+                                        "overlayImageText": "",
+                                        "type": "PRODUCT_TYPE_INVALID",
+                                        "itemCustomization": null
+                                    },
+                                    {
+                                        "displayName": "Orange Marigold Flowers",
+                                        "brand": "Fruits and Vegetables",
+                                        "inStock": true,
+                                        "isAvail": true,
+                                        "variations": [
+                                            {
+                                                "skuId": "Z3716JYI3M",
+                                                "spinId": "PI6GXADR76",
+                                                "quantityDescription": "100 g",
+                                                "displayName": "Orange Marigold Flowers",
+                                                "brandName": "Fruits and Vegetables",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/ciw/2025/11/20/28f97b51-4cfc-4bd3-8ae3-fb166d654cee_PI6GXADR76_MN_20112025.jpg",
+                                                    "3615a7e462faa8c6d47acc061c4971b7",
+                                                    "08d92aa89aafaf00647d83df3dd6dc00"
+                                                ],
+                                                "listingVariant": true,
+                                                "superSaver": false,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "26",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "15",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "11",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "42% OFF",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": [
+                                                            {
+                                                                "text": "42% OFF",
+                                                                "textColor": "colorPositive"
+                                                            }
+                                                        ]
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Flowers",
+                                                "dimensions": {
+                                                    "lengthInCm": 15,
+                                                    "widthInCm": 10,
+                                                    "heightInCm": 7,
+                                                    "volumeInCc": 1050
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 1,
+                                                    "quantityLimitBreachedMessage": "That\u2019s all we have in stock at the moment!"
+                                                },
+                                                "inventory": {
+                                                    "inStock": true,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 100,
+                                                "volumetricWeight": 0,
+                                                "subCategoryType": "Marigold",
+                                                "secondaryQuantityDescription": "",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "Puja & decor essential",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2025/11/20/28f97b51-4cfc-4bd3-8ae3-fb166d654cee_PI6GXADR76_MN_20112025.jpg",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "3615a7e462faa8c6d47acc061c4971b7",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "08d92aa89aafaf00647d83df3dd6dc00",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [],
+                                                "rating": null,
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [],
+                                                "superCategory": "Fruits and Vegetables",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            }
+                                        ],
+                                        "badges": [],
+                                        "source": "",
+                                        "analytics": {
+                                            "screenName": "",
+                                            "context": "{\"itemId\":\"Z3716JYI3M\",\"parentPid\":\"8HU2QT0Q6U\",\"slotAvailability\":true}",
+                                            "objectValue": "",
+                                            "impressionObjectName": "item-impression",
+                                            "clickObjectName": "click-item",
+                                            "attributionContext": "",
+                                            "extraFields": {
+                                                "skuAvailable": "true",
+                                                "storeIDflag": "PRIMARY"
+                                            },
+                                            "position": 0
+                                        },
+                                        "productId": "HQVJBHON3F",
+                                        "showQuantity": false,
+                                        "adTrackingContext": "",
+                                        "parentProductId": "IHT82EGUND",
+                                        "listingVariantInfo": null,
+                                        "imageBackground": null,
+                                        "viewSimilarCta": null,
+                                        "callouts": [],
+                                        "overlayImageText": "",
+                                        "type": "PRODUCT_TYPE_INVALID",
+                                        "itemCustomization": null
+                                    },
+                                    {
+                                        "displayName": "White Shevanti Flowers",
+                                        "brand": "Fruits and Vegetables",
+                                        "inStock": true,
+                                        "isAvail": true,
+                                        "variations": [
+                                            {
+                                                "skuId": "JFYK1URQU0",
+                                                "spinId": "N9AY19CIT4",
+                                                "quantityDescription": "100 g",
+                                                "displayName": "White Shevanti Flowers",
+                                                "brandName": "Fruits and Vegetables",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/CIW/2026/6/22/b338bcfe-4910-4740-a2ac-f8499f1e5af2_9498_1.jpg",
+                                                    "d63016af6a322f95b71f91fb84158ddf"
+                                                ],
+                                                "listingVariant": true,
+                                                "superSaver": false,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "46",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "31",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "15",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "32% OFF",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": [
+                                                            {
+                                                                "text": "32% OFF",
+                                                                "textColor": "colorPositive"
+                                                            }
+                                                        ]
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Flowers",
+                                                "dimensions": {
+                                                    "lengthInCm": 15,
+                                                    "widthInCm": 10,
+                                                    "heightInCm": 7,
+                                                    "volumeInCc": 1050
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 1,
+                                                    "quantityLimitBreachedMessage": "That\u2019s all we have in stock at the moment!"
+                                                },
+                                                "inventory": {
+                                                    "inStock": true,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 100,
+                                                "volumetricWeight": 0,
+                                                "subCategoryType": "Shevanti",
+                                                "secondaryQuantityDescription": "",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "Puja & decor essential",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/6/22/b338bcfe-4910-4740-a2ac-f8499f1e5af2_9498_1.jpg",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "d63016af6a322f95b71f91fb84158ddf",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [],
+                                                "rating": null,
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [],
+                                                "superCategory": "Fruits and Vegetables",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            }
+                                        ],
+                                        "badges": [],
+                                        "source": "",
+                                        "analytics": {
+                                            "screenName": "",
+                                            "context": "{\"itemId\":\"JFYK1URQU0\",\"parentPid\":\"8HU2QT0Q6U\",\"slotAvailability\":true}",
+                                            "objectValue": "",
+                                            "impressionObjectName": "item-impression",
+                                            "clickObjectName": "click-item",
+                                            "attributionContext": "",
+                                            "extraFields": {
+                                                "skuAvailable": "true",
+                                                "storeIDflag": "PRIMARY"
+                                            },
+                                            "position": 0
+                                        },
+                                        "productId": "OQC213ROOK",
+                                        "showQuantity": false,
+                                        "adTrackingContext": "",
+                                        "parentProductId": "DR1B67ZV92",
+                                        "listingVariantInfo": null,
+                                        "imageBackground": null,
+                                        "viewSimilarCta": null,
+                                        "callouts": [],
+                                        "overlayImageText": "",
+                                        "type": "PRODUCT_TYPE_INVALID",
+                                        "itemCustomization": null
+                                    },
+                                    {
+                                        "displayName": "Puja Mix Combo",
+                                        "brand": "Fruits and Vegetables",
+                                        "inStock": true,
+                                        "isAvail": true,
+                                        "variations": [
+                                            {
+                                                "skuId": "7KBWHH3FKF",
+                                                "spinId": "9Y3ZBJBHTQ",
+                                                "quantityDescription": "1 Combo",
+                                                "displayName": "Puja Mix Combo",
+                                                "brandName": "Fruits and Vegetables",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/CIW/2026/11/5/9b4ddeb8-1018-4d3f-8270-88243daa1c1a_2X11BX9KJV_1.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/11/5/e9d16c30-86d1-4f4d-95d8-985c286c641a_2X11BX9KJV_2.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/11/5/900e3818-2d65-4f03-97e6-aac8feaeff23_2X11BX9KJV_3.png"
+                                                ],
+                                                "listingVariant": true,
+                                                "superSaver": false,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "145",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "115",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "30",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "20% OFF",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": [
+                                                            {
+                                                                "text": "20% OFF",
+                                                                "textColor": "colorPositive"
+                                                            }
+                                                        ]
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Flowers",
+                                                "dimensions": {
+                                                    "lengthInCm": 73,
+                                                    "widthInCm": 15,
+                                                    "heightInCm": 10,
+                                                    "volumeInCc": 4308
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 1,
+                                                    "quantityLimitBreachedMessage": "That\u2019s all we have in stock at the moment!"
+                                                },
+                                                "inventory": {
+                                                    "inStock": true,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 200,
+                                                "volumetricWeight": 0,
+                                                "subCategoryType": "Assorted Flower",
+                                                "secondaryQuantityDescription": "",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "Fresh Floral Mix with Sacred Leaves for Daily Puja",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/11/5/9b4ddeb8-1018-4d3f-8270-88243daa1c1a_2X11BX9KJV_1.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/11/5/e9d16c30-86d1-4f4d-95d8-985c286c641a_2X11BX9KJV_2.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/11/5/900e3818-2d65-4f03-97e6-aac8feaeff23_2X11BX9KJV_3.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [],
+                                                "rating": null,
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [],
+                                                "superCategory": "Fruits and Vegetables",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            }
+                                        ],
+                                        "badges": [],
+                                        "source": "",
+                                        "analytics": {
+                                            "screenName": "",
+                                            "context": "{\"itemId\":\"7KBWHH3FKF\",\"parentPid\":\"8HU2QT0Q6U\",\"slotAvailability\":true}",
+                                            "objectValue": "",
+                                            "impressionObjectName": "item-impression",
+                                            "clickObjectName": "click-item",
+                                            "attributionContext": "",
+                                            "extraFields": {
+                                                "skuAvailable": "true",
+                                                "storeIDflag": "PRIMARY"
+                                            },
+                                            "position": 0
+                                        },
+                                        "productId": "R746K1DYBS",
+                                        "showQuantity": false,
+                                        "adTrackingContext": "",
+                                        "parentProductId": "VP4NPZH43J",
+                                        "listingVariantInfo": null,
+                                        "imageBackground": null,
+                                        "viewSimilarCta": null,
+                                        "callouts": [],
+                                        "overlayImageText": "",
+                                        "type": "PRODUCT_TYPE_INVALID",
+                                        "itemCustomization": null
+                                    },
+                                    {
+                                        "displayName": "Shevanti Flower Mix",
+                                        "brand": "Fruits and Vegetables",
+                                        "inStock": true,
+                                        "isAvail": true,
+                                        "variations": [
+                                            {
+                                                "skuId": "1A8CHUXK2O",
+                                                "spinId": "SC24K9EFCW",
+                                                "quantityDescription": "100 g x 2",
+                                                "displayName": "Shevanti Flower Mix",
+                                                "brandName": "Fruits and Vegetables",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/CIW/2026/10/14/bc3a6fcc-7194-4a17-8b59-500d8a69a2a4_27568.jpg",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/10/22/6991d607-384e-4219-a398-99c7601b0d8b_27568-2_AL1_ce7c0ec3-344d-4245-b643-69902536293c.jpg",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/10/19/0a649dec-1f31-4575-ac60-e15a1e75db6c_181494-2.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/10/19/c99240d8-760d-499c-9159-726be8dcd6a6_181494-3.png"
+                                                ],
+                                                "listingVariant": false,
+                                                "superSaver": true,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "96",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "70",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "35/100 g",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "26",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "27% OFF",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": [
+                                                            {
+                                                                "text": "27% OFF",
+                                                                "textColor": "colorPositive"
+                                                            }
+                                                        ]
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Flowers",
+                                                "dimensions": {
+                                                    "lengthInCm": 20,
+                                                    "widthInCm": 30,
+                                                    "heightInCm": 5,
+                                                    "volumeInCc": 3000
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 1,
+                                                    "quantityLimitBreachedMessage": "That\u2019s all we have in stock at the moment!"
+                                                },
+                                                "inventory": {
+                                                    "inStock": true,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 200,
+                                                "volumetricWeight": 0,
+                                                "subCategoryType": "Shevanti",
+                                                "secondaryQuantityDescription": "",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "Puja & decor essential",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/10/14/bc3a6fcc-7194-4a17-8b59-500d8a69a2a4_27568.jpg",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/10/22/6991d607-384e-4219-a398-99c7601b0d8b_27568-2_AL1_ce7c0ec3-344d-4245-b643-69902536293c.jpg",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/10/19/0a649dec-1f31-4575-ac60-e15a1e75db6c_181494-2.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/10/19/c99240d8-760d-499c-9159-726be8dcd6a6_181494-3.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [],
+                                                "rating": null,
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [],
+                                                "superCategory": "Fruits and Vegetables",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            },
+                                            {
+                                                "skuId": "QHWBMWQAJ9",
+                                                "spinId": "8M2YKD9ZP3",
+                                                "quantityDescription": "100 g",
+                                                "displayName": "Shevanti Flower Mix",
+                                                "brandName": "Fruits and Vegetables",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/CIW/2026/10/14/bc3a6fcc-7194-4a17-8b59-500d8a69a2a4_27568.jpg",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/10/22/6991d607-384e-4219-a398-99c7601b0d8b_27568-2_AL1_ce7c0ec3-344d-4245-b643-69902536293c.jpg",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/10/19/0a649dec-1f31-4575-ac60-e15a1e75db6c_181494-2.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/10/19/c99240d8-760d-499c-9159-726be8dcd6a6_181494-3.png"
+                                                ],
+                                                "listingVariant": true,
+                                                "superSaver": false,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "48",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "37",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "11",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "22% OFF",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": [
+                                                            {
+                                                                "text": "22% OFF",
+                                                                "textColor": "colorPositive"
+                                                            }
+                                                        ]
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Flowers",
+                                                "dimensions": {
+                                                    "lengthInCm": 20,
+                                                    "widthInCm": 15,
+                                                    "heightInCm": 5,
+                                                    "volumeInCc": 1500
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 2,
+                                                    "quantityLimitBreachedMessage": "That\u2019s all we have in stock at the moment!"
+                                                },
+                                                "inventory": {
+                                                    "inStock": true,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 100,
+                                                "volumetricWeight": 0,
+                                                "subCategoryType": "Shevanti",
+                                                "secondaryQuantityDescription": "",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "Puja & decor essential",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/10/14/bc3a6fcc-7194-4a17-8b59-500d8a69a2a4_27568.jpg",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/10/22/6991d607-384e-4219-a398-99c7601b0d8b_27568-2_AL1_ce7c0ec3-344d-4245-b643-69902536293c.jpg",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/10/19/0a649dec-1f31-4575-ac60-e15a1e75db6c_181494-2.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/10/19/c99240d8-760d-499c-9159-726be8dcd6a6_181494-3.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [],
+                                                "rating": null,
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [],
+                                                "superCategory": "Fruits and Vegetables",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            }
+                                        ],
+                                        "badges": [],
+                                        "source": "",
+                                        "analytics": {
+                                            "screenName": "",
+                                            "context": "{\"itemId\":\"QHWBMWQAJ9\",\"parentPid\":\"8HU2QT0Q6U\",\"slotAvailability\":true}",
+                                            "objectValue": "",
+                                            "impressionObjectName": "item-impression",
+                                            "clickObjectName": "click-item",
+                                            "attributionContext": "",
+                                            "extraFields": {
+                                                "skuAvailable": "true",
+                                                "storeIDflag": "PRIMARY"
+                                            },
+                                            "position": 0
+                                        },
+                                        "productId": "5PGE0XUXA9",
+                                        "showQuantity": false,
+                                        "adTrackingContext": "",
+                                        "parentProductId": "D6YVN2MU5E",
+                                        "listingVariantInfo": null,
+                                        "imageBackground": null,
+                                        "viewSimilarCta": null,
+                                        "callouts": [],
+                                        "overlayImageText": "",
+                                        "type": "PRODUCT_TYPE_INVALID",
+                                        "itemCustomization": null
+                                    }
+                                ],
+                                "itemStyle": {
+                                    "width": {
+                                        "type": "TYPE_RELATIVE",
+                                        "value": 0.333,
+                                        "reference": "RELATIVE_DIMENSION_REFERENCE_CONTAINER_WIDTH"
+                                    },
+                                    "height": {
+                                        "type": "TYPE_RELATIVE",
+                                        "value": 1,
+                                        "reference": "RELATIVE_DIMENSION_REFERENCE_WIDTH"
+                                    }
+                                },
+                                "themedItemStyle": null,
+                                "themeType": "THEME_TYPE_INVALID",
+                                "variantAttributes": null,
+                                "macro": [],
+                                "anchorTag": null,
+                                "itemPlaceholder": null,
+                                "cta": null,
+                                "refreshConfig": null,
+                                "callout": null,
+                                "styleAttributes": null
+                            }
+                        },
+                        "footer": null,
+                        "meta": null,
+                        "analytics": {
+                            "screenName": "",
+                            "context": "{\"parentPid\":\"8HU2QT0Q6U\"}",
+                            "objectValue": "",
+                            "impressionObjectName": "impression-menu-widget",
+                            "clickObjectName": "click-cta",
+                            "attributionContext": "",
+                            "extraFields": {
+                                "collectionId": "95131",
+                                "widgetId": "271015"
+                            },
+                            "position": 0
+                        },
+                        "animation": null,
+                        "scrollAnchor": null,
+                        "frequencyCapping": null,
+                        "entityId": "271015",
+                        "entityType": "IM_WIDGET",
+                        "showArrow": false,
+                        "showScrollIndicator": false,
+                        "disableEntranceAnimation": false,
+                        "scrollIndicatorConfig": null,
+                        "exploreMore": null
+                    },
+                    "relevance": null
+                }
+            },
+            {
+                "card": {
+                    "card": {
+                        "@type": "type.googleapis.com/swiggy.im.v1.InfoCard",
+                        "title": "Seller Details",
+                        "description": "<p>Seller Name: Swinsta Ent Pvt Ltd - Dharampeth<br>FSSAI Number: 11525056000034<br>Address: Gf,CTS No. 135, Village Pandhrabodi, Nagpur, Maharashtra, 440010<br><br>Customer Care: instamart.support@swiggy.in</p>",
+                        "expand": true,
+                        "viewType": "VIEW_TYPE_OUTER",
+                        "analytics": null,
+                        "additionalInfo": [],
+                        "styling": null
+                    },
+                    "relevance": null
+                }
+            },
+            {
+                "card": {
+                    "card": {
+                        "@type": "type.googleapis.com/swiggy.im.v1.InfoCard",
+                        "title": "Other Information",
+                        "description": "<p>Country Of Origin: India. The Shelf life of this product is 2 days from the date of manufacture\u00a0or packed by.The image(s) shown are representative of the actual product. While every effort has been made to maintain accurate and up to date product related content, it is recommended to read product labels, batch and manufacturing/packing\u00a0details along with warnings and directions before using or consuming a packed product. For other products or any additional information, please contact the seller and in case you wish to contact the manufacturer/packer, the address mentioned on the product label should be used.</p>",
+                        "expand": true,
+                        "viewType": "VIEW_TYPE_OUTER",
+                        "analytics": null,
+                        "additionalInfo": [],
+                        "styling": null
+                    },
+                    "relevance": null
+                }
+            }
+        ],
+        "communication": null,
+        "firstOffsetRequest": true,
+        "ribbons": [],
+        "cacheExpiryTime": 300,
+        "nextFetch": 0,
+        "configs": {
+            "IM_PAGE_CONFIGS": {
+                "configInfo": [
+                    {
+                        "card": {
+                            "@type": "type.googleapis.com/swiggy.im.v1.PageConfigs",
+                            "serviceabilityStatus": "",
+                            "serviceabilityType": "",
+                            "layoutId": 31250,
+                            "podDetails": {
+                                "podId": "1397624",
+                                "cartConstraints": {
+                                    "maxAllowedItemCount": 200,
+                                    "maxAllowedWeightInGrams": 38000,
+                                    "maxAllowedVolumeInCc": 100000,
+                                    "bulkCartConstraints": {
+                                        "minItemCount": 200,
+                                        "minWeightInGrams": 15000
+                                    }
+                                },
+                                "priority": "PRIORITY_INVALID",
+                                "serviceabilityDetails": null,
+                                "bucketId": "",
+                                "itemFulfilmentPriority": 0
+                            },
+                            "podDetailsList": [
+                                {
+                                    "podId": "1397624",
+                                    "cartConstraints": {
+                                        "maxAllowedItemCount": 200,
+                                        "maxAllowedWeightInGrams": 38000,
+                                        "maxAllowedVolumeInCc": 100000,
+                                        "bulkCartConstraints": {
+                                            "minItemCount": 200,
+                                            "minWeightInGrams": 15000
+                                        }
+                                    },
+                                    "priority": "PRIORITY_PRIMARY",
+                                    "serviceabilityDetails": null,
+                                    "bucketId": "",
+                                    "itemFulfilmentPriority": 0
+                                }
+                            ],
+                            "discountInfo": null,
+                            "showImLauncherDialog": false,
+                            "metaInfo": "",
+                            "showAiSearchResults": false,
+                            "contextualDiscoveryWidgetShownOnSrp": false,
+                            "cartConstraints": {
+                                "maxAllowedItemCount": 200,
+                                "maxAllowedWeightInGrams": 38000,
+                                "maxAllowedVolumeInCc": 100000,
+                                "bulkCartConstraints": {
+                                    "minItemCount": 200,
+                                    "minWeightInGrams": 15000
+                                }
+                            },
+                            "featureFlags": null,
+                            "printDetails": null,
+                            "encodedLoyaltyCtx": "",
+                            "themeConfig": null,
+                            "widgetPaginationState": "",
+                            "userPassDetails": null,
+                            "eligibleForTobaccoHalfCard": false,
+                            "aiSearchEligible": false,
+                            "bxgyVersion": "BXGY_VERSION_INVALID"
+                        },
+                        "relevance": null
+                    }
+                ]
+            }
+        },
+        "hasFooter": false,
+        "encodedIrctcInfo": "",
+        "searchResultsOffset": "0",
+        "isOnboarded": false,
+        "poiType": "",
+        "analytics": null,
+        "requestId": "4d62dd43-32a7-449e-badc-ed4d53015ec2",
+        "statusCode": 0
+    },
+    "statusCode": 0
+}

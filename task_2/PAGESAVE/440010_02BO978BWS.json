@@ -1,0 +1,602 @@
+{
+    "data": {
+        "statusMessage": "",
+        "pageOffset": null,
+        "cards": [
+            {
+                "card": {
+                    "card": {
+                        "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.GridWidget",
+                        "header": null,
+                        "layout": {
+                            "rows": 1,
+                            "columns": 1,
+                            "horizontalScrollEnabled": false,
+                            "shouldSnap": false,
+                            "itemSpacing": 0,
+                            "lineSpacing": 0,
+                            "widgetPadding": null,
+                            "containerStyle": {
+                                "containerPadding": {
+                                    "left": 12,
+                                    "top": 0,
+                                    "right": 12,
+                                    "bottom": 18
+                                },
+                                "containerCornerRadius": null,
+                                "containerColor": "",
+                                "containerSeparatorConfig": null,
+                                "containerBackgroundGradient": null,
+                                "elevation": "ELEVATION_LEVEL_INVALID"
+                            },
+                            "viewPort": 0,
+                            "scrollBar": null,
+                            "autoScrollConfig": null,
+                            "separatorConfig": null,
+                            "backgroundColor": "",
+                            "widgetBorderStyle": null,
+                            "widgetTheme": null,
+                            "ordering": "ORDERING_INVALID",
+                            "dotScrollBar": null,
+                            "displayStyle": "",
+                            "backgroundAssetId": "",
+                            "pageScrollBar": null,
+                            "scrollAnimationType": "SCROLL_ANIMATION_TYPE_INVALID",
+                            "foregroundAsset": null,
+                            "isInfiniteScroll": false,
+                            "backgroundInfo": null,
+                            "gyroConfig": null,
+                            "customStyle": null,
+                            "arrowEnabled": false,
+                            "edgeToEdgeScroll": false
+                        },
+                        "id": "",
+                        "gridElements": {
+                            "infoWithStyle": {
+                                "@type": "type.googleapis.com/swiggy.im.v1.ItemCollectionCard",
+                                "viewType": "VIEW_TYPE_FULL_WIDTH",
+                                "items": [
+                                    {
+                                        "displayName": "Hasbro Gaming Jenga With Storage Canister",
+                                        "brand": "Hasbro Gaming",
+                                        "inStock": true,
+                                        "isAvail": true,
+                                        "variations": [
+                                            {
+                                                "skuId": "BSIH8HQ6L0",
+                                                "spinId": "IMJ5M5OF8G",
+                                                "quantityDescription": "1 box",
+                                                "displayName": "Hasbro Gaming Jenga With Storage Canister",
+                                                "brandName": "Hasbro Gaming",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/CIW/2026/1/24/3a7bb74b-f401-410d-a542-e8579054a2de_IMJ5M5OF8G.jpg",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/1/19/ec920100-39d6-4a46-b6d2-dc8282c0196e_IMJ5M5OF8G.jpg",
+                                                    "NI_CATALOG/IMAGES/CIW/2024/7/30/30c7c468-9107-471d-9a2f-3ae779ff49b1_ToysandGames_IMJ5M5OF8G_MN.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2024/7/30/7fa815cc-2e7a-403f-bc9d-68cbd5ed56d1_ToysandGames_IMJ5M5OF8G_AL1.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2024/7/30/99eea7f4-3e2e-433c-9ad1-f5b4b5a450a2_ToysandGames_IMJ5M5OF8G_AL2.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2024/7/30/1602b824-2706-45b2-b619-51a84cb66982_ToysandGames_IMJ5M5OF8G_AL3.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2024/7/30/51e1d72b-1e64-45ea-8e87-9fe1c923dd9e_ToysandGames_IMJ5M5OF8G_AL4.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/1/13/0dd50f54-280b-4270-b1b7-8c59fb58ba93_29735_1.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/1/13/ee7ddbbc-fe05-4455-8ac6-f2dc268a731e_29735_2.png"
+                                                ],
+                                                "listingVariant": true,
+                                                "superSaver": false,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "1499",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "1379",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "120",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "8% OFF",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": [
+                                                            {
+                                                                "text": "8% OFF",
+                                                                "textColor": "colorPositive"
+                                                            }
+                                                        ]
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Games and Puzzles",
+                                                "dimensions": {
+                                                    "lengthInCm": 2800,
+                                                    "widthInCm": 1,
+                                                    "heightInCm": 1,
+                                                    "volumeInCc": 2800
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 2,
+                                                    "quantityLimitBreachedMessage": "That\u2019s all we have in stock at the moment!"
+                                                },
+                                                "inventory": {
+                                                    "inStock": true,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 1400,
+                                                "volumetricWeight": 0,
+                                                "subCategoryType": "Target Games",
+                                                "secondaryQuantityDescription": "",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/1/24/3a7bb74b-f401-410d-a542-e8579054a2de_IMJ5M5OF8G.jpg",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/1/19/ec920100-39d6-4a46-b6d2-dc8282c0196e_IMJ5M5OF8G.jpg",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2024/7/30/30c7c468-9107-471d-9a2f-3ae779ff49b1_ToysandGames_IMJ5M5OF8G_MN.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2024/7/30/7fa815cc-2e7a-403f-bc9d-68cbd5ed56d1_ToysandGames_IMJ5M5OF8G_AL1.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2024/7/30/99eea7f4-3e2e-433c-9ad1-f5b4b5a450a2_ToysandGames_IMJ5M5OF8G_AL2.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2024/7/30/1602b824-2706-45b2-b619-51a84cb66982_ToysandGames_IMJ5M5OF8G_AL3.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2024/7/30/51e1d72b-1e64-45ea-8e87-9fe1c923dd9e_ToysandGames_IMJ5M5OF8G_AL4.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/1/13/0dd50f54-280b-4270-b1b7-8c59fb58ba93_29735_1.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/1/13/ee7ddbbc-fe05-4455-8ac6-f2dc268a731e_29735_2.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [
+                                                    "6+ Yrs"
+                                                ],
+                                                "rating": {
+                                                    "value": "4.3",
+                                                    "valueColor": "positive",
+                                                    "count": "102",
+                                                    "backgroundColor": "#DFF9EE",
+                                                    "bgGradient": null,
+                                                    "ratingIconColor": "",
+                                                    "ratingCountTextColor": "",
+                                                    "ratingFontName": "FONT_NAME_INVALID",
+                                                    "ratingCountFontName": "FONT_NAME_INVALID"
+                                                },
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [
+                                                    {
+                                                        "type": "OFFER_TYPE_PAYMENT_OFFER",
+                                                        "text": "\u20b9125 OFF",
+                                                        "subText": "Payment Offers",
+                                                        "textColor": "text_color_highest_emphasis",
+                                                        "subTextColor": "text_color_low_emphasis",
+                                                        "offerValue": "125",
+                                                        "icons": [
+                                                            "InstamartAssets/J&K%20Bank%20(400x400)%20Logo.png",
+                                                            "InstamartAssets/ZET-(400-x-400)-Logo.png"
+                                                        ],
+                                                        "cta": {
+                                                            "link": "https://webviews.swiggy.com/portal-static-page/emi_details/?spin_id=IMJ5M5OF8G&pod_id=1397624&item_type=ITEM_TYPE_PAYMENT_OFFER",
+                                                            "text": "",
+                                                            "type": "",
+                                                            "metaInfo": null,
+                                                            "subtext": "",
+                                                            "disabledText": "",
+                                                            "additionalInfo": null,
+                                                            "strikethroughText": "",
+                                                            "tooltip": null,
+                                                            "dlsType": "",
+                                                            "analytics": null,
+                                                            "creativeId": "",
+                                                            "variant": "",
+                                                            "showText": false
+                                                        },
+                                                        "additionalInfo": null
+                                                    },
+                                                    {
+                                                        "type": "OFFER_TYPE_CARD_CASHBACK",
+                                                        "text": "Get up to {{10%}} cashback with <b>Swiggy HDFC Bank Cards</b>",
+                                                        "subText": "",
+                                                        "textColor": "text_high_emphasis",
+                                                        "subTextColor": "positive",
+                                                        "offerValue": "",
+                                                        "icons": [
+                                                            "InstamartAssets/Cards%20(2).png"
+                                                        ],
+                                                        "cta": {
+                                                            "link": "swiggy://webviewV2?pushScreen=true&webview_url=https://webviews.swiggy.com/orange-card/application_start/",
+                                                            "text": "",
+                                                            "type": "",
+                                                            "metaInfo": null,
+                                                            "subtext": "",
+                                                            "disabledText": "",
+                                                            "additionalInfo": null,
+                                                            "strikethroughText": "",
+                                                            "tooltip": null,
+                                                            "dlsType": "",
+                                                            "analytics": null,
+                                                            "creativeId": "",
+                                                            "variant": "",
+                                                            "showText": false
+                                                        },
+                                                        "additionalInfo": {
+                                                            "text": "Swiggy HDFC Bank Card",
+                                                            "textColor": "",
+                                                            "backgroundColor": "",
+                                                            "offerValue": ""
+                                                        }
+                                                    }
+                                                ],
+                                                "superCategory": "Toys",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            }
+                                        ],
+                                        "badges": [],
+                                        "source": "",
+                                        "analytics": {
+                                            "screenName": "",
+                                            "context": "{\"itemId\":\"BSIH8HQ6L0\",\"slotAvailability\":true}",
+                                            "objectValue": "",
+                                            "impressionObjectName": "item-impression",
+                                            "clickObjectName": "click-item",
+                                            "attributionContext": "",
+                                            "extraFields": {
+                                                "skuAvailable": "true",
+                                                "storeIDflag": "PRIMARY"
+                                            },
+                                            "position": 0
+                                        },
+                                        "productId": "02BO978BWS",
+                                        "showQuantity": false,
+                                        "adTrackingContext": "",
+                                        "parentProductId": "UQ33EQPY62",
+                                        "listingVariantInfo": null,
+                                        "imageBackground": null,
+                                        "viewSimilarCta": null,
+                                        "callouts": [],
+                                        "overlayImageText": "",
+                                        "type": "PRODUCT_TYPE_INVALID",
+                                        "itemCustomization": null
+                                    }
+                                ],
+                                "itemStyle": {
+                                    "width": {
+                                        "type": "TYPE_RELATIVE",
+                                        "value": 0.5,
+                                        "reference": "RELATIVE_DIMENSION_REFERENCE_DEVICE_WIDTH"
+                                    },
+                                    "height": {
+                                        "type": "TYPE_ABSOLUTE",
+                                        "value": 255,
+                                        "reference": "RELATIVE_DIMENSION_REFERENCE_INVALID"
+                                    }
+                                },
+                                "themedItemStyle": null,
+                                "themeType": "THEME_TYPE_INVALID",
+                                "variantAttributes": null,
+                                "macro": [],
+                                "anchorTag": null,
+                                "itemPlaceholder": null,
+                                "cta": {
+                                    "link": "swiggy://stores/instamart/collection-listing?collectionId=428607&custom_back=true&brand=Hasbro%20Gaming",
+                                    "text": "Explore all Hasbro Gaming items",
+                                    "type": "DEEPLINK",
+                                    "metaInfo": null,
+                                    "subtext": "",
+                                    "disabledText": "",
+                                    "additionalInfo": null,
+                                    "strikethroughText": "",
+                                    "tooltip": null,
+                                    "dlsType": "",
+                                    "analytics": {
+                                        "screenName": "",
+                                        "context": "{}",
+                                        "objectValue": "",
+                                        "impressionObjectName": "impression-menu-widget",
+                                        "clickObjectName": "click-cta",
+                                        "attributionContext": "",
+                                        "extraFields": {
+                                            "collectionId": "428607",
+                                            "widgetId": "271014",
+                                            "widgetIdentifier": "BRAND_CTA"
+                                        },
+                                        "position": 0
+                                    },
+                                    "creativeId": "",
+                                    "variant": "",
+                                    "showText": false
+                                },
+                                "refreshConfig": null,
+                                "callout": null,
+                                "styleAttributes": null
+                            }
+                        },
+                        "footer": null,
+                        "meta": null,
+                        "analytics": {
+                            "screenName": "",
+                            "context": "",
+                            "objectValue": "",
+                            "impressionObjectName": "",
+                            "clickObjectName": "",
+                            "attributionContext": "",
+                            "extraFields": {},
+                            "position": 0
+                        },
+                        "animation": null,
+                        "scrollAnchor": null,
+                        "frequencyCapping": null,
+                        "entityId": "",
+                        "entityType": "",
+                        "showArrow": false,
+                        "showScrollIndicator": false,
+                        "disableEntranceAnimation": false,
+                        "scrollIndicatorConfig": null,
+                        "exploreMore": null
+                    },
+                    "relevance": null
+                }
+            },
+            {
+                "card": {
+                    "card": {
+                        "@type": "type.googleapis.com/swiggy.im.v1.TabularCard",
+                        "title": "Highlights",
+                        "content": {
+                            "BSIH8HQ6L0": {
+                                "lineItems": [
+                                    {
+                                        "title": "Age Range",
+                                        "description": "6+ Years"
+                                    },
+                                    {
+                                        "title": "Assembly Required",
+                                        "description": "No"
+                                    },
+                                    {
+                                        "title": "Batteries Required",
+                                        "description": "No"
+                                    },
+                                    {
+                                        "title": "Colour",
+                                        "description": "Brown"
+                                    },
+                                    {
+                                        "title": "Included in the Box",
+                                        "description": "54 x Blocks"
+                                    },
+                                    {
+                                        "title": "Learning Objective",
+                                        "description": "Observation Skills"
+                                    },
+                                    {
+                                        "title": "Material",
+                                        "description": "Plastic"
+                                    },
+                                    {
+                                        "title": "Non-Toxic",
+                                        "description": "Yes"
+                                    },
+                                    {
+                                        "title": "Number of pieces",
+                                        "description": "54"
+                                    },
+                                    {
+                                        "title": "Number of Players",
+                                        "description": "Single or Multiplayer"
+                                    },
+                                    {
+                                        "title": "Pack Size",
+                                        "description": "1 box"
+                                    },
+                                    {
+                                        "title": "Product Dimension",
+                                        "description": "27.6 x 13.1 x 13.1 cm"
+                                    },
+                                    {
+                                        "title": "Theme",
+                                        "description": "Activities And Play"
+                                    }
+                                ]
+                            }
+                        },
+                        "expand": true,
+                        "analytics": null
+                    },
+                    "relevance": null
+                }
+            },
+            {
+                "card": {
+                    "card": {
+                        "@type": "type.googleapis.com/swiggy.im.v1.InfoCard",
+                        "title": "Description",
+                        "description": "<p>Get ready for classic fun with friends and family with Jenga the perfect game of suspense, skill, and laughter. Hasbro Ethical and responsible toy industry leader. Classic Jenga Combines friends, skill and suspense. Simple, creative and fun game play with 54 hard wood blocks.</p><p><a href=\"https://www.swiggy.com/\" target=\"_blank\">NI_CATALOG/IMAGES/CIW/2026/2/5/1a49c373-1d60-4098-bdaf-4f1326ca485d_29735_1.jpg</a><a href=\"https://www.swiggy.com/\" target=\"_blank\">NI_CATALOG/IMAGES/CIW/2026/2/5/8e3ba14f-aa7c-4aed-af79-adee8b3b4117_29735_2.jpg</a><a href=\"https://www.swiggy.com/\" target=\"_blank\">NI_CATALOG/IMAGES/CIW/2026/2/5/fd5c9b7d-a6c7-4070-87ff-e510df0dece9_29735_3.jpg</a></p>",
+                        "expand": true,
+                        "viewType": "VIEW_TYPE_INNER",
+                        "analytics": null,
+                        "additionalInfo": [],
+                        "styling": null
+                    },
+                    "relevance": null
+                }
+            },
+            {
+                "card": {
+                    "card": {
+                        "@type": "type.googleapis.com/swiggy.im.v1.InfoCard",
+                        "title": "Seller Details",
+                        "description": "<p>Seller Name: Swinsta Ent Pvt Ltd - Dharampeth<br>FSSAI Number: 11525056000034<br>Address: Gf,CTS No. 135, Village Pandhrabodi, Nagpur, Maharashtra, 440010<br><br>Customer Care: instamart.support@swiggy.in</p>",
+                        "expand": true,
+                        "viewType": "VIEW_TYPE_OUTER",
+                        "analytics": null,
+                        "additionalInfo": [],
+                        "styling": null
+                    },
+                    "relevance": null
+                }
+            },
+            {
+                "card": {
+                    "card": {
+                        "@type": "type.googleapis.com/swiggy.im.v1.InfoCard",
+                        "title": "Other Information",
+                        "description": "<p>Country Of Origin: India. The Shelf life of this product is 2000 days from the date of manufacture or packed by.The image(s) shown are representative of the actual product. While every effort has been made to maintain accurate and up to date product related content, it is recommended to read product labels, batch and manufacturing/packing details along with warnings and directions before using or consuming a packed product. For other products or any additional information, please contact the seller and in case you wish to contact the manufacturer/packer, the address mentioned on the product label should be used.</p>",
+                        "expand": true,
+                        "viewType": "VIEW_TYPE_OUTER",
+                        "analytics": null,
+                        "additionalInfo": [],
+                        "styling": null
+                    },
+                    "relevance": null
+                }
+            }
+        ],
+        "communication": null,
+        "firstOffsetRequest": true,
+        "ribbons": [],
+        "cacheExpiryTime": 300,
+        "nextFetch": 0,
+        "configs": {
+            "IM_PAGE_CONFIGS": {
+                "configInfo": [
+                    {
+                        "card": {
+                            "@type": "type.googleapis.com/swiggy.im.v1.PageConfigs",
+                            "serviceabilityStatus": "",
+                            "serviceabilityType": "",
+                            "layoutId": 31250,
+                            "podDetails": {
+                                "podId": "1397624",
+                                "cartConstraints": {
+                                    "maxAllowedItemCount": 200,
+                                    "maxAllowedWeightInGrams": 38000,
+                                    "maxAllowedVolumeInCc": 100000,
+                                    "bulkCartConstraints": {
+                                        "minItemCount": 200,
+                                        "minWeightInGrams": 15000
+                                    }
+                                },
+                                "priority": "PRIORITY_INVALID",
+                                "serviceabilityDetails": null,
+                                "bucketId": "",
+                                "itemFulfilmentPriority": 0
+                            },
+                            "podDetailsList": [
+                                {
+                                    "podId": "1397624",
+                                    "cartConstraints": {
+                                        "maxAllowedItemCount": 200,
+                                        "maxAllowedWeightInGrams": 38000,
+                                        "maxAllowedVolumeInCc": 100000,
+                                        "bulkCartConstraints": {
+                                            "minItemCount": 200,
+                                            "minWeightInGrams": 15000
+                                        }
+                                    },
+                                    "priority": "PRIORITY_PRIMARY",
+                                    "serviceabilityDetails": null,
+                                    "bucketId": "",
+                                    "itemFulfilmentPriority": 0
+                                }
+                            ],
+                            "discountInfo": null,
+                            "showImLauncherDialog": false,
+                            "metaInfo": "",
+                            "showAiSearchResults": false,
+                            "contextualDiscoveryWidgetShownOnSrp": false,
+                            "cartConstraints": {
+                                "maxAllowedItemCount": 200,
+                                "maxAllowedWeightInGrams": 38000,
+                                "maxAllowedVolumeInCc": 100000,
+                                "bulkCartConstraints": {
+                                    "minItemCount": 200,
+                                    "minWeightInGrams": 15000
+                                }
+                            },
+                            "featureFlags": null,
+                            "printDetails": null,
+                            "encodedLoyaltyCtx": "",
+                            "themeConfig": null,
+                            "widgetPaginationState": "",
+                            "userPassDetails": null,
+                            "eligibleForTobaccoHalfCard": false,
+                            "aiSearchEligible": false,
+                            "bxgyVersion": "BXGY_VERSION_INVALID"
+                        },
+                        "relevance": null
+                    }
+                ]
+            }
+        },
+        "hasFooter": false,
+        "encodedIrctcInfo": "",
+        "searchResultsOffset": "0",
+        "isOnboarded": false,
+        "poiType": "",
+        "analytics": null,
+        "requestId": "1e6063f9-683e-45aa-af30-ca5a0715999f",
+        "statusCode": 0
+    },
+    "statusCode": 0
+}

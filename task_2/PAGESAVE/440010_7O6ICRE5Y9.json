@@ -1,0 +1,2234 @@
+{
+    "data": {
+        "statusMessage": "",
+        "pageOffset": null,
+        "cards": [
+            {
+                "card": {
+                    "card": {
+                        "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.GridWidget",
+                        "header": null,
+                        "layout": {
+                            "rows": 1,
+                            "columns": 1,
+                            "horizontalScrollEnabled": false,
+                            "shouldSnap": false,
+                            "itemSpacing": 0,
+                            "lineSpacing": 0,
+                            "widgetPadding": null,
+                            "containerStyle": {
+                                "containerPadding": {
+                                    "left": 12,
+                                    "top": 0,
+                                    "right": 12,
+                                    "bottom": 18
+                                },
+                                "containerCornerRadius": null,
+                                "containerColor": "",
+                                "containerSeparatorConfig": null,
+                                "containerBackgroundGradient": null,
+                                "elevation": "ELEVATION_LEVEL_INVALID"
+                            },
+                            "viewPort": 0,
+                            "scrollBar": null,
+                            "autoScrollConfig": null,
+                            "separatorConfig": null,
+                            "backgroundColor": "",
+                            "widgetBorderStyle": null,
+                            "widgetTheme": null,
+                            "ordering": "ORDERING_INVALID",
+                            "dotScrollBar": null,
+                            "displayStyle": "",
+                            "backgroundAssetId": "",
+                            "pageScrollBar": null,
+                            "scrollAnimationType": "SCROLL_ANIMATION_TYPE_INVALID",
+                            "foregroundAsset": null,
+                            "isInfiniteScroll": false,
+                            "backgroundInfo": null,
+                            "gyroConfig": null,
+                            "customStyle": null,
+                            "arrowEnabled": false,
+                            "edgeToEdgeScroll": false
+                        },
+                        "id": "",
+                        "gridElements": {
+                            "infoWithStyle": {
+                                "@type": "type.googleapis.com/swiggy.im.v1.ItemCollectionCard",
+                                "viewType": "VIEW_TYPE_FULL_WIDTH",
+                                "items": [
+                                    {
+                                        "displayName": "JIVANA Sugar",
+                                        "brand": "JIVANA",
+                                        "inStock": true,
+                                        "isAvail": true,
+                                        "variations": [
+                                            {
+                                                "skuId": "6WIDO1N8Q1",
+                                                "spinId": "4N5ZFYUOJG",
+                                                "quantityDescription": "1 kg",
+                                                "displayName": "JIVANA Sugar",
+                                                "brandName": "JIVANA",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/ciw/2025/12/18/6ba13087-439e-4d09-9089-03dccabcab73_4N5ZFYUOJG_MN_18122025.png",
+                                                    "NI_CATALOG/IMAGES/ciw/2025/9/24/4aaa6a14-8bb5-4036-aa89-cc59632f9127_NPI-037252_2_20250920_113910.png",
+                                                    "NI_CATALOG/IMAGES/ciw/2025/9/24/aefd1f2e-48ed-4592-afaa-27ce6551a114_NPI-037252_3_20250920_113910.png"
+                                                ],
+                                                "listingVariant": true,
+                                                "superSaver": false,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "100",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "73",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "27",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "27% OFF",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": [
+                                                            {
+                                                                "text": "27% OFF",
+                                                                "textColor": "colorPositive"
+                                                            }
+                                                        ]
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Sugar",
+                                                "dimensions": {
+                                                    "lengthInCm": 8,
+                                                    "widthInCm": 12,
+                                                    "heightInCm": 8,
+                                                    "volumeInCc": 768
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 5,
+                                                    "quantityLimitBreachedMessage": "Only 5 unit(s) of this item can be added per order."
+                                                },
+                                                "inventory": {
+                                                    "inStock": true,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 1000,
+                                                "volumetricWeight": 0,
+                                                "subCategoryType": "Crystal Sugar",
+                                                "secondaryQuantityDescription": "",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2025/12/18/6ba13087-439e-4d09-9089-03dccabcab73_4N5ZFYUOJG_MN_18122025.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2025/9/24/4aaa6a14-8bb5-4036-aa89-cc59632f9127_NPI-037252_2_20250920_113910.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2025/9/24/aefd1f2e-48ed-4592-afaa-27ce6551a114_NPI-037252_3_20250920_113910.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [],
+                                                "rating": {
+                                                    "value": "4.5",
+                                                    "valueColor": "positive",
+                                                    "count": "5.1k",
+                                                    "backgroundColor": "#DFF9EE",
+                                                    "bgGradient": null,
+                                                    "ratingIconColor": "",
+                                                    "ratingCountTextColor": "",
+                                                    "ratingFontName": "FONT_NAME_INVALID",
+                                                    "ratingCountFontName": "FONT_NAME_INVALID"
+                                                },
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [
+                                                    {
+                                                        "type": "OFFER_TYPE_PAYMENT_OFFER",
+                                                        "text": "\u20b9125 OFF",
+                                                        "subText": "Payment Offers",
+                                                        "textColor": "text_color_highest_emphasis",
+                                                        "subTextColor": "text_color_low_emphasis",
+                                                        "offerValue": "125",
+                                                        "icons": [
+                                                            "InstamartAssets/J&K%20Bank%20(400x400)%20Logo.png",
+                                                            "InstamartAssets/ZET-(400-x-400)-Logo.png"
+                                                        ],
+                                                        "cta": {
+                                                            "link": "https://webviews.swiggy.com/portal-static-page/emi_details/?spin_id=4N5ZFYUOJG&pod_id=1397624&item_type=ITEM_TYPE_PAYMENT_OFFER",
+                                                            "text": "",
+                                                            "type": "",
+                                                            "metaInfo": null,
+                                                            "subtext": "",
+                                                            "disabledText": "",
+                                                            "additionalInfo": null,
+                                                            "strikethroughText": "",
+                                                            "tooltip": null,
+                                                            "dlsType": "",
+                                                            "analytics": null,
+                                                            "creativeId": "",
+                                                            "variant": "",
+                                                            "showText": false
+                                                        },
+                                                        "additionalInfo": null
+                                                    },
+                                                    {
+                                                        "type": "OFFER_TYPE_CARD_CASHBACK",
+                                                        "text": "Get up to {{10%}} cashback with <b>Swiggy HDFC Bank Cards</b>",
+                                                        "subText": "",
+                                                        "textColor": "text_high_emphasis",
+                                                        "subTextColor": "positive",
+                                                        "offerValue": "",
+                                                        "icons": [
+                                                            "InstamartAssets/Cards%20(2).png"
+                                                        ],
+                                                        "cta": {
+                                                            "link": "swiggy://webviewV2?pushScreen=true&webview_url=https://webviews.swiggy.com/orange-card/application_start/",
+                                                            "text": "",
+                                                            "type": "",
+                                                            "metaInfo": null,
+                                                            "subtext": "",
+                                                            "disabledText": "",
+                                                            "additionalInfo": null,
+                                                            "strikethroughText": "",
+                                                            "tooltip": null,
+                                                            "dlsType": "",
+                                                            "analytics": null,
+                                                            "creativeId": "",
+                                                            "variant": "",
+                                                            "showText": false
+                                                        },
+                                                        "additionalInfo": {
+                                                            "text": "Swiggy HDFC Bank Card",
+                                                            "textColor": "",
+                                                            "backgroundColor": "",
+                                                            "offerValue": ""
+                                                        }
+                                                    }
+                                                ],
+                                                "superCategory": "Salt, Sugar and Jaggery",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            }
+                                        ],
+                                        "badges": [],
+                                        "source": "",
+                                        "analytics": {
+                                            "screenName": "",
+                                            "context": "{\"itemId\":\"6WIDO1N8Q1\",\"slotAvailability\":true}",
+                                            "objectValue": "",
+                                            "impressionObjectName": "item-impression",
+                                            "clickObjectName": "click-item",
+                                            "attributionContext": "",
+                                            "extraFields": {
+                                                "skuAvailable": "true",
+                                                "storeIDflag": "PRIMARY"
+                                            },
+                                            "position": 0
+                                        },
+                                        "productId": "7O6ICRE5Y9",
+                                        "showQuantity": false,
+                                        "adTrackingContext": "",
+                                        "parentProductId": "U5915H3VJZ",
+                                        "listingVariantInfo": null,
+                                        "imageBackground": null,
+                                        "viewSimilarCta": null,
+                                        "callouts": [],
+                                        "overlayImageText": "",
+                                        "type": "PRODUCT_TYPE_INVALID",
+                                        "itemCustomization": null
+                                    }
+                                ],
+                                "itemStyle": {
+                                    "width": {
+                                        "type": "TYPE_RELATIVE",
+                                        "value": 0.5,
+                                        "reference": "RELATIVE_DIMENSION_REFERENCE_DEVICE_WIDTH"
+                                    },
+                                    "height": {
+                                        "type": "TYPE_ABSOLUTE",
+                                        "value": 255,
+                                        "reference": "RELATIVE_DIMENSION_REFERENCE_INVALID"
+                                    }
+                                },
+                                "themedItemStyle": null,
+                                "themeType": "THEME_TYPE_INVALID",
+                                "variantAttributes": null,
+                                "macro": [],
+                                "anchorTag": null,
+                                "itemPlaceholder": null,
+                                "cta": {
+                                    "link": "swiggy://stores/instamart/collection-listing?collectionId=428607&custom_back=true&brand=JIVANA",
+                                    "text": "Explore all JIVANA items",
+                                    "type": "DEEPLINK",
+                                    "metaInfo": null,
+                                    "subtext": "",
+                                    "disabledText": "",
+                                    "additionalInfo": null,
+                                    "strikethroughText": "",
+                                    "tooltip": null,
+                                    "dlsType": "",
+                                    "analytics": {
+                                        "screenName": "",
+                                        "context": "{}",
+                                        "objectValue": "",
+                                        "impressionObjectName": "impression-menu-widget",
+                                        "clickObjectName": "click-cta",
+                                        "attributionContext": "",
+                                        "extraFields": {
+                                            "collectionId": "428607",
+                                            "widgetId": "271014",
+                                            "widgetIdentifier": "BRAND_CTA"
+                                        },
+                                        "position": 0
+                                    },
+                                    "creativeId": "",
+                                    "variant": "",
+                                    "showText": false
+                                },
+                                "refreshConfig": null,
+                                "callout": null,
+                                "styleAttributes": null
+                            }
+                        },
+                        "footer": null,
+                        "meta": null,
+                        "analytics": {
+                            "screenName": "",
+                            "context": "",
+                            "objectValue": "",
+                            "impressionObjectName": "",
+                            "clickObjectName": "",
+                            "attributionContext": "",
+                            "extraFields": {},
+                            "position": 0
+                        },
+                        "animation": null,
+                        "scrollAnchor": null,
+                        "frequencyCapping": null,
+                        "entityId": "",
+                        "entityType": "",
+                        "showArrow": false,
+                        "showScrollIndicator": false,
+                        "disableEntranceAnimation": false,
+                        "scrollIndicatorConfig": null,
+                        "exploreMore": null
+                    },
+                    "relevance": null
+                }
+            },
+            {
+                "card": {
+                    "card": {
+                        "@type": "type.googleapis.com/swiggy.im.v1.TabularCard",
+                        "title": "Highlights",
+                        "content": {
+                            "6WIDO1N8Q1": {
+                                "lineItems": [
+                                    {
+                                        "title": "Box Contents",
+                                        "description": "1 x Sugar"
+                                    },
+                                    {
+                                        "title": "Pack Size",
+                                        "description": "1 kg"
+                                    },
+                                    {
+                                        "title": "Shelf Life (in days)",
+                                        "description": "730"
+                                    },
+                                    {
+                                        "title": "Expiry Date",
+                                        "description": "31 August 2028"
+                                    }
+                                ]
+                            }
+                        },
+                        "expand": false,
+                        "analytics": null
+                    },
+                    "relevance": null
+                }
+            },
+            {
+                "card": {
+                    "card": {
+                        "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.GridWidget",
+                        "header": {
+                            "title": "Similar Products",
+                            "subtitle": "",
+                            "action": null,
+                            "imageId": "",
+                            "headerStyling": {
+                                "padding": {
+                                    "left": 16,
+                                    "top": 12,
+                                    "right": 16,
+                                    "bottom": 0
+                                },
+                                "titleSize": 0,
+                                "subtitleSize": 0,
+                                "titleColor": "text_color_high_emphasis",
+                                "subtitleColor": "",
+                                "titleFontName": "FONT_NAME_SUBHEADING2_NEUTRAL_BOLD",
+                                "subtitleTopPadding": 0,
+                                "imageStyle": null,
+                                "showSeparator": false,
+                                "subtitleFontName": "FONT_NAME_INVALID",
+                                "colorMap": {},
+                                "gradientStyle": null,
+                                "alignment": "ALIGNMENT_INVALID"
+                            },
+                            "leadingText": "",
+                            "visibility": false,
+                            "tooltip": "",
+                            "analytics": null,
+                            "collapseConfig": null,
+                            "secondaryAction": null,
+                            "shareCta": null,
+                            "isBackNavigation": false,
+                            "chevronHidden": false,
+                            "subtitlePrefixIcon": "",
+                            "hideHeader": false,
+                            "subtitleV2": "",
+                            "headerIconSize": "",
+                            "headerIconId": "",
+                            "mediaConfig": null,
+                            "sectionIntro": null,
+                            "subtitleSuffixIcon": "",
+                            "titleSuffixIconId": "",
+                            "isClickable": false
+                        },
+                        "layout": {
+                            "rows": 1,
+                            "columns": 9,
+                            "horizontalScrollEnabled": true,
+                            "shouldSnap": false,
+                            "itemSpacing": 8,
+                            "lineSpacing": 0,
+                            "widgetPadding": null,
+                            "containerStyle": {
+                                "containerPadding": {
+                                    "left": 16,
+                                    "top": 12,
+                                    "right": 16,
+                                    "bottom": 12
+                                },
+                                "containerCornerRadius": null,
+                                "containerColor": "",
+                                "containerSeparatorConfig": null,
+                                "containerBackgroundGradient": null,
+                                "elevation": "ELEVATION_LEVEL_INVALID"
+                            },
+                            "viewPort": 0,
+                            "scrollBar": null,
+                            "autoScrollConfig": null,
+                            "separatorConfig": null,
+                            "backgroundColor": "",
+                            "widgetBorderStyle": null,
+                            "widgetTheme": null,
+                            "ordering": "ORDERING_INVALID",
+                            "dotScrollBar": null,
+                            "displayStyle": "",
+                            "backgroundAssetId": "",
+                            "pageScrollBar": null,
+                            "scrollAnimationType": "SCROLL_ANIMATION_TYPE_INVALID",
+                            "foregroundAsset": null,
+                            "isInfiniteScroll": false,
+                            "backgroundInfo": null,
+                            "gyroConfig": null,
+                            "customStyle": null,
+                            "arrowEnabled": false,
+                            "edgeToEdgeScroll": false
+                        },
+                        "id": "271015",
+                        "gridElements": {
+                            "infoWithStyle": {
+                                "@type": "type.googleapis.com/swiggy.im.v1.ItemCollectionCard",
+                                "viewType": "VIEW_TYPE_OPEN_ITEM_COLLECTION_V3",
+                                "items": [
+                                    {
+                                        "displayName": "Supreme Harvest Crystal Sugar",
+                                        "brand": "Supreme Harvest",
+                                        "inStock": true,
+                                        "isAvail": true,
+                                        "variations": [
+                                            {
+                                                "skuId": "TQ623NHI3M",
+                                                "spinId": "H0R1LQ9XZG",
+                                                "quantityDescription": "5 kg",
+                                                "displayName": "Supreme Harvest Crystal Sugar",
+                                                "brandName": "Supreme Harvest",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/CIW/2026/6/22/e6ca986c-2fa6-4f29-867c-171e643a183e_28491_1.jpg",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/3/23/eab9d1c6-227a-4d73-ae9b-6b5937cb0249_28491_2.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/3/23/983b599d-015e-4755-9234-a69b960c56f1_28491_3.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/3/23/32274c89-6723-4e4f-95b6-8b3c0071a522_28491_4.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/2/27/6f872af1-a42d-411e-8abb-5a30ebdff257_408929_5.png"
+                                                ],
+                                                "listingVariant": true,
+                                                "superSaver": false,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "500",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "350",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "150",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "30% OFF",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": [
+                                                            {
+                                                                "text": "30% OFF",
+                                                                "textColor": "colorPositive"
+                                                            }
+                                                        ]
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Sugar",
+                                                "dimensions": {
+                                                    "lengthInCm": 36,
+                                                    "widthInCm": 24,
+                                                    "heightInCm": 9,
+                                                    "volumeInCc": 7776
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 2,
+                                                    "quantityLimitBreachedMessage": "Only 2 unit(s) of this item can be added per order."
+                                                },
+                                                "inventory": {
+                                                    "inStock": true,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 5000,
+                                                "volumetricWeight": 0,
+                                                "subCategoryType": "Crystal Sugar",
+                                                "secondaryQuantityDescription": "",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "Pure & Sparkling Crystal Sugar",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/6/22/e6ca986c-2fa6-4f29-867c-171e643a183e_28491_1.jpg",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/3/23/eab9d1c6-227a-4d73-ae9b-6b5937cb0249_28491_2.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/3/23/983b599d-015e-4755-9234-a69b960c56f1_28491_3.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/3/23/32274c89-6723-4e4f-95b6-8b3c0071a522_28491_4.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/2/27/6f872af1-a42d-411e-8abb-5a30ebdff257_408929_5.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [],
+                                                "rating": {
+                                                    "value": "4.6",
+                                                    "valueColor": "positive",
+                                                    "count": "45.4k",
+                                                    "backgroundColor": "#DFF9EE",
+                                                    "bgGradient": null,
+                                                    "ratingIconColor": "",
+                                                    "ratingCountTextColor": "",
+                                                    "ratingFontName": "FONT_NAME_INVALID",
+                                                    "ratingCountFontName": "FONT_NAME_INVALID"
+                                                },
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [],
+                                                "superCategory": "Salt, Sugar and Jaggery",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            }
+                                        ],
+                                        "badges": [],
+                                        "source": "",
+                                        "analytics": {
+                                            "screenName": "",
+                                            "context": "{\"itemId\":\"TQ623NHI3M\",\"parentPid\":\"7O6ICRE5Y9\",\"slotAvailability\":true}",
+                                            "objectValue": "",
+                                            "impressionObjectName": "item-impression",
+                                            "clickObjectName": "click-item",
+                                            "attributionContext": "",
+                                            "extraFields": {
+                                                "skuAvailable": "true",
+                                                "storeIDflag": "PRIMARY"
+                                            },
+                                            "position": 0
+                                        },
+                                        "productId": "ANVQ4Q2POF",
+                                        "showQuantity": false,
+                                        "adTrackingContext": "",
+                                        "parentProductId": "VM44122145",
+                                        "listingVariantInfo": null,
+                                        "imageBackground": null,
+                                        "viewSimilarCta": null,
+                                        "callouts": [],
+                                        "overlayImageText": "",
+                                        "type": "PRODUCT_TYPE_INVALID",
+                                        "itemCustomization": null
+                                    },
+                                    {
+                                        "displayName": "organic tattva Sugar",
+                                        "brand": "organic tattva",
+                                        "inStock": true,
+                                        "isAvail": true,
+                                        "variations": [
+                                            {
+                                                "skuId": "V7J2ZL6LXG",
+                                                "spinId": "RMCT44YPAM",
+                                                "quantityDescription": "1 kg",
+                                                "displayName": "organic tattva Sugar",
+                                                "brandName": "organic tattva",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/ciw/2025/12/18/ec01239f-b5b2-415d-80fe-829c20d1c9f6_RMCT44YPAM_MN_18122025.png",
+                                                    "c6ec6486668407219e10841a5c309150",
+                                                    "9a03758d9e257150bb5ec079003fdb9e"
+                                                ],
+                                                "listingVariant": true,
+                                                "superSaver": false,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "175",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "154",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "21",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "12% OFF",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": [
+                                                            {
+                                                                "text": "12% OFF",
+                                                                "textColor": "colorPositive"
+                                                            }
+                                                        ]
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Sugar",
+                                                "dimensions": {
+                                                    "lengthInCm": 31,
+                                                    "widthInCm": 17,
+                                                    "heightInCm": 5,
+                                                    "volumeInCc": 2635
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 4,
+                                                    "quantityLimitBreachedMessage": "That\u2019s all we have in stock at the moment!"
+                                                },
+                                                "inventory": {
+                                                    "inStock": true,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 1000,
+                                                "volumetricWeight": 0,
+                                                "subCategoryType": "Crystal Sugar",
+                                                "secondaryQuantityDescription": "",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "Organic crystalline sugar.",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2025/12/18/ec01239f-b5b2-415d-80fe-829c20d1c9f6_RMCT44YPAM_MN_18122025.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "c6ec6486668407219e10841a5c309150",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "9a03758d9e257150bb5ec079003fdb9e",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [],
+                                                "rating": {
+                                                    "value": "4.6",
+                                                    "valueColor": "positive",
+                                                    "count": "671",
+                                                    "backgroundColor": "#DFF9EE",
+                                                    "bgGradient": null,
+                                                    "ratingIconColor": "",
+                                                    "ratingCountTextColor": "",
+                                                    "ratingFontName": "FONT_NAME_INVALID",
+                                                    "ratingCountFontName": "FONT_NAME_INVALID"
+                                                },
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [],
+                                                "superCategory": "Salt, Sugar and Jaggery",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            }
+                                        ],
+                                        "badges": [],
+                                        "source": "",
+                                        "analytics": {
+                                            "screenName": "",
+                                            "context": "{\"itemId\":\"V7J2ZL6LXG\",\"parentPid\":\"7O6ICRE5Y9\",\"slotAvailability\":true}",
+                                            "objectValue": "",
+                                            "impressionObjectName": "item-impression",
+                                            "clickObjectName": "click-item",
+                                            "attributionContext": "",
+                                            "extraFields": {
+                                                "skuAvailable": "true",
+                                                "storeIDflag": "PRIMARY"
+                                            },
+                                            "position": 0
+                                        },
+                                        "productId": "A5WMX6YWKK",
+                                        "showQuantity": false,
+                                        "adTrackingContext": "",
+                                        "parentProductId": "L1I0YVDB2T",
+                                        "listingVariantInfo": null,
+                                        "imageBackground": null,
+                                        "viewSimilarCta": null,
+                                        "callouts": [],
+                                        "overlayImageText": "",
+                                        "type": "PRODUCT_TYPE_INVALID",
+                                        "itemCustomization": null
+                                    },
+                                    {
+                                        "displayName": "organic tattva Sugar",
+                                        "brand": "organic tattva",
+                                        "inStock": true,
+                                        "isAvail": true,
+                                        "variations": [
+                                            {
+                                                "skuId": "NJ3HYZDRSA",
+                                                "spinId": "TFUX4WKSZP",
+                                                "quantityDescription": "500 g",
+                                                "displayName": "organic tattva Sugar",
+                                                "brandName": "organic tattva",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/ciw/2025/12/18/58c732b1-46d5-4505-b76c-aa913cc8fb9a_TFUX4WKSZP_MN_18122025.png",
+                                                    "a4167b875b556c62ff552c502540905f",
+                                                    "4d01b216994e0289ce9a7fa8c8423a12"
+                                                ],
+                                                "listingVariant": true,
+                                                "superSaver": false,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "90",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "83",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "7",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "7% OFF",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": [
+                                                            {
+                                                                "text": "7% OFF",
+                                                                "textColor": "colorPositive"
+                                                            }
+                                                        ]
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Sugar",
+                                                "dimensions": {
+                                                    "lengthInCm": 26,
+                                                    "widthInCm": 14,
+                                                    "heightInCm": 3,
+                                                    "volumeInCc": 1092
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 2,
+                                                    "quantityLimitBreachedMessage": "That\u2019s all we have in stock at the moment!"
+                                                },
+                                                "inventory": {
+                                                    "inStock": true,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 500,
+                                                "volumetricWeight": 0,
+                                                "subCategoryType": "Crystal Sugar",
+                                                "secondaryQuantityDescription": "",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "Organic and naturally processed sugar",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2025/12/18/58c732b1-46d5-4505-b76c-aa913cc8fb9a_TFUX4WKSZP_MN_18122025.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "a4167b875b556c62ff552c502540905f",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "4d01b216994e0289ce9a7fa8c8423a12",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [],
+                                                "rating": {
+                                                    "value": "4.5",
+                                                    "valueColor": "positive",
+                                                    "count": "1.9k",
+                                                    "backgroundColor": "#DFF9EE",
+                                                    "bgGradient": null,
+                                                    "ratingIconColor": "",
+                                                    "ratingCountTextColor": "",
+                                                    "ratingFontName": "FONT_NAME_INVALID",
+                                                    "ratingCountFontName": "FONT_NAME_INVALID"
+                                                },
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [],
+                                                "superCategory": "Salt, Sugar and Jaggery",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            }
+                                        ],
+                                        "badges": [],
+                                        "source": "",
+                                        "analytics": {
+                                            "screenName": "",
+                                            "context": "{\"itemId\":\"NJ3HYZDRSA\",\"parentPid\":\"7O6ICRE5Y9\",\"slotAvailability\":true}",
+                                            "objectValue": "",
+                                            "impressionObjectName": "item-impression",
+                                            "clickObjectName": "click-item",
+                                            "attributionContext": "",
+                                            "extraFields": {
+                                                "skuAvailable": "true",
+                                                "storeIDflag": "PRIMARY"
+                                            },
+                                            "position": 0
+                                        },
+                                        "productId": "PKKDU6VC95",
+                                        "showQuantity": false,
+                                        "adTrackingContext": "",
+                                        "parentProductId": "FDU6335BMH",
+                                        "listingVariantInfo": null,
+                                        "imageBackground": null,
+                                        "viewSimilarCta": null,
+                                        "callouts": [],
+                                        "overlayImageText": "",
+                                        "type": "PRODUCT_TYPE_INVALID",
+                                        "itemCustomization": null
+                                    },
+                                    {
+                                        "displayName": "Maya Sugar Powder",
+                                        "brand": "Maya",
+                                        "inStock": true,
+                                        "isAvail": true,
+                                        "variations": [
+                                            {
+                                                "skuId": "B7JXSSMB50",
+                                                "spinId": "ODUGBAVT87",
+                                                "quantityDescription": "500 g",
+                                                "displayName": "Maya Sugar Powder",
+                                                "brandName": "Maya",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/ciw/2025/12/18/a4a64f71-7cfe-4f0c-8719-fed84b7a90dc_ODUGBAVT87_MN_18122025.png"
+                                                ],
+                                                "listingVariant": true,
+                                                "superSaver": false,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "47",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "47",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "0",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": []
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Sugar",
+                                                "dimensions": {
+                                                    "lengthInCm": 1000,
+                                                    "widthInCm": 1,
+                                                    "heightInCm": 1,
+                                                    "volumeInCc": 1000
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 2,
+                                                    "quantityLimitBreachedMessage": "That\u2019s all we have in stock at the moment!"
+                                                },
+                                                "inventory": {
+                                                    "inStock": true,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 500,
+                                                "volumetricWeight": 0,
+                                                "subCategoryType": "Sugar Powder",
+                                                "secondaryQuantityDescription": "",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2025/12/18/a4a64f71-7cfe-4f0c-8719-fed84b7a90dc_ODUGBAVT87_MN_18122025.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [],
+                                                "rating": {
+                                                    "value": "4.4",
+                                                    "valueColor": "positive",
+                                                    "count": "586",
+                                                    "backgroundColor": "#DFF9EE",
+                                                    "bgGradient": null,
+                                                    "ratingIconColor": "",
+                                                    "ratingCountTextColor": "",
+                                                    "ratingFontName": "FONT_NAME_INVALID",
+                                                    "ratingCountFontName": "FONT_NAME_INVALID"
+                                                },
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [],
+                                                "superCategory": "Salt, Sugar and Jaggery",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            }
+                                        ],
+                                        "badges": [],
+                                        "source": "",
+                                        "analytics": {
+                                            "screenName": "",
+                                            "context": "{\"itemId\":\"B7JXSSMB50\",\"parentPid\":\"7O6ICRE5Y9\",\"slotAvailability\":true}",
+                                            "objectValue": "",
+                                            "impressionObjectName": "item-impression",
+                                            "clickObjectName": "click-item",
+                                            "attributionContext": "",
+                                            "extraFields": {
+                                                "skuAvailable": "true",
+                                                "storeIDflag": "PRIMARY"
+                                            },
+                                            "position": 0
+                                        },
+                                        "productId": "MRTE00RKHF",
+                                        "showQuantity": false,
+                                        "adTrackingContext": "",
+                                        "parentProductId": "SDKQQ8ON0D",
+                                        "listingVariantInfo": null,
+                                        "imageBackground": null,
+                                        "viewSimilarCta": null,
+                                        "callouts": [],
+                                        "overlayImageText": "",
+                                        "type": "PRODUCT_TYPE_INVALID",
+                                        "itemCustomization": null
+                                    },
+                                    {
+                                        "displayName": "Pro Nature Organic Sugar",
+                                        "brand": "Pro Nature Organic",
+                                        "inStock": true,
+                                        "isAvail": true,
+                                        "variations": [
+                                            {
+                                                "skuId": "9WV01M7AIG",
+                                                "spinId": "JPHQW0YAUG",
+                                                "quantityDescription": "500 g",
+                                                "displayName": "Pro Nature Organic Sugar",
+                                                "brandName": "Pro Nature Organic",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/CIW/2026/11/4/5e4bfc1a-c9e8-466c-afb8-6c5b04b1b8a2_58058_1.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/11/4/51710d27-d080-4c0d-88b9-24468c94986d_58058_2.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/11/4/80713c96-9811-4f7a-a21d-c61344813120_58058_3.png"
+                                                ],
+                                                "listingVariant": true,
+                                                "superSaver": false,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "89",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "86",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "3",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "3% OFF",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": [
+                                                            {
+                                                                "text": "3% OFF",
+                                                                "textColor": "colorPositive"
+                                                            }
+                                                        ]
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Sugar",
+                                                "dimensions": {
+                                                    "lengthInCm": 1000,
+                                                    "widthInCm": 1,
+                                                    "heightInCm": 1,
+                                                    "volumeInCc": 1000
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 3,
+                                                    "quantityLimitBreachedMessage": "That\u2019s all we have in stock at the moment!"
+                                                },
+                                                "inventory": {
+                                                    "inStock": true,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 500,
+                                                "volumetricWeight": 0,
+                                                "subCategoryType": "Suplher Free Sugar",
+                                                "secondaryQuantityDescription": "",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "Organic and chemical-free sugar",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/11/4/5e4bfc1a-c9e8-466c-afb8-6c5b04b1b8a2_58058_1.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/11/4/51710d27-d080-4c0d-88b9-24468c94986d_58058_2.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/11/4/80713c96-9811-4f7a-a21d-c61344813120_58058_3.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [],
+                                                "rating": {
+                                                    "value": "4.4",
+                                                    "valueColor": "positive",
+                                                    "count": "856",
+                                                    "backgroundColor": "#DFF9EE",
+                                                    "bgGradient": null,
+                                                    "ratingIconColor": "",
+                                                    "ratingCountTextColor": "",
+                                                    "ratingFontName": "FONT_NAME_INVALID",
+                                                    "ratingCountFontName": "FONT_NAME_INVALID"
+                                                },
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [],
+                                                "superCategory": "Salt, Sugar and Jaggery",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            }
+                                        ],
+                                        "badges": [],
+                                        "source": "",
+                                        "analytics": {
+                                            "screenName": "",
+                                            "context": "{\"itemId\":\"9WV01M7AIG\",\"parentPid\":\"7O6ICRE5Y9\",\"slotAvailability\":true}",
+                                            "objectValue": "",
+                                            "impressionObjectName": "item-impression",
+                                            "clickObjectName": "click-item",
+                                            "attributionContext": "",
+                                            "extraFields": {
+                                                "skuAvailable": "true",
+                                                "storeIDflag": "PRIMARY"
+                                            },
+                                            "position": 0
+                                        },
+                                        "productId": "97XP6AVI2E",
+                                        "showQuantity": false,
+                                        "adTrackingContext": "",
+                                        "parentProductId": "YAYGSF5N57",
+                                        "listingVariantInfo": null,
+                                        "imageBackground": null,
+                                        "viewSimilarCta": null,
+                                        "callouts": [],
+                                        "overlayImageText": "",
+                                        "type": "PRODUCT_TYPE_INVALID",
+                                        "itemCustomization": null
+                                    },
+                                    {
+                                        "displayName": "Madhur Sugar M30",
+                                        "brand": "Madhur",
+                                        "inStock": true,
+                                        "isAvail": true,
+                                        "variations": [
+                                            {
+                                                "skuId": "XNVYAV82GO",
+                                                "spinId": "Q6B4JWIBCD",
+                                                "quantityDescription": "5 kg",
+                                                "displayName": "Madhur Sugar M30",
+                                                "brandName": "Madhur",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/ciw/2025/12/18/42e7bf99-19b8-4714-94eb-188d2c0ee410_Q6B4JWIBCD_MN_18122025.png",
+                                                    "54e2ca4c8072d9d3bac3d370282f4906",
+                                                    "3ab9f6ad06d01601e9fa8d004ad81103"
+                                                ],
+                                                "listingVariant": true,
+                                                "superSaver": false,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "445",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "353",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "92",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "20% OFF",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": [
+                                                            {
+                                                                "text": "20% OFF",
+                                                                "textColor": "colorPositive"
+                                                            }
+                                                        ]
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Sugar",
+                                                "dimensions": {
+                                                    "lengthInCm": 40,
+                                                    "widthInCm": 31,
+                                                    "heightInCm": 5,
+                                                    "volumeInCc": 6200
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 2,
+                                                    "quantityLimitBreachedMessage": "Only 2 unit(s) of this item can be added per order."
+                                                },
+                                                "inventory": {
+                                                    "inStock": true,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 5000,
+                                                "volumetricWeight": 0,
+                                                "subCategoryType": "Suplher Free Sugar",
+                                                "secondaryQuantityDescription": "",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "Pure Sweetness, Refined Sugar.",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2025/12/18/42e7bf99-19b8-4714-94eb-188d2c0ee410_Q6B4JWIBCD_MN_18122025.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "54e2ca4c8072d9d3bac3d370282f4906",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "3ab9f6ad06d01601e9fa8d004ad81103",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [],
+                                                "rating": {
+                                                    "value": "4.6",
+                                                    "valueColor": "positive",
+                                                    "count": "25.3k",
+                                                    "backgroundColor": "#DFF9EE",
+                                                    "bgGradient": null,
+                                                    "ratingIconColor": "",
+                                                    "ratingCountTextColor": "",
+                                                    "ratingFontName": "FONT_NAME_INVALID",
+                                                    "ratingCountFontName": "FONT_NAME_INVALID"
+                                                },
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [],
+                                                "superCategory": "Salt, Sugar and Jaggery",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            }
+                                        ],
+                                        "badges": [],
+                                        "source": "",
+                                        "analytics": {
+                                            "screenName": "",
+                                            "context": "{\"itemId\":\"XNVYAV82GO\",\"parentPid\":\"7O6ICRE5Y9\",\"slotAvailability\":true}",
+                                            "objectValue": "",
+                                            "impressionObjectName": "item-impression",
+                                            "clickObjectName": "click-item",
+                                            "attributionContext": "",
+                                            "extraFields": {
+                                                "skuAvailable": "true",
+                                                "storeIDflag": "PRIMARY"
+                                            },
+                                            "position": 0
+                                        },
+                                        "productId": "847G82IUCN",
+                                        "showQuantity": false,
+                                        "adTrackingContext": "",
+                                        "parentProductId": "A2HQ31XK6K",
+                                        "listingVariantInfo": null,
+                                        "imageBackground": null,
+                                        "viewSimilarCta": null,
+                                        "callouts": [],
+                                        "overlayImageText": "",
+                                        "type": "PRODUCT_TYPE_INVALID",
+                                        "itemCustomization": null
+                                    },
+                                    {
+                                        "displayName": "Fortune 100% Pure Sugar",
+                                        "brand": "Fortune",
+                                        "inStock": true,
+                                        "isAvail": true,
+                                        "variations": [
+                                            {
+                                                "skuId": "3K3J5YFRYW",
+                                                "spinId": "BFJLCF96G2",
+                                                "quantityDescription": "5 kg x 2",
+                                                "displayName": "Fortune 100% Pure Sugar",
+                                                "brandName": "Fortune",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/ciw/2025/12/18/0116addb-7a1f-4c7e-a68e-7e74c2cf9764_IRYXSOWTIS_MN_18122025.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2025/9/23/68ee7275-e0c6-4f45-9f5f-e398446cd5ef_6505_2.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2025/9/23/3e91b78f-be2c-4413-b039-1dba6ce993e8_6505_3.png"
+                                                ],
+                                                "listingVariant": false,
+                                                "superSaver": false,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "890",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "881",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "88.1/kg",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "9",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "1% OFF",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": [
+                                                            {
+                                                                "text": "1% OFF",
+                                                                "textColor": "colorPositive"
+                                                            }
+                                                        ]
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Sugar",
+                                                "dimensions": {
+                                                    "lengthInCm": 27,
+                                                    "widthInCm": 50,
+                                                    "heightInCm": 7,
+                                                    "volumeInCc": 9450
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 1,
+                                                    "quantityLimitBreachedMessage": "Only 1 unit(s) of this item can be added per order."
+                                                },
+                                                "inventory": {
+                                                    "inStock": true,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 10000,
+                                                "volumetricWeight": 9450,
+                                                "subCategoryType": "Suplher Free Sugar",
+                                                "secondaryQuantityDescription": "",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "Fine, 100% pure sugar for everyday sweetness.",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2025/12/18/0116addb-7a1f-4c7e-a68e-7e74c2cf9764_IRYXSOWTIS_MN_18122025.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2025/9/23/68ee7275-e0c6-4f45-9f5f-e398446cd5ef_6505_2.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2025/9/23/3e91b78f-be2c-4413-b039-1dba6ce993e8_6505_3.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [],
+                                                "rating": {
+                                                    "value": "4.6",
+                                                    "valueColor": "positive",
+                                                    "count": "27.2k",
+                                                    "backgroundColor": "#DFF9EE",
+                                                    "bgGradient": null,
+                                                    "ratingIconColor": "",
+                                                    "ratingCountTextColor": "",
+                                                    "ratingFontName": "FONT_NAME_INVALID",
+                                                    "ratingCountFontName": "FONT_NAME_INVALID"
+                                                },
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [],
+                                                "superCategory": "Salt, Sugar and Jaggery",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            },
+                                            {
+                                                "skuId": "TS8S5VY74O",
+                                                "spinId": "IRYXSOWTIS",
+                                                "quantityDescription": "5 kg",
+                                                "displayName": "Fortune 100% Pure Sugar",
+                                                "brandName": "Fortune",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/ciw/2025/12/18/0116addb-7a1f-4c7e-a68e-7e74c2cf9764_IRYXSOWTIS_MN_18122025.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2025/9/23/68ee7275-e0c6-4f45-9f5f-e398446cd5ef_6505_2.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2025/9/23/3e91b78f-be2c-4413-b039-1dba6ce993e8_6505_3.png"
+                                                ],
+                                                "listingVariant": true,
+                                                "superSaver": false,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "445",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "445",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "89/kg",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "0",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": []
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Sugar",
+                                                "dimensions": {
+                                                    "lengthInCm": 27,
+                                                    "widthInCm": 25,
+                                                    "heightInCm": 7,
+                                                    "volumeInCc": 4725
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 2,
+                                                    "quantityLimitBreachedMessage": "Only 2 unit(s) of this item can be added per order."
+                                                },
+                                                "inventory": {
+                                                    "inStock": true,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 5000,
+                                                "volumetricWeight": 4725,
+                                                "subCategoryType": "Suplher Free Sugar",
+                                                "secondaryQuantityDescription": "",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "Fine, 100% pure sugar for everyday sweetness.",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2025/12/18/0116addb-7a1f-4c7e-a68e-7e74c2cf9764_IRYXSOWTIS_MN_18122025.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2025/9/23/68ee7275-e0c6-4f45-9f5f-e398446cd5ef_6505_2.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2025/9/23/3e91b78f-be2c-4413-b039-1dba6ce993e8_6505_3.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [],
+                                                "rating": {
+                                                    "value": "4.6",
+                                                    "valueColor": "positive",
+                                                    "count": "27.2k",
+                                                    "backgroundColor": "#DFF9EE",
+                                                    "bgGradient": null,
+                                                    "ratingIconColor": "",
+                                                    "ratingCountTextColor": "",
+                                                    "ratingFontName": "FONT_NAME_INVALID",
+                                                    "ratingCountFontName": "FONT_NAME_INVALID"
+                                                },
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [],
+                                                "superCategory": "Salt, Sugar and Jaggery",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            }
+                                        ],
+                                        "badges": [],
+                                        "source": "",
+                                        "analytics": {
+                                            "screenName": "",
+                                            "context": "{\"itemId\":\"TS8S5VY74O\",\"parentPid\":\"7O6ICRE5Y9\",\"slotAvailability\":true}",
+                                            "objectValue": "",
+                                            "impressionObjectName": "item-impression",
+                                            "clickObjectName": "click-item",
+                                            "attributionContext": "",
+                                            "extraFields": {
+                                                "skuAvailable": "true",
+                                                "storeIDflag": "PRIMARY"
+                                            },
+                                            "position": 0
+                                        },
+                                        "productId": "D7VJCB5Q7E",
+                                        "showQuantity": false,
+                                        "adTrackingContext": "",
+                                        "parentProductId": "5TVHN4ZK4D",
+                                        "listingVariantInfo": null,
+                                        "imageBackground": null,
+                                        "viewSimilarCta": null,
+                                        "callouts": [],
+                                        "overlayImageText": "",
+                                        "type": "PRODUCT_TYPE_INVALID",
+                                        "itemCustomization": null
+                                    },
+                                    {
+                                        "displayName": "Bharat Organics Khandsari Sugar",
+                                        "brand": "Bharat Organics",
+                                        "inStock": true,
+                                        "isAvail": true,
+                                        "variations": [
+                                            {
+                                                "skuId": "A5036O4TZA",
+                                                "spinId": "YI0QFP0HCE",
+                                                "quantityDescription": "500 g",
+                                                "displayName": "Bharat Organics Khandsari Sugar",
+                                                "brandName": "Bharat Organics",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/CIW/2026/1/21/37c12d0f-5f12-425e-a01c-6c4e046e40e7_684692_1.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/1/21/fd20527b-1749-4526-89b1-71b43b577c91_684692_2.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/1/21/696ab688-b73f-400e-b048-0f2c562fbe4d_651369_3.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/1/21/833fd73f-ecf2-430f-a564-c9b1e79e5bae_684692_4.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/1/21/9bfa0b0e-8fdc-4326-afb9-f268d311f7f9_684692_5.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/1/21/c47c951f-22e2-43de-9275-9ef7f2be56e2_651369_6.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/1/21/660e4a5d-57d2-49ed-b77b-37a7a4216806_684692_7.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/1/21/848fe4bd-94df-4f2a-ab75-b0c41474b5d8_684692_8.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/1/21/7f16af3d-b3e6-4dcd-9c73-6c60f7c29834_684692_9.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/1/21/f80e087f-49fe-455a-b514-bdac4d29da56_684692_10.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/1/21/203ae264-2063-41fd-8ce5-ba16162a090d_579380_11.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/1/21/25a8cd9c-7671-4fdb-bd71-ec60f89c7d25_684692_12.png"
+                                                ],
+                                                "listingVariant": true,
+                                                "superSaver": false,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "85",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "70",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "15",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "17% OFF",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": [
+                                                            {
+                                                                "text": "17% OFF",
+                                                                "textColor": "colorPositive"
+                                                            }
+                                                        ]
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Sugar",
+                                                "dimensions": {
+                                                    "lengthInCm": 20,
+                                                    "widthInCm": 15,
+                                                    "heightInCm": 3,
+                                                    "volumeInCc": 900
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 1,
+                                                    "quantityLimitBreachedMessage": "That\u2019s all we have in stock at the moment!"
+                                                },
+                                                "inventory": {
+                                                    "inStock": true,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 500,
+                                                "volumetricWeight": 0,
+                                                "subCategoryType": "Raw Sugar",
+                                                "secondaryQuantityDescription": "",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "Unrefined traditional Indian sugar",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/1/21/37c12d0f-5f12-425e-a01c-6c4e046e40e7_684692_1.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/1/21/fd20527b-1749-4526-89b1-71b43b577c91_684692_2.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/1/21/696ab688-b73f-400e-b048-0f2c562fbe4d_651369_3.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/1/21/833fd73f-ecf2-430f-a564-c9b1e79e5bae_684692_4.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/1/21/9bfa0b0e-8fdc-4326-afb9-f268d311f7f9_684692_5.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/1/21/c47c951f-22e2-43de-9275-9ef7f2be56e2_651369_6.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/1/21/660e4a5d-57d2-49ed-b77b-37a7a4216806_684692_7.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/1/21/848fe4bd-94df-4f2a-ab75-b0c41474b5d8_684692_8.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/1/21/7f16af3d-b3e6-4dcd-9c73-6c60f7c29834_684692_9.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/1/21/f80e087f-49fe-455a-b514-bdac4d29da56_684692_10.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/1/21/203ae264-2063-41fd-8ce5-ba16162a090d_579380_11.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/1/21/25a8cd9c-7671-4fdb-bd71-ec60f89c7d25_684692_12.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [],
+                                                "rating": {
+                                                    "value": "4.5",
+                                                    "valueColor": "positive",
+                                                    "count": "195",
+                                                    "backgroundColor": "#DFF9EE",
+                                                    "bgGradient": null,
+                                                    "ratingIconColor": "",
+                                                    "ratingCountTextColor": "",
+                                                    "ratingFontName": "FONT_NAME_INVALID",
+                                                    "ratingCountFontName": "FONT_NAME_INVALID"
+                                                },
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [],
+                                                "superCategory": "Salt, Sugar and Jaggery",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            }
+                                        ],
+                                        "badges": [],
+                                        "source": "",
+                                        "analytics": {
+                                            "screenName": "",
+                                            "context": "{\"itemId\":\"A5036O4TZA\",\"parentPid\":\"7O6ICRE5Y9\",\"slotAvailability\":true}",
+                                            "objectValue": "",
+                                            "impressionObjectName": "item-impression",
+                                            "clickObjectName": "click-item",
+                                            "attributionContext": "",
+                                            "extraFields": {
+                                                "skuAvailable": "true",
+                                                "storeIDflag": "PRIMARY"
+                                            },
+                                            "position": 0
+                                        },
+                                        "productId": "1HB6BP3JPO",
+                                        "showQuantity": false,
+                                        "adTrackingContext": "",
+                                        "parentProductId": "VU1NRY1EIY",
+                                        "listingVariantInfo": null,
+                                        "imageBackground": null,
+                                        "viewSimilarCta": null,
+                                        "callouts": [],
+                                        "overlayImageText": "",
+                                        "type": "PRODUCT_TYPE_INVALID",
+                                        "itemCustomization": null
+                                    },
+                                    {
+                                        "displayName": "24 Mantra Organic Sugar",
+                                        "brand": "24 Mantra",
+                                        "inStock": true,
+                                        "isAvail": true,
+                                        "variations": [
+                                            {
+                                                "skuId": "QVCFO8UDZZ",
+                                                "spinId": "P7NDAXSABN",
+                                                "quantityDescription": "1 kg",
+                                                "displayName": "24 Mantra Organic Sugar",
+                                                "brandName": "24 Mantra",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/ciw/2026/9/29/c1eaf376-a47b-4cbd-9d4b-c2e7398f8572_sugar-1kg-WTG-front_MN_8f8ed859-08c6-4793-a422-86629e7293d8.jpg",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/9/29/10c32e5c-cace-4478-a300-9c31b7864cfe_sugar-1kg-WTG-Back_BK_fdd328c4-c4b8-48a9-99ee-88f4c0d06414.jpg",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/4/3/57496c8e-8efd-45a1-8517-1cd3ee023380_Farmtofork-250924_AL5_e5c25cc0-892f-49fb-9076-75b103b3f850.jpg",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/9/11/9c374286-b12b-4040-8c87-14649c078ecd_20359_4.png"
+                                                ],
+                                                "listingVariant": true,
+                                                "superSaver": false,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "170",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "144",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "26",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "15% OFF",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": [
+                                                            {
+                                                                "text": "15% OFF",
+                                                                "textColor": "colorPositive"
+                                                            }
+                                                        ]
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Sugar",
+                                                "dimensions": {
+                                                    "lengthInCm": 2000,
+                                                    "widthInCm": 1,
+                                                    "heightInCm": 1,
+                                                    "volumeInCc": 2000
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 1,
+                                                    "quantityLimitBreachedMessage": "That\u2019s all we have in stock at the moment!"
+                                                },
+                                                "inventory": {
+                                                    "inStock": true,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 1000,
+                                                "volumetricWeight": 900,
+                                                "subCategoryType": "Raw Sugar",
+                                                "secondaryQuantityDescription": "",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/9/29/c1eaf376-a47b-4cbd-9d4b-c2e7398f8572_sugar-1kg-WTG-front_MN_8f8ed859-08c6-4793-a422-86629e7293d8.jpg",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/9/29/10c32e5c-cace-4478-a300-9c31b7864cfe_sugar-1kg-WTG-Back_BK_fdd328c4-c4b8-48a9-99ee-88f4c0d06414.jpg",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/4/3/57496c8e-8efd-45a1-8517-1cd3ee023380_Farmtofork-250924_AL5_e5c25cc0-892f-49fb-9076-75b103b3f850.jpg",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/9/11/9c374286-b12b-4040-8c87-14649c078ecd_20359_4.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [],
+                                                "rating": {
+                                                    "value": "4.5",
+                                                    "valueColor": "positive",
+                                                    "count": "2k",
+                                                    "backgroundColor": "#DFF9EE",
+                                                    "bgGradient": null,
+                                                    "ratingIconColor": "",
+                                                    "ratingCountTextColor": "",
+                                                    "ratingFontName": "FONT_NAME_INVALID",
+                                                    "ratingCountFontName": "FONT_NAME_INVALID"
+                                                },
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [],
+                                                "superCategory": "Salt, Sugar and Jaggery",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            }
+                                        ],
+                                        "badges": [],
+                                        "source": "",
+                                        "analytics": {
+                                            "screenName": "",
+                                            "context": "{\"itemId\":\"QVCFO8UDZZ\",\"parentPid\":\"7O6ICRE5Y9\",\"slotAvailability\":true}",
+                                            "objectValue": "",
+                                            "impressionObjectName": "item-impression",
+                                            "clickObjectName": "click-item",
+                                            "attributionContext": "",
+                                            "extraFields": {
+                                                "skuAvailable": "true",
+                                                "storeIDflag": "PRIMARY"
+                                            },
+                                            "position": 0
+                                        },
+                                        "productId": "MLAGDZDD8Z",
+                                        "showQuantity": false,
+                                        "adTrackingContext": "",
+                                        "parentProductId": "QBGWO3OH81",
+                                        "listingVariantInfo": null,
+                                        "imageBackground": null,
+                                        "viewSimilarCta": null,
+                                        "callouts": [],
+                                        "overlayImageText": "",
+                                        "type": "PRODUCT_TYPE_INVALID",
+                                        "itemCustomization": null
+                                    }
+                                ],
+                                "itemStyle": {
+                                    "width": {
+                                        "type": "TYPE_RELATIVE",
+                                        "value": 0.333,
+                                        "reference": "RELATIVE_DIMENSION_REFERENCE_CONTAINER_WIDTH"
+                                    },
+                                    "height": {
+                                        "type": "TYPE_RELATIVE",
+                                        "value": 1,
+                                        "reference": "RELATIVE_DIMENSION_REFERENCE_WIDTH"
+                                    }
+                                },
+                                "themedItemStyle": null,
+                                "themeType": "THEME_TYPE_INVALID",
+                                "variantAttributes": null,
+                                "macro": [],
+                                "anchorTag": null,
+                                "itemPlaceholder": null,
+                                "cta": null,
+                                "refreshConfig": null,
+                                "callout": null,
+                                "styleAttributes": null
+                            }
+                        },
+                        "footer": null,
+                        "meta": null,
+                        "analytics": {
+                            "screenName": "",
+                            "context": "{\"parentPid\":\"7O6ICRE5Y9\"}",
+                            "objectValue": "",
+                            "impressionObjectName": "impression-menu-widget",
+                            "clickObjectName": "click-cta",
+                            "attributionContext": "",
+                            "extraFields": {
+                                "collectionId": "95131",
+                                "widgetId": "271015"
+                            },
+                            "position": 0
+                        },
+                        "animation": null,
+                        "scrollAnchor": null,
+                        "frequencyCapping": null,
+                        "entityId": "271015",
+                        "entityType": "IM_WIDGET",
+                        "showArrow": false,
+                        "showScrollIndicator": false,
+                        "disableEntranceAnimation": false,
+                        "scrollIndicatorConfig": null,
+                        "exploreMore": null
+                    },
+                    "relevance": null
+                }
+            },
+            {
+                "card": {
+                    "card": {
+                        "@type": "type.googleapis.com/swiggy.im.v1.InfoCard",
+                        "title": "Seller Details",
+                        "description": "<p>Seller Name: Swinsta Ent Pvt Ltd - Dharampeth<br>FSSAI Number: 11525056000034<br>Address: Gf,CTS No. 135, Village Pandhrabodi, Nagpur, Maharashtra, 440010<br><br>Customer Care: instamart.support@swiggy.in</p>",
+                        "expand": true,
+                        "viewType": "VIEW_TYPE_OUTER",
+                        "analytics": null,
+                        "additionalInfo": [],
+                        "styling": null
+                    },
+                    "relevance": null
+                }
+            },
+            {
+                "card": {
+                    "card": {
+                        "@type": "type.googleapis.com/swiggy.im.v1.InfoCard",
+                        "title": "Other Information",
+                        "description": "<p>Country Of Origin: India. The Shelf life of this product is 720 days from the date of manufacture or packed by.The image(s) shown are representative of the actual product. While every effort has been made to maintain accurate and up to date product related content, it is recommended to read product labels, batch and manufacturing/packing details along with warnings and directions before using or consuming a packed product. For other products or any additional information, please contact the seller and in case you wish to contact the manufacturer/packer, the address mentioned on the product label should be used.</p>",
+                        "expand": true,
+                        "viewType": "VIEW_TYPE_OUTER",
+                        "analytics": null,
+                        "additionalInfo": [],
+                        "styling": null
+                    },
+                    "relevance": null
+                }
+            }
+        ],
+        "communication": null,
+        "firstOffsetRequest": true,
+        "ribbons": [],
+        "cacheExpiryTime": 300,
+        "nextFetch": 0,
+        "configs": {
+            "IM_PAGE_CONFIGS": {
+                "configInfo": [
+                    {
+                        "card": {
+                            "@type": "type.googleapis.com/swiggy.im.v1.PageConfigs",
+                            "serviceabilityStatus": "",
+                            "serviceabilityType": "",
+                            "layoutId": 31250,
+                            "podDetails": {
+                                "podId": "1397624",
+                                "cartConstraints": {
+                                    "maxAllowedItemCount": 200,
+                                    "maxAllowedWeightInGrams": 38000,
+                                    "maxAllowedVolumeInCc": 100000,
+                                    "bulkCartConstraints": {
+                                        "minItemCount": 200,
+                                        "minWeightInGrams": 15000
+                                    }
+                                },
+                                "priority": "PRIORITY_INVALID",
+                                "serviceabilityDetails": null,
+                                "bucketId": "",
+                                "itemFulfilmentPriority": 0
+                            },
+                            "podDetailsList": [
+                                {
+                                    "podId": "1397624",
+                                    "cartConstraints": {
+                                        "maxAllowedItemCount": 200,
+                                        "maxAllowedWeightInGrams": 38000,
+                                        "maxAllowedVolumeInCc": 100000,
+                                        "bulkCartConstraints": {
+                                            "minItemCount": 200,
+                                            "minWeightInGrams": 15000
+                                        }
+                                    },
+                                    "priority": "PRIORITY_PRIMARY",
+                                    "serviceabilityDetails": null,
+                                    "bucketId": "",
+                                    "itemFulfilmentPriority": 0
+                                }
+                            ],
+                            "discountInfo": null,
+                            "showImLauncherDialog": false,
+                            "metaInfo": "",
+                            "showAiSearchResults": false,
+                            "contextualDiscoveryWidgetShownOnSrp": false,
+                            "cartConstraints": {
+                                "maxAllowedItemCount": 200,
+                                "maxAllowedWeightInGrams": 38000,
+                                "maxAllowedVolumeInCc": 100000,
+                                "bulkCartConstraints": {
+                                    "minItemCount": 200,
+                                    "minWeightInGrams": 15000
+                                }
+                            },
+                            "featureFlags": null,
+                            "printDetails": null,
+                            "encodedLoyaltyCtx": "",
+                            "themeConfig": null,
+                            "widgetPaginationState": "",
+                            "userPassDetails": null,
+                            "eligibleForTobaccoHalfCard": false,
+                            "aiSearchEligible": false,
+                            "bxgyVersion": "BXGY_VERSION_INVALID"
+                        },
+                        "relevance": null
+                    }
+                ]
+            }
+        },
+        "hasFooter": false,
+        "encodedIrctcInfo": "",
+        "searchResultsOffset": "0",
+        "isOnboarded": false,
+        "poiType": "",
+        "analytics": null,
+        "requestId": "f181a726-a57b-405b-b3e0-0d9d2823660d",
+        "statusCode": 0
+    },
+    "statusCode": 0
+}

@@ -1,0 +1,2390 @@
+{
+    "data": {
+        "statusMessage": "",
+        "pageOffset": null,
+        "cards": [
+            {
+                "card": {
+                    "card": {
+                        "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.GridWidget",
+                        "header": null,
+                        "layout": {
+                            "rows": 1,
+                            "columns": 1,
+                            "horizontalScrollEnabled": false,
+                            "shouldSnap": false,
+                            "itemSpacing": 0,
+                            "lineSpacing": 0,
+                            "widgetPadding": null,
+                            "containerStyle": {
+                                "containerPadding": {
+                                    "left": 12,
+                                    "top": 0,
+                                    "right": 12,
+                                    "bottom": 18
+                                },
+                                "containerCornerRadius": null,
+                                "containerColor": "",
+                                "containerSeparatorConfig": null,
+                                "containerBackgroundGradient": null,
+                                "elevation": "ELEVATION_LEVEL_INVALID"
+                            },
+                            "viewPort": 0,
+                            "scrollBar": null,
+                            "autoScrollConfig": null,
+                            "separatorConfig": null,
+                            "backgroundColor": "",
+                            "widgetBorderStyle": null,
+                            "widgetTheme": null,
+                            "ordering": "ORDERING_INVALID",
+                            "dotScrollBar": null,
+                            "displayStyle": "",
+                            "backgroundAssetId": "",
+                            "pageScrollBar": null,
+                            "scrollAnimationType": "SCROLL_ANIMATION_TYPE_INVALID",
+                            "foregroundAsset": null,
+                            "isInfiniteScroll": false,
+                            "backgroundInfo": null,
+                            "gyroConfig": null,
+                            "customStyle": null,
+                            "arrowEnabled": false,
+                            "edgeToEdgeScroll": false
+                        },
+                        "id": "",
+                        "gridElements": {
+                            "infoWithStyle": {
+                                "@type": "type.googleapis.com/swiggy.im.v1.ItemCollectionCard",
+                                "viewType": "VIEW_TYPE_FULL_WIDTH",
+                                "items": [
+                                    {
+                                        "displayName": "HUFT Sara's Wholesome Dog Food - Chicken & Brown Rice",
+                                        "brand": "HUFT",
+                                        "inStock": true,
+                                        "isAvail": true,
+                                        "variations": [
+                                            {
+                                                "skuId": "7T0KX39GRY",
+                                                "spinId": "PGKZ6YW9Z9",
+                                                "quantityDescription": "300 g",
+                                                "displayName": "HUFT Sara's Wholesome Dog Food - Chicken & Brown Rice",
+                                                "brandName": "HUFT",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/ciw/2025/12/18/664752f9-4174-453e-95d9-27c2cf949b82_PGKZ6YW9Z9_MN_18122025.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2025/9/23/c2985d72-ca94-4666-bdfa-4d8b1dea738c_555747_2.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2025/9/23/93901ae3-f68b-42e2-bf5c-a710f32549d1_555747_3.png"
+                                                ],
+                                                "listingVariant": true,
+                                                "superSaver": false,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "299",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "248",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "82.7/100 g",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "51",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "17% OFF",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": [
+                                                            {
+                                                                "text": "17% OFF",
+                                                                "textColor": "colorPositive"
+                                                            }
+                                                        ]
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Dog Food",
+                                                "dimensions": {
+                                                    "lengthInCm": 600,
+                                                    "widthInCm": 1,
+                                                    "heightInCm": 1,
+                                                    "volumeInCc": 600
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 1,
+                                                    "quantityLimitBreachedMessage": "That\u2019s all we have in stock at the moment!"
+                                                },
+                                                "inventory": {
+                                                    "inStock": true,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 300,
+                                                "volumetricWeight": 0,
+                                                "subCategoryType": "Wet Food",
+                                                "secondaryQuantityDescription": "",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "Wholesome Recipe, Chicken & Brown Rice.",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2025/12/18/664752f9-4174-453e-95d9-27c2cf949b82_PGKZ6YW9Z9_MN_18122025.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2025/9/23/c2985d72-ca94-4666-bdfa-4d8b1dea738c_555747_2.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2025/9/23/93901ae3-f68b-42e2-bf5c-a710f32549d1_555747_3.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [],
+                                                "rating": {
+                                                    "value": "4.8",
+                                                    "valueColor": "positive",
+                                                    "count": "514",
+                                                    "backgroundColor": "#DFF9EE",
+                                                    "bgGradient": null,
+                                                    "ratingIconColor": "",
+                                                    "ratingCountTextColor": "",
+                                                    "ratingFontName": "FONT_NAME_INVALID",
+                                                    "ratingCountFontName": "FONT_NAME_INVALID"
+                                                },
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [
+                                                    {
+                                                        "type": "OFFER_TYPE_PAYMENT_OFFER",
+                                                        "text": "\u20b9125 OFF",
+                                                        "subText": "Payment Offers",
+                                                        "textColor": "text_color_highest_emphasis",
+                                                        "subTextColor": "text_color_low_emphasis",
+                                                        "offerValue": "125",
+                                                        "icons": [
+                                                            "InstamartAssets/J&K%20Bank%20(400x400)%20Logo.png",
+                                                            "InstamartAssets/ZET-(400-x-400)-Logo.png"
+                                                        ],
+                                                        "cta": {
+                                                            "link": "https://webviews.swiggy.com/portal-static-page/emi_details/?spin_id=PGKZ6YW9Z9&pod_id=1397624&item_type=ITEM_TYPE_PAYMENT_OFFER",
+                                                            "text": "",
+                                                            "type": "",
+                                                            "metaInfo": null,
+                                                            "subtext": "",
+                                                            "disabledText": "",
+                                                            "additionalInfo": null,
+                                                            "strikethroughText": "",
+                                                            "tooltip": null,
+                                                            "dlsType": "",
+                                                            "analytics": null,
+                                                            "creativeId": "",
+                                                            "variant": "",
+                                                            "showText": false
+                                                        },
+                                                        "additionalInfo": null
+                                                    },
+                                                    {
+                                                        "type": "OFFER_TYPE_CARD_CASHBACK",
+                                                        "text": "Get up to {{10%}} cashback with <b>Swiggy HDFC Bank Cards</b>",
+                                                        "subText": "",
+                                                        "textColor": "text_high_emphasis",
+                                                        "subTextColor": "positive",
+                                                        "offerValue": "",
+                                                        "icons": [
+                                                            "InstamartAssets/Cards%20(2).png"
+                                                        ],
+                                                        "cta": {
+                                                            "link": "swiggy://webviewV2?pushScreen=true&webview_url=https://webviews.swiggy.com/orange-card/application_start/",
+                                                            "text": "",
+                                                            "type": "",
+                                                            "metaInfo": null,
+                                                            "subtext": "",
+                                                            "disabledText": "",
+                                                            "additionalInfo": null,
+                                                            "strikethroughText": "",
+                                                            "tooltip": null,
+                                                            "dlsType": "",
+                                                            "analytics": null,
+                                                            "creativeId": "",
+                                                            "variant": "",
+                                                            "showText": false
+                                                        },
+                                                        "additionalInfo": {
+                                                            "text": "Swiggy HDFC Bank Card",
+                                                            "textColor": "",
+                                                            "backgroundColor": "",
+                                                            "offerValue": ""
+                                                        }
+                                                    }
+                                                ],
+                                                "superCategory": "Pet Supplies",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            },
+                                            {
+                                                "skuId": "72IS8I22O4",
+                                                "spinId": "8JQ2L088JV",
+                                                "quantityDescription": "300 g x 10",
+                                                "displayName": "HUFT Sara's Wholesome Dog Food - Chicken & Brown Rice",
+                                                "brandName": "HUFT",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/ciw/2025/12/18/664752f9-4174-453e-95d9-27c2cf949b82_PGKZ6YW9Z9_MN_18122025.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2025/9/23/c2985d72-ca94-4666-bdfa-4d8b1dea738c_555747_2.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2025/9/23/93901ae3-f68b-42e2-bf5c-a710f32549d1_555747_3.png"
+                                                ],
+                                                "listingVariant": false,
+                                                "superSaver": true,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "2990",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "2211",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "73.7/100 g",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "779",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "26% OFF",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": [
+                                                            {
+                                                                "text": "26% OFF",
+                                                                "textColor": "colorPositive"
+                                                            }
+                                                        ]
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Dog Food",
+                                                "dimensions": {
+                                                    "lengthInCm": 600,
+                                                    "widthInCm": 1,
+                                                    "heightInCm": 1,
+                                                    "volumeInCc": 600
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 0,
+                                                    "quantityLimitBreachedMessage": "That\u2019s all we have in stock at the moment!"
+                                                },
+                                                "inventory": {
+                                                    "inStock": false,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 3000,
+                                                "volumetricWeight": 0,
+                                                "subCategoryType": "Wet Food",
+                                                "secondaryQuantityDescription": "",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "Wholesome Recipe, Chicken & Brown Rice.",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2025/12/18/664752f9-4174-453e-95d9-27c2cf949b82_PGKZ6YW9Z9_MN_18122025.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2025/9/23/c2985d72-ca94-4666-bdfa-4d8b1dea738c_555747_2.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2025/9/23/93901ae3-f68b-42e2-bf5c-a710f32549d1_555747_3.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [],
+                                                "rating": {
+                                                    "value": "4.8",
+                                                    "valueColor": "positive",
+                                                    "count": "514",
+                                                    "backgroundColor": "#DFF9EE",
+                                                    "bgGradient": null,
+                                                    "ratingIconColor": "",
+                                                    "ratingCountTextColor": "",
+                                                    "ratingFontName": "FONT_NAME_INVALID",
+                                                    "ratingCountFontName": "FONT_NAME_INVALID"
+                                                },
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [
+                                                    {
+                                                        "type": "OFFER_TYPE_CARD_CASHBACK",
+                                                        "text": "Get up to {{10%}} cashback with <b>Swiggy HDFC Bank Cards</b>",
+                                                        "subText": "",
+                                                        "textColor": "text_high_emphasis",
+                                                        "subTextColor": "positive",
+                                                        "offerValue": "",
+                                                        "icons": [
+                                                            "InstamartAssets/Cards%20(2).png"
+                                                        ],
+                                                        "cta": {
+                                                            "link": "swiggy://webviewV2?pushScreen=true&webview_url=https://webviews.swiggy.com/orange-card/application_start/",
+                                                            "text": "",
+                                                            "type": "",
+                                                            "metaInfo": null,
+                                                            "subtext": "",
+                                                            "disabledText": "",
+                                                            "additionalInfo": null,
+                                                            "strikethroughText": "",
+                                                            "tooltip": null,
+                                                            "dlsType": "",
+                                                            "analytics": null,
+                                                            "creativeId": "",
+                                                            "variant": "",
+                                                            "showText": false
+                                                        },
+                                                        "additionalInfo": {
+                                                            "text": "Swiggy HDFC Bank Card",
+                                                            "textColor": "",
+                                                            "backgroundColor": "",
+                                                            "offerValue": ""
+                                                        }
+                                                    }
+                                                ],
+                                                "superCategory": "Pet Supplies",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            }
+                                        ],
+                                        "badges": [],
+                                        "source": "",
+                                        "analytics": {
+                                            "screenName": "",
+                                            "context": "{\"itemId\":\"7T0KX39GRY\",\"slotAvailability\":true}",
+                                            "objectValue": "",
+                                            "impressionObjectName": "item-impression",
+                                            "clickObjectName": "click-item",
+                                            "attributionContext": "",
+                                            "extraFields": {
+                                                "skuAvailable": "true",
+                                                "storeIDflag": "PRIMARY"
+                                            },
+                                            "position": 0
+                                        },
+                                        "productId": "1VIUYZ3E9V",
+                                        "showQuantity": false,
+                                        "adTrackingContext": "",
+                                        "parentProductId": "6QF9A9BQ27",
+                                        "listingVariantInfo": null,
+                                        "imageBackground": null,
+                                        "viewSimilarCta": null,
+                                        "callouts": [],
+                                        "overlayImageText": "",
+                                        "type": "PRODUCT_TYPE_INVALID",
+                                        "itemCustomization": null
+                                    }
+                                ],
+                                "itemStyle": {
+                                    "width": {
+                                        "type": "TYPE_RELATIVE",
+                                        "value": 0.5,
+                                        "reference": "RELATIVE_DIMENSION_REFERENCE_DEVICE_WIDTH"
+                                    },
+                                    "height": {
+                                        "type": "TYPE_ABSOLUTE",
+                                        "value": 255,
+                                        "reference": "RELATIVE_DIMENSION_REFERENCE_INVALID"
+                                    }
+                                },
+                                "themedItemStyle": null,
+                                "themeType": "THEME_TYPE_INVALID",
+                                "variantAttributes": null,
+                                "macro": [],
+                                "anchorTag": null,
+                                "itemPlaceholder": null,
+                                "cta": {
+                                    "link": "swiggy://stores/instamart/collection-listing?collectionId=428607&custom_back=true&brand=HUFT",
+                                    "text": "Explore all HUFT items",
+                                    "type": "DEEPLINK",
+                                    "metaInfo": null,
+                                    "subtext": "",
+                                    "disabledText": "",
+                                    "additionalInfo": null,
+                                    "strikethroughText": "",
+                                    "tooltip": null,
+                                    "dlsType": "",
+                                    "analytics": {
+                                        "screenName": "",
+                                        "context": "{}",
+                                        "objectValue": "",
+                                        "impressionObjectName": "impression-menu-widget",
+                                        "clickObjectName": "click-cta",
+                                        "attributionContext": "",
+                                        "extraFields": {
+                                            "collectionId": "428607",
+                                            "widgetId": "271014",
+                                            "widgetIdentifier": "BRAND_CTA"
+                                        },
+                                        "position": 0
+                                    },
+                                    "creativeId": "",
+                                    "variant": "",
+                                    "showText": false
+                                },
+                                "refreshConfig": null,
+                                "callout": null,
+                                "styleAttributes": null
+                            }
+                        },
+                        "footer": null,
+                        "meta": null,
+                        "analytics": {
+                            "screenName": "",
+                            "context": "",
+                            "objectValue": "",
+                            "impressionObjectName": "",
+                            "clickObjectName": "",
+                            "attributionContext": "",
+                            "extraFields": {},
+                            "position": 0
+                        },
+                        "animation": null,
+                        "scrollAnchor": null,
+                        "frequencyCapping": null,
+                        "entityId": "",
+                        "entityType": "",
+                        "showArrow": false,
+                        "showScrollIndicator": false,
+                        "disableEntranceAnimation": false,
+                        "scrollIndicatorConfig": null,
+                        "exploreMore": null
+                    },
+                    "relevance": null
+                }
+            },
+            {
+                "card": {
+                    "card": {
+                        "@type": "type.googleapis.com/swiggy.im.v1.TabularCard",
+                        "title": "Highlights",
+                        "content": {
+                            "72IS8I22O4": {
+                                "lineItems": [
+                                    {
+                                        "title": "Flavour",
+                                        "description": "Brown Rice, Chicken"
+                                    },
+                                    {
+                                        "title": "Box Contents",
+                                        "description": "1 x Dog Food"
+                                    },
+                                    {
+                                        "title": "Pack Size",
+                                        "description": "10 x 300 g"
+                                    },
+                                    {
+                                        "title": "Pet Type",
+                                        "description": "Dog"
+                                    },
+                                    {
+                                        "title": "Shelf Life (in days)",
+                                        "description": "364"
+                                    },
+                                    {
+                                        "title": "Expiry Date",
+                                        "description": "26 August 2027"
+                                    }
+                                ]
+                            },
+                            "7T0KX39GRY": {
+                                "lineItems": [
+                                    {
+                                        "title": "Flavour",
+                                        "description": "Brown Rice, Chicken"
+                                    },
+                                    {
+                                        "title": "Box Contents",
+                                        "description": "1 x Dog Food"
+                                    },
+                                    {
+                                        "title": "Pack Size",
+                                        "description": "300 g"
+                                    },
+                                    {
+                                        "title": "Pet Type",
+                                        "description": "Dog"
+                                    },
+                                    {
+                                        "title": "Shelf Life (in days)",
+                                        "description": "364"
+                                    },
+                                    {
+                                        "title": "Expiry Date",
+                                        "description": "26 August 2027"
+                                    }
+                                ]
+                            }
+                        },
+                        "expand": true,
+                        "analytics": null
+                    },
+                    "relevance": null
+                }
+            },
+            {
+                "card": {
+                    "card": {
+                        "@type": "type.googleapis.com/swiggy.im.v1.InfoCard",
+                        "title": "Ingredients",
+                        "description": "<p>Chicken, Chicken Organ Meat, Mackerel Fish, Egg, Brown Rice, Carrot, Pumpkin, Spinach, Apple, Coconut Oil, Egg Shell Powder, Ashwagandha, Basil, Moringa, Amla, Turmeric, Ginger, Beans, Bone Meal Powder, Milk Thistle, Giloy.</p>",
+                        "expand": true,
+                        "viewType": "VIEW_TYPE_INNER",
+                        "analytics": null,
+                        "additionalInfo": [],
+                        "styling": null
+                    },
+                    "relevance": null
+                }
+            },
+            {
+                "card": {
+                    "card": {
+                        "@type": "type.googleapis.com/swiggy.im.v1.InfoCard",
+                        "title": "Description",
+                        "description": "<p>HUFT Sara's Wholesome Dog Food - Chicken and Brown Rice is a nutritious and delicious meal designed for the health and well-being of your furry friend. Made with high-quality chicken and wholesome brown rice, this formula is rich in protein and fiber, ensuring a balanced diet for your dog. It supports digestive health, maintains muscle strength and provides a great source of energy. This meal is crafted without any artificial preservatives or additives, making it an ideal choice for dogs with sensitive stomachs or specific dietary needs.</p>\n\n<ul>\n<li><strong>High-Quality Ingredients:</strong> Made with premium chicken and brown rice, providing an excellent source of protein and fiber for optimal health.</li>\n<li><strong>Supports Digestive Health:</strong> The inclusion of brown rice promotes digestive well-being, making it gentle on your dog's stomach.</li>\n<li><strong>No Artificial Additives:</strong> This dog food is free from artificial preservatives and additives, offering a pure and wholesome meal for your pet.</li>\n</ul> \n\n\n<ul><li><strong>Returns And Refund Policy:</strong></li></ul>\n<ul><li>- This item is eligible for a refund within 3 days of purchase in the unlikely event of a damaged, defective, or incorrect item.</li><li>- In case of an incorrect item, a refund or replacement request can be raised only if the item is sealed, unopened, and unused.</li></ul>",
+                        "expand": true,
+                        "viewType": "VIEW_TYPE_INNER",
+                        "analytics": null,
+                        "additionalInfo": [],
+                        "styling": null
+                    },
+                    "relevance": null
+                }
+            },
+            {
+                "card": {
+                    "card": {
+                        "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.GridWidget",
+                        "header": {
+                            "title": "Similar Products",
+                            "subtitle": "",
+                            "action": null,
+                            "imageId": "",
+                            "headerStyling": {
+                                "padding": {
+                                    "left": 16,
+                                    "top": 12,
+                                    "right": 16,
+                                    "bottom": 0
+                                },
+                                "titleSize": 0,
+                                "subtitleSize": 0,
+                                "titleColor": "text_color_high_emphasis",
+                                "subtitleColor": "",
+                                "titleFontName": "FONT_NAME_SUBHEADING2_NEUTRAL_BOLD",
+                                "subtitleTopPadding": 0,
+                                "imageStyle": null,
+                                "showSeparator": false,
+                                "subtitleFontName": "FONT_NAME_INVALID",
+                                "colorMap": {},
+                                "gradientStyle": null,
+                                "alignment": "ALIGNMENT_INVALID"
+                            },
+                            "leadingText": "",
+                            "visibility": false,
+                            "tooltip": "",
+                            "analytics": null,
+                            "collapseConfig": null,
+                            "secondaryAction": null,
+                            "shareCta": null,
+                            "isBackNavigation": false,
+                            "chevronHidden": false,
+                            "subtitlePrefixIcon": "",
+                            "hideHeader": false,
+                            "subtitleV2": "",
+                            "headerIconSize": "",
+                            "headerIconId": "",
+                            "mediaConfig": null,
+                            "sectionIntro": null,
+                            "subtitleSuffixIcon": "",
+                            "titleSuffixIconId": "",
+                            "isClickable": false
+                        },
+                        "layout": {
+                            "rows": 1,
+                            "columns": 8,
+                            "horizontalScrollEnabled": true,
+                            "shouldSnap": false,
+                            "itemSpacing": 8,
+                            "lineSpacing": 0,
+                            "widgetPadding": null,
+                            "containerStyle": {
+                                "containerPadding": {
+                                    "left": 16,
+                                    "top": 12,
+                                    "right": 16,
+                                    "bottom": 12
+                                },
+                                "containerCornerRadius": null,
+                                "containerColor": "",
+                                "containerSeparatorConfig": null,
+                                "containerBackgroundGradient": null,
+                                "elevation": "ELEVATION_LEVEL_INVALID"
+                            },
+                            "viewPort": 0,
+                            "scrollBar": null,
+                            "autoScrollConfig": null,
+                            "separatorConfig": null,
+                            "backgroundColor": "",
+                            "widgetBorderStyle": null,
+                            "widgetTheme": null,
+                            "ordering": "ORDERING_INVALID",
+                            "dotScrollBar": null,
+                            "displayStyle": "",
+                            "backgroundAssetId": "",
+                            "pageScrollBar": null,
+                            "scrollAnimationType": "SCROLL_ANIMATION_TYPE_INVALID",
+                            "foregroundAsset": null,
+                            "isInfiniteScroll": false,
+                            "backgroundInfo": null,
+                            "gyroConfig": null,
+                            "customStyle": null,
+                            "arrowEnabled": false,
+                            "edgeToEdgeScroll": false
+                        },
+                        "id": "271015",
+                        "gridElements": {
+                            "infoWithStyle": {
+                                "@type": "type.googleapis.com/swiggy.im.v1.ItemCollectionCard",
+                                "viewType": "VIEW_TYPE_OPEN_ITEM_COLLECTION_V3",
+                                "items": [
+                                    {
+                                        "displayName": "HUFT Sara's Wholesome Classic Chicken & Brown Rice Dog Wet Food",
+                                        "brand": "HUFT",
+                                        "inStock": true,
+                                        "isAvail": true,
+                                        "variations": [
+                                            {
+                                                "skuId": "GPQLD863L9",
+                                                "spinId": "UBK1FFSCXK",
+                                                "quantityDescription": "100 g",
+                                                "displayName": "HUFT Sara's Wholesome Classic Chicken & Brown Rice Dog Wet Food",
+                                                "brandName": "HUFT",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/ciw/2025/12/18/3c950efc-2d43-40ba-8cab-7fbd00a8a9f7_UBK1FFSCXK_MN_18122025.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2024/6/21/42d4fcc2-7e24-4e84-a1e7-cd9bb774c64d_petfood_UBK1FFSCXK_AL1.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2024/6/21/0b393d0d-1ee1-4f3a-87fc-7fbfdd564d38_petfood_UBK1FFSCXK_AL2.png"
+                                                ],
+                                                "listingVariant": true,
+                                                "superSaver": false,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "99",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "84",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "15",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "15% OFF",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": [
+                                                            {
+                                                                "text": "15% OFF",
+                                                                "textColor": "colorPositive"
+                                                            }
+                                                        ]
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Dog Food",
+                                                "dimensions": {
+                                                    "lengthInCm": 200,
+                                                    "widthInCm": 1,
+                                                    "heightInCm": 1,
+                                                    "volumeInCc": 200
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 1,
+                                                    "quantityLimitBreachedMessage": "That\u2019s all we have in stock at the moment!"
+                                                },
+                                                "inventory": {
+                                                    "inStock": true,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 100,
+                                                "volumetricWeight": 0,
+                                                "subCategoryType": "Wet Food",
+                                                "secondaryQuantityDescription": "",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "Wholesome Recipe, Chicken & Brown Rice.",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2025/12/18/3c950efc-2d43-40ba-8cab-7fbd00a8a9f7_UBK1FFSCXK_MN_18122025.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2024/6/21/42d4fcc2-7e24-4e84-a1e7-cd9bb774c64d_petfood_UBK1FFSCXK_AL1.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2024/6/21/0b393d0d-1ee1-4f3a-87fc-7fbfdd564d38_petfood_UBK1FFSCXK_AL2.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [],
+                                                "rating": {
+                                                    "value": "4.6",
+                                                    "valueColor": "positive",
+                                                    "count": "631",
+                                                    "backgroundColor": "#DFF9EE",
+                                                    "bgGradient": null,
+                                                    "ratingIconColor": "",
+                                                    "ratingCountTextColor": "",
+                                                    "ratingFontName": "FONT_NAME_INVALID",
+                                                    "ratingCountFontName": "FONT_NAME_INVALID"
+                                                },
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [],
+                                                "superCategory": "Pet Supplies",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            }
+                                        ],
+                                        "badges": [],
+                                        "source": "",
+                                        "analytics": {
+                                            "screenName": "",
+                                            "context": "{\"itemId\":\"GPQLD863L9\",\"parentPid\":\"1VIUYZ3E9V\",\"slotAvailability\":true}",
+                                            "objectValue": "",
+                                            "impressionObjectName": "item-impression",
+                                            "clickObjectName": "click-item",
+                                            "attributionContext": "",
+                                            "extraFields": {
+                                                "skuAvailable": "true",
+                                                "storeIDflag": "PRIMARY"
+                                            },
+                                            "position": 0
+                                        },
+                                        "productId": "V9U08A0RKV",
+                                        "showQuantity": false,
+                                        "adTrackingContext": "",
+                                        "parentProductId": "VOASXWHWQ2",
+                                        "listingVariantInfo": null,
+                                        "imageBackground": null,
+                                        "viewSimilarCta": null,
+                                        "callouts": [],
+                                        "overlayImageText": "",
+                                        "type": "PRODUCT_TYPE_INVALID",
+                                        "itemCustomization": null
+                                    },
+                                    {
+                                        "displayName": "Nootie Chicken Biryani Ready To Eat Wholesome Meals | Chicken Liver & Rice Flavor Gluten Free",
+                                        "brand": "Nootie",
+                                        "inStock": true,
+                                        "isAvail": true,
+                                        "variations": [
+                                            {
+                                                "skuId": "L1Y0WMJYG6",
+                                                "spinId": "JU9A0H2A15",
+                                                "quantityDescription": "300 g",
+                                                "displayName": "Nootie Chicken Biryani Ready To Eat Wholesome Meals | Chicken Liver & Rice Flavor Gluten Free",
+                                                "brandName": "Nootie",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/CIW/2026/9/11/357e6c5d-5dba-4dfe-8614-b40471632ffc_653052_1.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/9/11/1b827a38-05db-4dd1-b152-004db2c7ea4a_653052_2.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/9/11/29a9dc24-b74b-430c-ae7a-21af4c7b6e46_653052_3.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/9/11/5cc9acdb-2b34-43d3-996f-2adc03c8530d_653052_4.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/9/11/34bd7214-884e-42ea-8847-002f78c8f803_653052_5.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/9/11/6cd25e06-71a9-4f42-a26f-aa0be9574664_653052_6.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/9/11/b7f7ab3e-4f68-4413-8fa3-02109234bd79_653052_7.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/9/11/e93d6516-acc3-44e7-9094-138163fe1e13_653052_8.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/9/11/6ae25599-6356-43b5-81aa-04140b3fc81c_653052_9.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/9/11/17f474ef-be5f-4ea4-870e-811d414e9b96_653052_10.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/9/11/3326f591-fa0d-40a4-8aaf-d1eb163b8d77_653052_11.png"
+                                                ],
+                                                "listingVariant": true,
+                                                "superSaver": false,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "275",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "220",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "55",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "20% OFF",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": [
+                                                            {
+                                                                "text": "20% OFF",
+                                                                "textColor": "colorPositive"
+                                                            }
+                                                        ]
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Dog Food",
+                                                "dimensions": {
+                                                    "lengthInCm": 600,
+                                                    "widthInCm": 1,
+                                                    "heightInCm": 1,
+                                                    "volumeInCc": 600
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 1,
+                                                    "quantityLimitBreachedMessage": "That\u2019s all we have in stock at the moment!"
+                                                },
+                                                "inventory": {
+                                                    "inStock": true,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 300,
+                                                "volumetricWeight": 0,
+                                                "subCategoryType": "Wet Food",
+                                                "secondaryQuantityDescription": "",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "Chicken liver & rice gluten-free meal for dogs",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/9/11/357e6c5d-5dba-4dfe-8614-b40471632ffc_653052_1.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/9/11/1b827a38-05db-4dd1-b152-004db2c7ea4a_653052_2.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/9/11/29a9dc24-b74b-430c-ae7a-21af4c7b6e46_653052_3.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/9/11/5cc9acdb-2b34-43d3-996f-2adc03c8530d_653052_4.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/9/11/34bd7214-884e-42ea-8847-002f78c8f803_653052_5.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/9/11/6cd25e06-71a9-4f42-a26f-aa0be9574664_653052_6.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/9/11/b7f7ab3e-4f68-4413-8fa3-02109234bd79_653052_7.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/9/11/e93d6516-acc3-44e7-9094-138163fe1e13_653052_8.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/9/11/6ae25599-6356-43b5-81aa-04140b3fc81c_653052_9.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/9/11/17f474ef-be5f-4ea4-870e-811d414e9b96_653052_10.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/9/11/3326f591-fa0d-40a4-8aaf-d1eb163b8d77_653052_11.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [],
+                                                "rating": null,
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [],
+                                                "superCategory": "Pet Supplies",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            }
+                                        ],
+                                        "badges": [],
+                                        "source": "",
+                                        "analytics": {
+                                            "screenName": "",
+                                            "context": "{\"itemId\":\"L1Y0WMJYG6\",\"parentPid\":\"1VIUYZ3E9V\",\"slotAvailability\":true}",
+                                            "objectValue": "",
+                                            "impressionObjectName": "item-impression",
+                                            "clickObjectName": "click-item",
+                                            "attributionContext": "",
+                                            "extraFields": {
+                                                "skuAvailable": "true",
+                                                "storeIDflag": "PRIMARY"
+                                            },
+                                            "position": 0
+                                        },
+                                        "productId": "34OVAMEW15",
+                                        "showQuantity": false,
+                                        "adTrackingContext": "",
+                                        "parentProductId": "W9B4ZXK2M8",
+                                        "listingVariantInfo": null,
+                                        "imageBackground": null,
+                                        "viewSimilarCta": null,
+                                        "callouts": [],
+                                        "overlayImageText": "",
+                                        "type": "PRODUCT_TYPE_INVALID",
+                                        "itemCustomization": null
+                                    },
+                                    {
+                                        "displayName": "NutriWag Fresh Chicken, Rice & Vegetables Dog Wet Food",
+                                        "brand": "NutriWag",
+                                        "inStock": true,
+                                        "isAvail": true,
+                                        "variations": [
+                                            {
+                                                "skuId": "VLDICIRG2F",
+                                                "spinId": "PPH4US1GT2",
+                                                "quantityDescription": "300 g",
+                                                "displayName": "NutriWag Fresh Chicken, Rice & Vegetables Dog Wet Food",
+                                                "brandName": "NutriWag",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/ciw/2025/12/18/4ec649b5-86b7-4264-9c9e-90995706270c_PPH4US1GT2_MN_18122025.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2025/6/2/331efcda-3d86-4be1-aeab-287163a1aace_219740_2.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2025/6/2/1a5a3035-60e1-48e1-ac47-f3bbe9b3f60a_219740_3.png"
+                                                ],
+                                                "listingVariant": true,
+                                                "superSaver": false,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "199",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "199",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "0",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": []
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Dog Food",
+                                                "dimensions": {
+                                                    "lengthInCm": 20,
+                                                    "widthInCm": 15,
+                                                    "heightInCm": 3,
+                                                    "volumeInCc": 900
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 1,
+                                                    "quantityLimitBreachedMessage": "That\u2019s all we have in stock at the moment!"
+                                                },
+                                                "inventory": {
+                                                    "inStock": true,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 300,
+                                                "volumetricWeight": 0,
+                                                "subCategoryType": "Wet Food",
+                                                "secondaryQuantityDescription": "",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "Nutritious Meal, Chicken & Veggie Delight.",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2025/12/18/4ec649b5-86b7-4264-9c9e-90995706270c_PPH4US1GT2_MN_18122025.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2025/6/2/331efcda-3d86-4be1-aeab-287163a1aace_219740_2.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2025/6/2/1a5a3035-60e1-48e1-ac47-f3bbe9b3f60a_219740_3.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [],
+                                                "rating": {
+                                                    "value": "4.6",
+                                                    "valueColor": "positive",
+                                                    "count": "50",
+                                                    "backgroundColor": "#DFF9EE",
+                                                    "bgGradient": null,
+                                                    "ratingIconColor": "",
+                                                    "ratingCountTextColor": "",
+                                                    "ratingFontName": "FONT_NAME_INVALID",
+                                                    "ratingCountFontName": "FONT_NAME_INVALID"
+                                                },
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [],
+                                                "superCategory": "Pet Supplies",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            }
+                                        ],
+                                        "badges": [],
+                                        "source": "",
+                                        "analytics": {
+                                            "screenName": "",
+                                            "context": "{\"itemId\":\"VLDICIRG2F\",\"parentPid\":\"1VIUYZ3E9V\",\"slotAvailability\":true}",
+                                            "objectValue": "",
+                                            "impressionObjectName": "item-impression",
+                                            "clickObjectName": "click-item",
+                                            "attributionContext": "",
+                                            "extraFields": {
+                                                "skuAvailable": "true",
+                                                "storeIDflag": "PRIMARY"
+                                            },
+                                            "position": 0
+                                        },
+                                        "productId": "LW4AE9OK0C",
+                                        "showQuantity": false,
+                                        "adTrackingContext": "",
+                                        "parentProductId": "Q9MM81PTA1",
+                                        "listingVariantInfo": null,
+                                        "imageBackground": null,
+                                        "viewSimilarCta": null,
+                                        "callouts": [],
+                                        "overlayImageText": "",
+                                        "type": "PRODUCT_TYPE_INVALID",
+                                        "itemCustomization": null
+                                    },
+                                    {
+                                        "displayName": "Drools Puppy Wet Dog Food Real Chicken and Chicken Liver Chunks in Gravy",
+                                        "brand": "Drools",
+                                        "inStock": true,
+                                        "isAvail": true,
+                                        "variations": [
+                                            {
+                                                "skuId": "7PAUYC1ZHZ",
+                                                "spinId": "0BWBF3PNON",
+                                                "quantityDescription": "900 g",
+                                                "displayName": "Drools Puppy Wet Dog Food Real Chicken and Chicken Liver Chunks in Gravy",
+                                                "brandName": "Drools",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/ciw/2026/9/21/c54a6850-9d7d-420a-b813-91112247302a_1_MN_676aa45a-cc93-40fb-8027-059228375ac3.jpg",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/10/24/1b921be7-9bfa-448a-a9a3-720f8f8f139f_2_BK_357705d7-1a5a-4aaf-8057-37fadbb46b11.jpg",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/5/7/38cdaf73-f091-4677-a907-f0da5682a78b_2_AL1_cbadc8de-2e20-44f8-94f4-02b10e61e500.jpg",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/9/21/410406cc-668d-4929-ac25-8a55dbe2386f_4_AL2_c181a253-9d39-4fa2-934a-e6d1ea6aae67.jpg",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/9/21/77d77d15-a7a4-4903-9850-ad755552e6ee_5_AL3_1e750b8c-92c4-4514-807e-bed6095e2603.jpg",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/9/21/d47513c8-0dc9-415a-8458-68f15d7465ba_6_AL4_274af87a-b2c3-4f36-b17b-6169937db544.jpg",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/9/21/a1733f14-675f-4c70-83db-01fae926065c_7_AL5_593e0747-5ef3-4668-857a-90a426b196bf.jpg",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/9/21/d524711c-b3cf-4e05-b66b-35926ee1b159_8_AL6_362d78e6-906e-4144-bd72-0bfd0a12e1de.jpg",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/9/21/0beb8197-c5ad-45ea-b60a-951f32650aaa_9_AL7_8728f20d-d6b7-42a3-abd1-90845e56475f.jpg",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/9/21/8aac34d3-152c-4997-8487-15bad9743ff8_10_AL8_71731cfb-a38c-4d07-b6ee-ff18ff7848c2.jpg",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/9/21/fd380242-8689-4ffc-8993-1b5262a730ad_11_AL9_b124ffb8-b25d-49d7-a8c4-0c7ac48b9f6e.jpg",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/9/21/3a7352f1-9e32-4bb4-95a6-a5f6f5225593_12_AL10_875611c3-d469-4737-a51e-7c3a63c1f2e3.jpg"
+                                                ],
+                                                "listingVariant": true,
+                                                "superSaver": false,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "250",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "235",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "15",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "6% OFF",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": [
+                                                            {
+                                                                "text": "6% OFF",
+                                                                "textColor": "colorPositive"
+                                                            }
+                                                        ]
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Dog Food",
+                                                "dimensions": {
+                                                    "lengthInCm": 1800,
+                                                    "widthInCm": 1,
+                                                    "heightInCm": 1,
+                                                    "volumeInCc": 1800
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 6,
+                                                    "quantityLimitBreachedMessage": "Only 6 unit(s) of this item can be added per order."
+                                                },
+                                                "inventory": {
+                                                    "inStock": true,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 900,
+                                                "volumetricWeight": 0,
+                                                "subCategoryType": "Wet Food",
+                                                "secondaryQuantityDescription": "",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "Nutritious Gravy, Chicken Liver Delight.",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/VIDEOS/CIW/2024/12/17/67b24ecf-52a5-496b-8d65-8add52c5ee89_52038.mp4",
+                                                        "thumbnailId": "NI_CATALOG/IMAGES/ciw/2026/9/21/c54a6850-9d7d-420a-b813-91112247302a_1_MN_676aa45a-cc93-40fb-8027-059228375ac3.jpg",
+                                                        "type": "MEDIA_TYPE_VIDEO",
+                                                        "aspectRatio": {
+                                                            "width": 1,
+                                                            "height": 1
+                                                        }
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/9/21/c54a6850-9d7d-420a-b813-91112247302a_1_MN_676aa45a-cc93-40fb-8027-059228375ac3.jpg",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/10/24/1b921be7-9bfa-448a-a9a3-720f8f8f139f_2_BK_357705d7-1a5a-4aaf-8057-37fadbb46b11.jpg",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/5/7/38cdaf73-f091-4677-a907-f0da5682a78b_2_AL1_cbadc8de-2e20-44f8-94f4-02b10e61e500.jpg",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/9/21/410406cc-668d-4929-ac25-8a55dbe2386f_4_AL2_c181a253-9d39-4fa2-934a-e6d1ea6aae67.jpg",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/9/21/77d77d15-a7a4-4903-9850-ad755552e6ee_5_AL3_1e750b8c-92c4-4514-807e-bed6095e2603.jpg",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/9/21/d47513c8-0dc9-415a-8458-68f15d7465ba_6_AL4_274af87a-b2c3-4f36-b17b-6169937db544.jpg",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/9/21/a1733f14-675f-4c70-83db-01fae926065c_7_AL5_593e0747-5ef3-4668-857a-90a426b196bf.jpg",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/9/21/d524711c-b3cf-4e05-b66b-35926ee1b159_8_AL6_362d78e6-906e-4144-bd72-0bfd0a12e1de.jpg",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/9/21/0beb8197-c5ad-45ea-b60a-951f32650aaa_9_AL7_8728f20d-d6b7-42a3-abd1-90845e56475f.jpg",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/9/21/8aac34d3-152c-4997-8487-15bad9743ff8_10_AL8_71731cfb-a38c-4d07-b6ee-ff18ff7848c2.jpg",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/9/21/fd380242-8689-4ffc-8993-1b5262a730ad_11_AL9_b124ffb8-b25d-49d7-a8c4-0c7ac48b9f6e.jpg",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/9/21/3a7352f1-9e32-4bb4-95a6-a5f6f5225593_12_AL10_875611c3-d469-4737-a51e-7c3a63c1f2e3.jpg",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [],
+                                                "rating": {
+                                                    "value": "4.5",
+                                                    "valueColor": "positive",
+                                                    "count": "3.8k",
+                                                    "backgroundColor": "#DFF9EE",
+                                                    "bgGradient": null,
+                                                    "ratingIconColor": "",
+                                                    "ratingCountTextColor": "",
+                                                    "ratingFontName": "FONT_NAME_INVALID",
+                                                    "ratingCountFontName": "FONT_NAME_INVALID"
+                                                },
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [],
+                                                "superCategory": "Pet Supplies",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            }
+                                        ],
+                                        "badges": [],
+                                        "source": "",
+                                        "analytics": {
+                                            "screenName": "",
+                                            "context": "{\"itemId\":\"7PAUYC1ZHZ\",\"parentPid\":\"1VIUYZ3E9V\",\"slotAvailability\":true}",
+                                            "objectValue": "",
+                                            "impressionObjectName": "item-impression",
+                                            "clickObjectName": "click-item",
+                                            "attributionContext": "",
+                                            "extraFields": {
+                                                "skuAvailable": "true",
+                                                "storeIDflag": "PRIMARY"
+                                            },
+                                            "position": 0
+                                        },
+                                        "productId": "3NHJRHCBSM",
+                                        "showQuantity": false,
+                                        "adTrackingContext": "",
+                                        "parentProductId": "ES72JG3A6X",
+                                        "listingVariantInfo": null,
+                                        "imageBackground": null,
+                                        "viewSimilarCta": null,
+                                        "callouts": [],
+                                        "overlayImageText": "",
+                                        "type": "PRODUCT_TYPE_INVALID",
+                                        "itemCustomization": null
+                                    },
+                                    {
+                                        "displayName": "Drools Adult Wet Dog Food Real Chicken and Chicken Liver Chunks in Gravy",
+                                        "brand": "Drools",
+                                        "inStock": true,
+                                        "isAvail": true,
+                                        "variations": [
+                                            {
+                                                "skuId": "98YWL0943N",
+                                                "spinId": "6R9RKQJ01S",
+                                                "quantityDescription": "900 g",
+                                                "displayName": "Drools Adult Wet Dog Food Real Chicken and Chicken Liver Chunks in Gravy",
+                                                "brandName": "Drools",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/ciw/2026/6/21/143c9ec9-fec6-4968-a281-5dadbcb37479_mn_bg_removed_AL8_b00620aa-12c8-4b57-9d8e-880f7f200398.png",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/6/21/d7c9865e-a78c-4470-95d6-d1552eb9332c_Ananya Gravy BOX 150 X 6 Pouches - 6 N - 900 g - Front_BK_fa16af7c-09c9-4c1b-bcae-44bacbdb4cb0.png",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/5/7/a507a639-7bee-4f80-93e0-69c32e3aae11_PFDGSFFPNSC9MYH9_3_AL3_c168d828-e3e5-47a3-91e5-105714d61649.png",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/5/7/f61b55c3-d126-47d0-9824-30ac6d649d8f_PFDGSFFPNSC9MYH9_5_AL5_6af86bae-4e4d-49a9-8e97-0e30a7d02014.jpg",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/5/7/7128ce0d-e7b9-4102-be9a-44e9f7d6600a_PFDGSFFPNSC9MYH9_6_AL6_e60e040d-0b20-4b63-aa17-04a626d98dfb.jpg",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/5/7/2f22345e-641a-4fa0-9d57-801fc4ec57f7_PFDGSFFPNSC9MYH9_7_AL7_21886641-01f4-4aa4-a645-7c9073041b14.jpg",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/5/7/b500aafa-c3d4-40b0-8c0f-8a64a10981a4_PFDGSFFPNSC9MYH9_8_AL8_5ab69c94-0e27-4f92-ba40-6c79a9cf0e96.jpg",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/5/7/a88f2c3e-612e-4fed-81f1-d81693f9467a_PFDGSFFPNSC9MYH9_9_AL9_19cbcbb1-2729-45ac-863a-b2f944d93133.jpg",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/5/7/5e9be4c3-0e56-4b6e-b4a3-2e04d756f645_PFDGSFFPNSC9MYH9_10_AL2_848dd5a1-1aa4-494d-9f17-0f62fedf2855.jpg",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/5/12/f43b2334-c55f-4d68-85b8-d9be159ff1a7_50713_12.png"
+                                                ],
+                                                "listingVariant": true,
+                                                "superSaver": false,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "250",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "232",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "18",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "7% OFF",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": [
+                                                            {
+                                                                "text": "7% OFF",
+                                                                "textColor": "colorPositive"
+                                                            }
+                                                        ]
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Dog Food",
+                                                "dimensions": {
+                                                    "lengthInCm": 1800,
+                                                    "widthInCm": 1,
+                                                    "heightInCm": 1,
+                                                    "volumeInCc": 1800
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 6,
+                                                    "quantityLimitBreachedMessage": "Only 6 unit(s) of this item can be added per order."
+                                                },
+                                                "inventory": {
+                                                    "inStock": true,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 900,
+                                                "volumetricWeight": 0,
+                                                "subCategoryType": "Wet Food",
+                                                "secondaryQuantityDescription": "",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "Savory & Nutritious, Chicken Liver Delight.",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/VIDEOS/CIW/2024/12/21/cac2ea80-4fe7-4bbd-b4b9-3c3b7b83dc09_50713.mp4",
+                                                        "thumbnailId": "NI_CATALOG/IMAGES/ciw/2026/6/21/143c9ec9-fec6-4968-a281-5dadbcb37479_mn_bg_removed_AL8_b00620aa-12c8-4b57-9d8e-880f7f200398.png",
+                                                        "type": "MEDIA_TYPE_VIDEO",
+                                                        "aspectRatio": {
+                                                            "width": 1,
+                                                            "height": 1
+                                                        }
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/6/21/143c9ec9-fec6-4968-a281-5dadbcb37479_mn_bg_removed_AL8_b00620aa-12c8-4b57-9d8e-880f7f200398.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/6/21/d7c9865e-a78c-4470-95d6-d1552eb9332c_Ananya Gravy BOX 150 X 6 Pouches - 6 N - 900 g - Front_BK_fa16af7c-09c9-4c1b-bcae-44bacbdb4cb0.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/5/7/a507a639-7bee-4f80-93e0-69c32e3aae11_PFDGSFFPNSC9MYH9_3_AL3_c168d828-e3e5-47a3-91e5-105714d61649.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/5/7/f61b55c3-d126-47d0-9824-30ac6d649d8f_PFDGSFFPNSC9MYH9_5_AL5_6af86bae-4e4d-49a9-8e97-0e30a7d02014.jpg",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/5/7/7128ce0d-e7b9-4102-be9a-44e9f7d6600a_PFDGSFFPNSC9MYH9_6_AL6_e60e040d-0b20-4b63-aa17-04a626d98dfb.jpg",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/5/7/2f22345e-641a-4fa0-9d57-801fc4ec57f7_PFDGSFFPNSC9MYH9_7_AL7_21886641-01f4-4aa4-a645-7c9073041b14.jpg",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/5/7/b500aafa-c3d4-40b0-8c0f-8a64a10981a4_PFDGSFFPNSC9MYH9_8_AL8_5ab69c94-0e27-4f92-ba40-6c79a9cf0e96.jpg",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/5/7/a88f2c3e-612e-4fed-81f1-d81693f9467a_PFDGSFFPNSC9MYH9_9_AL9_19cbcbb1-2729-45ac-863a-b2f944d93133.jpg",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/5/7/5e9be4c3-0e56-4b6e-b4a3-2e04d756f645_PFDGSFFPNSC9MYH9_10_AL2_848dd5a1-1aa4-494d-9f17-0f62fedf2855.jpg",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/5/12/f43b2334-c55f-4d68-85b8-d9be159ff1a7_50713_12.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [],
+                                                "rating": {
+                                                    "value": "4.6",
+                                                    "valueColor": "positive",
+                                                    "count": "6.4k",
+                                                    "backgroundColor": "#DFF9EE",
+                                                    "bgGradient": null,
+                                                    "ratingIconColor": "",
+                                                    "ratingCountTextColor": "",
+                                                    "ratingFontName": "FONT_NAME_INVALID",
+                                                    "ratingCountFontName": "FONT_NAME_INVALID"
+                                                },
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [],
+                                                "superCategory": "Pet Supplies",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            }
+                                        ],
+                                        "badges": [],
+                                        "source": "",
+                                        "analytics": {
+                                            "screenName": "",
+                                            "context": "{\"itemId\":\"98YWL0943N\",\"parentPid\":\"1VIUYZ3E9V\",\"slotAvailability\":true}",
+                                            "objectValue": "",
+                                            "impressionObjectName": "item-impression",
+                                            "clickObjectName": "click-item",
+                                            "attributionContext": "",
+                                            "extraFields": {
+                                                "skuAvailable": "true",
+                                                "storeIDflag": "PRIMARY"
+                                            },
+                                            "position": 0
+                                        },
+                                        "productId": "RE0V6C3OOW",
+                                        "showQuantity": false,
+                                        "adTrackingContext": "",
+                                        "parentProductId": "ES72JG3A6X",
+                                        "listingVariantInfo": null,
+                                        "imageBackground": null,
+                                        "viewSimilarCta": null,
+                                        "callouts": [],
+                                        "overlayImageText": "",
+                                        "type": "PRODUCT_TYPE_INVALID",
+                                        "itemCustomization": null
+                                    },
+                                    {
+                                        "displayName": "Goofy Tails Lamb Bone Broth For Dogs-100Ml",
+                                        "brand": "Goofy Tails",
+                                        "inStock": true,
+                                        "isAvail": true,
+                                        "variations": [
+                                            {
+                                                "skuId": "UXJT5KVG4V",
+                                                "spinId": "BTURHKDQRY",
+                                                "quantityDescription": "100 ml",
+                                                "displayName": "Goofy Tails Lamb Bone Broth For Dogs-100Ml",
+                                                "brandName": "Goofy Tails",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/ciw/2025/12/18/bb2ad8a2-1a22-4435-81a3-25991bd0802c_BTURHKDQRY_MN_18122025.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2025/5/9/e91b5da8-873e-440b-af7b-21bd4d905f54_64611_2.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2025/5/9/6dedcf70-b816-4f1f-a833-53000487a8be_64611_3.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2025/5/9/ea4232a6-5ac0-4b50-b77a-a6f4a91281cf_64611_4.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2025/5/9/d0320b95-4a0a-4aa3-9349-d5b099211086_64611_5.png"
+                                                ],
+                                                "listingVariant": true,
+                                                "superSaver": false,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "110",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "108",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "2",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "1% OFF",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": [
+                                                            {
+                                                                "text": "1% OFF",
+                                                                "textColor": "colorPositive"
+                                                            }
+                                                        ]
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Dog Food",
+                                                "dimensions": {
+                                                    "lengthInCm": 200,
+                                                    "widthInCm": 1,
+                                                    "heightInCm": 1,
+                                                    "volumeInCc": 200
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 3,
+                                                    "quantityLimitBreachedMessage": "That\u2019s all we have in stock at the moment!"
+                                                },
+                                                "inventory": {
+                                                    "inStock": true,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 100,
+                                                "volumetricWeight": 0,
+                                                "subCategoryType": "Wet Food",
+                                                "secondaryQuantityDescription": "",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "Nutritious Broth, Lamb Flavor.",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2025/12/18/bb2ad8a2-1a22-4435-81a3-25991bd0802c_BTURHKDQRY_MN_18122025.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2025/5/9/e91b5da8-873e-440b-af7b-21bd4d905f54_64611_2.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2025/5/9/6dedcf70-b816-4f1f-a833-53000487a8be_64611_3.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2025/5/9/ea4232a6-5ac0-4b50-b77a-a6f4a91281cf_64611_4.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2025/5/9/d0320b95-4a0a-4aa3-9349-d5b099211086_64611_5.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [],
+                                                "rating": {
+                                                    "value": "4.3",
+                                                    "valueColor": "positive",
+                                                    "count": "77",
+                                                    "backgroundColor": "#DFF9EE",
+                                                    "bgGradient": null,
+                                                    "ratingIconColor": "",
+                                                    "ratingCountTextColor": "",
+                                                    "ratingFontName": "FONT_NAME_INVALID",
+                                                    "ratingCountFontName": "FONT_NAME_INVALID"
+                                                },
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [],
+                                                "superCategory": "Pet Supplies",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            }
+                                        ],
+                                        "badges": [],
+                                        "source": "",
+                                        "analytics": {
+                                            "screenName": "",
+                                            "context": "{\"itemId\":\"UXJT5KVG4V\",\"parentPid\":\"1VIUYZ3E9V\",\"slotAvailability\":true}",
+                                            "objectValue": "",
+                                            "impressionObjectName": "item-impression",
+                                            "clickObjectName": "click-item",
+                                            "attributionContext": "",
+                                            "extraFields": {
+                                                "skuAvailable": "true",
+                                                "storeIDflag": "PRIMARY"
+                                            },
+                                            "position": 0
+                                        },
+                                        "productId": "54LSOPZCUG",
+                                        "showQuantity": false,
+                                        "adTrackingContext": "",
+                                        "parentProductId": "RS3GYKVZ6V",
+                                        "listingVariantInfo": null,
+                                        "imageBackground": null,
+                                        "viewSimilarCta": null,
+                                        "callouts": [],
+                                        "overlayImageText": "",
+                                        "type": "PRODUCT_TYPE_INVALID",
+                                        "itemCustomization": null
+                                    },
+                                    {
+                                        "displayName": "Pedigree Puppy Wet Dog Food, Chicken & Liver Chunks in Gravy",
+                                        "brand": "Pedigree",
+                                        "inStock": true,
+                                        "isAvail": true,
+                                        "variations": [
+                                            {
+                                                "skuId": "16K0KCKDGA",
+                                                "spinId": "Q3YW2CY8GC",
+                                                "quantityDescription": "130 g",
+                                                "displayName": "Pedigree Puppy Wet Dog Food, Chicken & Liver Chunks in Gravy",
+                                                "brandName": "Pedigree",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/ciw/2026/5/15/32b7f57e-b0c8-410b-b636-a3c51025818f_7_7e535ea1-0471-42c8-b9a3-c29a1abc703a.png",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/5/15/78d30825-b09f-4f44-b1b6-c4c76a153b3a_8_f924870e-50bd-4755-aaef-fa5bc23113b0.png",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/5/15/41c7e88f-235b-4b54-aa59-a9a0f73729fb_3_AL2_f4ab43df-65aa-4211-a393-484475369981.jpg",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/4/10/bfc3050b-d1d4-4231-b908-f24006cfb548_4_AL3_fca70f02-4c4e-4924-aba1-485dbf2c9055.jpg",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/4/10/2fe0dd87-9df3-45c2-8bbf-4ab23025fb92_5_AL4_7a9ebba5-8371-40c6-80cb-2f01814b554d.jpeg",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/4/10/4c10b9b1-182b-4d5d-b382-5ed35d6c0f4d_5_AL4_5e79ac63-2c27-427e-98e4-70cec83fefe6.jpeg",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/4/10/d89d9daf-fbcd-463d-a601-941f383926bb_9_AL8_1747ae1c-5453-4e02-986e-572cab449092.jpg",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/4/10/c7205642-3d92-4341-aef2-94d58f9ba0d3_7_AL6_d35a0b7a-2590-4d49-89f9-2b8b35979c4e.jpg",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/4/10/6208cc08-f591-4e3e-93cc-1b156baaaad4_8_AL7_526266f4-69b2-4346-a654-3c7864f8955e.jpeg",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/4/10/ea75a2d8-007b-44fd-9069-c28c0956a88e_9_AL8_cc8745f8-7d2e-461d-b73a-85e319a1c77a.jpeg"
+                                                ],
+                                                "listingVariant": true,
+                                                "superSaver": false,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "70",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "70",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "0",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": []
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Dog Food",
+                                                "dimensions": {
+                                                    "lengthInCm": 260,
+                                                    "widthInCm": 1,
+                                                    "heightInCm": 1,
+                                                    "volumeInCc": 260
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 4,
+                                                    "quantityLimitBreachedMessage": "That\u2019s all we have in stock at the moment!"
+                                                },
+                                                "inventory": {
+                                                    "inStock": true,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 130,
+                                                "volumetricWeight": 0,
+                                                "subCategoryType": "Wet Food",
+                                                "secondaryQuantityDescription": "",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "Tender Chicken, Nutritious Gravy.",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/5/15/32b7f57e-b0c8-410b-b636-a3c51025818f_7_7e535ea1-0471-42c8-b9a3-c29a1abc703a.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/5/15/78d30825-b09f-4f44-b1b6-c4c76a153b3a_8_f924870e-50bd-4755-aaef-fa5bc23113b0.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/5/15/41c7e88f-235b-4b54-aa59-a9a0f73729fb_3_AL2_f4ab43df-65aa-4211-a393-484475369981.jpg",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/4/10/bfc3050b-d1d4-4231-b908-f24006cfb548_4_AL3_fca70f02-4c4e-4924-aba1-485dbf2c9055.jpg",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/4/10/2fe0dd87-9df3-45c2-8bbf-4ab23025fb92_5_AL4_7a9ebba5-8371-40c6-80cb-2f01814b554d.jpeg",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/4/10/4c10b9b1-182b-4d5d-b382-5ed35d6c0f4d_5_AL4_5e79ac63-2c27-427e-98e4-70cec83fefe6.jpeg",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/4/10/d89d9daf-fbcd-463d-a601-941f383926bb_9_AL8_1747ae1c-5453-4e02-986e-572cab449092.jpg",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/4/10/c7205642-3d92-4341-aef2-94d58f9ba0d3_7_AL6_d35a0b7a-2590-4d49-89f9-2b8b35979c4e.jpg",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/4/10/6208cc08-f591-4e3e-93cc-1b156baaaad4_8_AL7_526266f4-69b2-4346-a654-3c7864f8955e.jpeg",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/4/10/ea75a2d8-007b-44fd-9069-c28c0956a88e_9_AL8_cc8745f8-7d2e-461d-b73a-85e319a1c77a.jpeg",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [],
+                                                "rating": {
+                                                    "value": "4.6",
+                                                    "valueColor": "positive",
+                                                    "count": "2.3k",
+                                                    "backgroundColor": "#DFF9EE",
+                                                    "bgGradient": null,
+                                                    "ratingIconColor": "",
+                                                    "ratingCountTextColor": "",
+                                                    "ratingFontName": "FONT_NAME_INVALID",
+                                                    "ratingCountFontName": "FONT_NAME_INVALID"
+                                                },
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [],
+                                                "superCategory": "Pet Supplies",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            }
+                                        ],
+                                        "badges": [],
+                                        "source": "",
+                                        "analytics": {
+                                            "screenName": "",
+                                            "context": "{\"itemId\":\"16K0KCKDGA\",\"parentPid\":\"1VIUYZ3E9V\",\"slotAvailability\":true}",
+                                            "objectValue": "",
+                                            "impressionObjectName": "item-impression",
+                                            "clickObjectName": "click-item",
+                                            "attributionContext": "",
+                                            "extraFields": {
+                                                "skuAvailable": "true",
+                                                "storeIDflag": "PRIMARY"
+                                            },
+                                            "position": 0
+                                        },
+                                        "productId": "11D354G65Z",
+                                        "showQuantity": false,
+                                        "adTrackingContext": "",
+                                        "parentProductId": "PUQ7O04CB6",
+                                        "listingVariantInfo": null,
+                                        "imageBackground": null,
+                                        "viewSimilarCta": null,
+                                        "callouts": [],
+                                        "overlayImageText": "",
+                                        "type": "PRODUCT_TYPE_INVALID",
+                                        "itemCustomization": null
+                                    },
+                                    {
+                                        "displayName": "Pedigree Adult Wet Dog Food, Chicken & Liver Chunks in Gravy",
+                                        "brand": "Pedigree",
+                                        "inStock": true,
+                                        "isAvail": true,
+                                        "variations": [
+                                            {
+                                                "skuId": "XJBXADGBTM",
+                                                "spinId": "89X4RNUHXP",
+                                                "quantityDescription": "2.1 kg",
+                                                "displayName": "Pedigree Adult Wet Dog Food, Chicken & Liver Chunks in Gravy",
+                                                "brandName": "Pedigree",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/ciw/2026/5/14/fb6bde23-0559-4100-b323-0d4822faf4b9_27_8602c769-3b78-49bb-8bb9-a1afaac72a74.png",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/5/14/86afbf52-b2f5-4f27-9c78-0e07bad5a3ce_9_BK_9447ba81-d01d-4286-8c5b-c623060c35ed.jpg",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/4/13/ec9dece1-2490-4042-ba72-c62a4d1b633a_2_AL1_694a4f3a-42ad-4132-bdba-fa63689e4d88.jpg",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/5/14/f4fba5e3-2b2c-4118-b36d-151af8789809_3_AL2_9cd9417e-f905-4f34-a39f-f46d496dbcaf.jpg",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/4/3/e86993f0-208c-4b4d-8dd6-9a36677d1830_4_AL3_2ed90540-8291-4c68-aad8-97659056b8f4.jpg",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/4/3/c75dfa25-e59f-49a2-9d47-7381572708cc_5_AL4_f004b9a3-787f-45fd-a982-27a66514dc4a.jpeg",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/4/3/1d28afc1-ba37-4a07-88d7-1e43c8d19a6d_7_AL6_b7ce6104-4f96-4673-890f-f9551e1095b5.jpg",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/4/3/c8b861e9-4207-48d3-b324-ea848b23c130_6_AL5_36917aa1-50a6-4d4b-ace4-c402598534bf.jpeg",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/4/3/1a5cff89-18b7-47d6-9ea0-ebaaa90dfc7f_9_AL8_52de7f9a-a98f-4d10-a314-22cdaed20859.jpg"
+                                                ],
+                                                "listingVariant": true,
+                                                "superSaver": false,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "1500",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "1245",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "255",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "17% OFF",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": [
+                                                            {
+                                                                "text": "17% OFF",
+                                                                "textColor": "colorPositive"
+                                                            }
+                                                        ]
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Dog Food",
+                                                "dimensions": {
+                                                    "lengthInCm": 26,
+                                                    "widthInCm": 22,
+                                                    "heightInCm": 14,
+                                                    "volumeInCc": 8008
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 3,
+                                                    "quantityLimitBreachedMessage": "That\u2019s all we have in stock at the moment!"
+                                                },
+                                                "inventory": {
+                                                    "inStock": true,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 2100,
+                                                "volumetricWeight": 0,
+                                                "subCategoryType": "Wet Food",
+                                                "secondaryQuantityDescription": "",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "30-pack adult dog wet food in gravy",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/5/14/fb6bde23-0559-4100-b323-0d4822faf4b9_27_8602c769-3b78-49bb-8bb9-a1afaac72a74.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/5/14/86afbf52-b2f5-4f27-9c78-0e07bad5a3ce_9_BK_9447ba81-d01d-4286-8c5b-c623060c35ed.jpg",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/4/13/ec9dece1-2490-4042-ba72-c62a4d1b633a_2_AL1_694a4f3a-42ad-4132-bdba-fa63689e4d88.jpg",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/5/14/f4fba5e3-2b2c-4118-b36d-151af8789809_3_AL2_9cd9417e-f905-4f34-a39f-f46d496dbcaf.jpg",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/4/3/e86993f0-208c-4b4d-8dd6-9a36677d1830_4_AL3_2ed90540-8291-4c68-aad8-97659056b8f4.jpg",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/4/3/c75dfa25-e59f-49a2-9d47-7381572708cc_5_AL4_f004b9a3-787f-45fd-a982-27a66514dc4a.jpeg",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/4/3/1d28afc1-ba37-4a07-88d7-1e43c8d19a6d_7_AL6_b7ce6104-4f96-4673-890f-f9551e1095b5.jpg",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/4/3/c8b861e9-4207-48d3-b324-ea848b23c130_6_AL5_36917aa1-50a6-4d4b-ace4-c402598534bf.jpeg",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/4/3/1a5cff89-18b7-47d6-9ea0-ebaaa90dfc7f_9_AL8_52de7f9a-a98f-4d10-a314-22cdaed20859.jpg",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [],
+                                                "rating": {
+                                                    "value": "4.6",
+                                                    "valueColor": "positive",
+                                                    "count": "286",
+                                                    "backgroundColor": "#DFF9EE",
+                                                    "bgGradient": null,
+                                                    "ratingIconColor": "",
+                                                    "ratingCountTextColor": "",
+                                                    "ratingFontName": "FONT_NAME_INVALID",
+                                                    "ratingCountFontName": "FONT_NAME_INVALID"
+                                                },
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [],
+                                                "superCategory": "Pet Supplies",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            }
+                                        ],
+                                        "badges": [],
+                                        "source": "",
+                                        "analytics": {
+                                            "screenName": "",
+                                            "context": "{\"itemId\":\"XJBXADGBTM\",\"parentPid\":\"1VIUYZ3E9V\",\"slotAvailability\":true}",
+                                            "objectValue": "",
+                                            "impressionObjectName": "item-impression",
+                                            "clickObjectName": "click-item",
+                                            "attributionContext": "",
+                                            "extraFields": {
+                                                "skuAvailable": "true",
+                                                "storeIDflag": "PRIMARY"
+                                            },
+                                            "position": 0
+                                        },
+                                        "productId": "AQQ7J8FD2U",
+                                        "showQuantity": false,
+                                        "adTrackingContext": "",
+                                        "parentProductId": "CKWJ1Q2JNI",
+                                        "listingVariantInfo": null,
+                                        "imageBackground": null,
+                                        "viewSimilarCta": null,
+                                        "callouts": [],
+                                        "overlayImageText": "",
+                                        "type": "PRODUCT_TYPE_INVALID",
+                                        "itemCustomization": null
+                                    }
+                                ],
+                                "itemStyle": {
+                                    "width": {
+                                        "type": "TYPE_RELATIVE",
+                                        "value": 0.333,
+                                        "reference": "RELATIVE_DIMENSION_REFERENCE_CONTAINER_WIDTH"
+                                    },
+                                    "height": {
+                                        "type": "TYPE_RELATIVE",
+                                        "value": 1,
+                                        "reference": "RELATIVE_DIMENSION_REFERENCE_WIDTH"
+                                    }
+                                },
+                                "themedItemStyle": null,
+                                "themeType": "THEME_TYPE_INVALID",
+                                "variantAttributes": null,
+                                "macro": [],
+                                "anchorTag": null,
+                                "itemPlaceholder": null,
+                                "cta": null,
+                                "refreshConfig": null,
+                                "callout": null,
+                                "styleAttributes": null
+                            }
+                        },
+                        "footer": null,
+                        "meta": null,
+                        "analytics": {
+                            "screenName": "",
+                            "context": "{\"parentPid\":\"1VIUYZ3E9V\"}",
+                            "objectValue": "",
+                            "impressionObjectName": "impression-menu-widget",
+                            "clickObjectName": "click-cta",
+                            "attributionContext": "",
+                            "extraFields": {
+                                "collectionId": "95131",
+                                "widgetId": "271015"
+                            },
+                            "position": 0
+                        },
+                        "animation": null,
+                        "scrollAnchor": null,
+                        "frequencyCapping": null,
+                        "entityId": "271015",
+                        "entityType": "IM_WIDGET",
+                        "showArrow": false,
+                        "showScrollIndicator": false,
+                        "disableEntranceAnimation": false,
+                        "scrollIndicatorConfig": null,
+                        "exploreMore": null
+                    },
+                    "relevance": null
+                }
+            },
+            {
+                "card": {
+                    "card": {
+                        "@type": "type.googleapis.com/swiggy.im.v1.InfoCard",
+                        "title": "Seller Details",
+                        "description": "<p>Seller Name: Swinsta Ent Pvt Ltd - Dharampeth<br>FSSAI Number: 11525056000034<br>Address: Gf,CTS No. 135, Village Pandhrabodi, Nagpur, Maharashtra, 440010<br><br>Customer Care: instamart.support@swiggy.in</p>",
+                        "expand": true,
+                        "viewType": "VIEW_TYPE_OUTER",
+                        "analytics": null,
+                        "additionalInfo": [],
+                        "styling": null
+                    },
+                    "relevance": null
+                }
+            },
+            {
+                "card": {
+                    "card": {
+                        "@type": "type.googleapis.com/swiggy.im.v1.InfoCard",
+                        "title": "Other Information",
+                        "description": "<p>Country Of Origin: India. The Shelf life of this product is 305 days from the date of manufacture or packed by.The image(s) shown are representative of the actual product. While every effort has been made to maintain accurate and up to date product related content, it is recommended to read product labels, batch and manufacturing/packing details along with warnings and directions before using or consuming a packed product. For other products or any additional information, please contact the seller and in case you wish to contact the manufacturer/packer, the address mentioned on the product label should be used.</p>",
+                        "expand": true,
+                        "viewType": "VIEW_TYPE_OUTER",
+                        "analytics": null,
+                        "additionalInfo": [],
+                        "styling": null
+                    },
+                    "relevance": null
+                }
+            }
+        ],
+        "communication": null,
+        "firstOffsetRequest": true,
+        "ribbons": [],
+        "cacheExpiryTime": 300,
+        "nextFetch": 0,
+        "configs": {
+            "IM_PAGE_CONFIGS": {
+                "configInfo": [
+                    {
+                        "card": {
+                            "@type": "type.googleapis.com/swiggy.im.v1.PageConfigs",
+                            "serviceabilityStatus": "",
+                            "serviceabilityType": "",
+                            "layoutId": 31250,
+                            "podDetails": {
+                                "podId": "1397624",
+                                "cartConstraints": {
+                                    "maxAllowedItemCount": 200,
+                                    "maxAllowedWeightInGrams": 38000,
+                                    "maxAllowedVolumeInCc": 100000,
+                                    "bulkCartConstraints": {
+                                        "minItemCount": 200,
+                                        "minWeightInGrams": 15000
+                                    }
+                                },
+                                "priority": "PRIORITY_INVALID",
+                                "serviceabilityDetails": null,
+                                "bucketId": "",
+                                "itemFulfilmentPriority": 0
+                            },
+                            "podDetailsList": [
+                                {
+                                    "podId": "1397624",
+                                    "cartConstraints": {
+                                        "maxAllowedItemCount": 200,
+                                        "maxAllowedWeightInGrams": 38000,
+                                        "maxAllowedVolumeInCc": 100000,
+                                        "bulkCartConstraints": {
+                                            "minItemCount": 200,
+                                            "minWeightInGrams": 15000
+                                        }
+                                    },
+                                    "priority": "PRIORITY_PRIMARY",
+                                    "serviceabilityDetails": null,
+                                    "bucketId": "",
+                                    "itemFulfilmentPriority": 0
+                                }
+                            ],
+                            "discountInfo": null,
+                            "showImLauncherDialog": false,
+                            "metaInfo": "",
+                            "showAiSearchResults": false,
+                            "contextualDiscoveryWidgetShownOnSrp": false,
+                            "cartConstraints": {
+                                "maxAllowedItemCount": 200,
+                                "maxAllowedWeightInGrams": 38000,
+                                "maxAllowedVolumeInCc": 100000,
+                                "bulkCartConstraints": {
+                                    "minItemCount": 200,
+                                    "minWeightInGrams": 15000
+                                }
+                            },
+                            "featureFlags": null,
+                            "printDetails": null,
+                            "encodedLoyaltyCtx": "",
+                            "themeConfig": null,
+                            "widgetPaginationState": "",
+                            "userPassDetails": null,
+                            "eligibleForTobaccoHalfCard": false,
+                            "aiSearchEligible": false,
+                            "bxgyVersion": "BXGY_VERSION_INVALID"
+                        },
+                        "relevance": null
+                    }
+                ]
+            }
+        },
+        "hasFooter": false,
+        "encodedIrctcInfo": "",
+        "searchResultsOffset": "0",
+        "isOnboarded": false,
+        "poiType": "",
+        "analytics": null,
+        "requestId": "5dd92c9d-7331-4f67-97ca-4110dab7b058",
+        "statusCode": 0
+    },
+    "statusCode": 0
+}

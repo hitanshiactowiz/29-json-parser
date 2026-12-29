@@ -1,0 +1,2558 @@
+{
+    "data": {
+        "statusMessage": "",
+        "pageOffset": null,
+        "cards": [
+            {
+                "card": {
+                    "card": {
+                        "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.GridWidget",
+                        "header": null,
+                        "layout": {
+                            "rows": 1,
+                            "columns": 1,
+                            "horizontalScrollEnabled": false,
+                            "shouldSnap": false,
+                            "itemSpacing": 0,
+                            "lineSpacing": 0,
+                            "widgetPadding": null,
+                            "containerStyle": {
+                                "containerPadding": {
+                                    "left": 12,
+                                    "top": 0,
+                                    "right": 12,
+                                    "bottom": 18
+                                },
+                                "containerCornerRadius": null,
+                                "containerColor": "",
+                                "containerSeparatorConfig": null,
+                                "containerBackgroundGradient": null,
+                                "elevation": "ELEVATION_LEVEL_INVALID"
+                            },
+                            "viewPort": 0,
+                            "scrollBar": null,
+                            "autoScrollConfig": null,
+                            "separatorConfig": null,
+                            "backgroundColor": "",
+                            "widgetBorderStyle": null,
+                            "widgetTheme": null,
+                            "ordering": "ORDERING_INVALID",
+                            "dotScrollBar": null,
+                            "displayStyle": "",
+                            "backgroundAssetId": "",
+                            "pageScrollBar": null,
+                            "scrollAnimationType": "SCROLL_ANIMATION_TYPE_INVALID",
+                            "foregroundAsset": null,
+                            "isInfiniteScroll": false,
+                            "backgroundInfo": null,
+                            "gyroConfig": null,
+                            "customStyle": null,
+                            "arrowEnabled": false,
+                            "edgeToEdgeScroll": false
+                        },
+                        "id": "",
+                        "gridElements": {
+                            "infoWithStyle": {
+                                "@type": "type.googleapis.com/swiggy.im.v1.ItemCollectionCard",
+                                "viewType": "VIEW_TYPE_FULL_WIDTH",
+                                "items": [
+                                    {
+                                        "displayName": "Nature Fresh Atta",
+                                        "brand": "Nature Fresh",
+                                        "inStock": true,
+                                        "isAvail": true,
+                                        "variations": [
+                                            {
+                                                "skuId": "K99U0GFDK5",
+                                                "spinId": "JJIQB0IYK1",
+                                                "quantityDescription": "5 kg",
+                                                "displayName": "Nature Fresh Atta",
+                                                "brandName": "Nature Fresh",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/CIW/2026/9/1/059297ba-6bf7-42ce-8f1c-e02ae11bc664_6945_1.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/9/1/537e7fc8-963c-437a-934e-9b6e80e6bf55_6945_2.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/9/1/c60c060c-cfe6-42a9-a423-5a154aabde02_6945_3.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/9/1/3b2ef33a-8c7a-4709-9f7e-429c59bfea1c_6945_4.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/9/1/dd03b1c2-87d6-4dd2-a278-ef6c3ebcba42_6945_5.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/9/1/d94a969e-fc81-4c0a-adea-e05c8c7299ec_6945_6.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/9/1/ecaf34ca-76aa-4e1d-bca3-ac33015b6abe_6945_7.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/9/1/39e05869-6007-414f-bd86-0e64d3d32ca6_6945_8.png"
+                                                ],
+                                                "listingVariant": true,
+                                                "superSaver": false,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "275",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "247",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "28",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "10% OFF",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": [
+                                                            {
+                                                                "text": "10% OFF",
+                                                                "textColor": "colorPositive"
+                                                            }
+                                                        ]
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Atta",
+                                                "dimensions": {
+                                                    "lengthInCm": 42,
+                                                    "widthInCm": 28,
+                                                    "heightInCm": 9,
+                                                    "volumeInCc": 10584
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 6,
+                                                    "quantityLimitBreachedMessage": "Only 6 unit(s) of this item can be added per order."
+                                                },
+                                                "inventory": {
+                                                    "inStock": true,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 5000,
+                                                "volumetricWeight": 0,
+                                                "subCategoryType": "Wheat Atta",
+                                                "secondaryQuantityDescription": "",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "Superior MP Atta",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/9/1/059297ba-6bf7-42ce-8f1c-e02ae11bc664_6945_1.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/9/1/537e7fc8-963c-437a-934e-9b6e80e6bf55_6945_2.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/9/1/c60c060c-cfe6-42a9-a423-5a154aabde02_6945_3.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/9/1/3b2ef33a-8c7a-4709-9f7e-429c59bfea1c_6945_4.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/9/1/dd03b1c2-87d6-4dd2-a278-ef6c3ebcba42_6945_5.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/9/1/d94a969e-fc81-4c0a-adea-e05c8c7299ec_6945_6.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/9/1/ecaf34ca-76aa-4e1d-bca3-ac33015b6abe_6945_7.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/9/1/39e05869-6007-414f-bd86-0e64d3d32ca6_6945_8.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [],
+                                                "rating": {
+                                                    "value": "4.5",
+                                                    "valueColor": "positive",
+                                                    "count": "35.8k",
+                                                    "backgroundColor": "#DFF9EE",
+                                                    "bgGradient": null,
+                                                    "ratingIconColor": "",
+                                                    "ratingCountTextColor": "",
+                                                    "ratingFontName": "FONT_NAME_INVALID",
+                                                    "ratingCountFontName": "FONT_NAME_INVALID"
+                                                },
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [
+                                                    {
+                                                        "type": "OFFER_TYPE_PAYMENT_OFFER",
+                                                        "text": "\u20b9125 OFF",
+                                                        "subText": "Payment Offers",
+                                                        "textColor": "text_color_highest_emphasis",
+                                                        "subTextColor": "text_color_low_emphasis",
+                                                        "offerValue": "125",
+                                                        "icons": [
+                                                            "InstamartAssets/J&K%20Bank%20(400x400)%20Logo.png",
+                                                            "InstamartAssets/ZET-(400-x-400)-Logo.png"
+                                                        ],
+                                                        "cta": {
+                                                            "link": "https://webviews.swiggy.com/portal-static-page/emi_details/?spin_id=JJIQB0IYK1&pod_id=1397624&item_type=ITEM_TYPE_PAYMENT_OFFER",
+                                                            "text": "",
+                                                            "type": "",
+                                                            "metaInfo": null,
+                                                            "subtext": "",
+                                                            "disabledText": "",
+                                                            "additionalInfo": null,
+                                                            "strikethroughText": "",
+                                                            "tooltip": null,
+                                                            "dlsType": "",
+                                                            "analytics": null,
+                                                            "creativeId": "",
+                                                            "variant": "",
+                                                            "showText": false
+                                                        },
+                                                        "additionalInfo": null
+                                                    },
+                                                    {
+                                                        "type": "OFFER_TYPE_CARD_CASHBACK",
+                                                        "text": "Get up to {{10%}} cashback with <b>Swiggy HDFC Bank Cards</b>",
+                                                        "subText": "",
+                                                        "textColor": "text_high_emphasis",
+                                                        "subTextColor": "positive",
+                                                        "offerValue": "",
+                                                        "icons": [
+                                                            "InstamartAssets/Cards%20(2).png"
+                                                        ],
+                                                        "cta": {
+                                                            "link": "swiggy://webviewV2?pushScreen=true&webview_url=https://webviews.swiggy.com/orange-card/application_start/",
+                                                            "text": "",
+                                                            "type": "",
+                                                            "metaInfo": null,
+                                                            "subtext": "",
+                                                            "disabledText": "",
+                                                            "additionalInfo": null,
+                                                            "strikethroughText": "",
+                                                            "tooltip": null,
+                                                            "dlsType": "",
+                                                            "analytics": null,
+                                                            "creativeId": "",
+                                                            "variant": "",
+                                                            "showText": false
+                                                        },
+                                                        "additionalInfo": {
+                                                            "text": "Swiggy HDFC Bank Card",
+                                                            "textColor": "",
+                                                            "backgroundColor": "",
+                                                            "offerValue": ""
+                                                        }
+                                                    }
+                                                ],
+                                                "superCategory": "Atta, Rice and Dals",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            }
+                                        ],
+                                        "badges": [],
+                                        "source": "",
+                                        "analytics": {
+                                            "screenName": "",
+                                            "context": "{\"itemId\":\"K99U0GFDK5\",\"slotAvailability\":true}",
+                                            "objectValue": "",
+                                            "impressionObjectName": "item-impression",
+                                            "clickObjectName": "click-item",
+                                            "attributionContext": "",
+                                            "extraFields": {
+                                                "skuAvailable": "true",
+                                                "storeIDflag": "PRIMARY"
+                                            },
+                                            "position": 0
+                                        },
+                                        "productId": "9I9ERD1O50",
+                                        "showQuantity": false,
+                                        "adTrackingContext": "",
+                                        "parentProductId": "UWB3BGJLQ5",
+                                        "listingVariantInfo": null,
+                                        "imageBackground": null,
+                                        "viewSimilarCta": null,
+                                        "callouts": [],
+                                        "overlayImageText": "",
+                                        "type": "PRODUCT_TYPE_INVALID",
+                                        "itemCustomization": null
+                                    }
+                                ],
+                                "itemStyle": {
+                                    "width": {
+                                        "type": "TYPE_RELATIVE",
+                                        "value": 0.5,
+                                        "reference": "RELATIVE_DIMENSION_REFERENCE_DEVICE_WIDTH"
+                                    },
+                                    "height": {
+                                        "type": "TYPE_ABSOLUTE",
+                                        "value": 255,
+                                        "reference": "RELATIVE_DIMENSION_REFERENCE_INVALID"
+                                    }
+                                },
+                                "themedItemStyle": null,
+                                "themeType": "THEME_TYPE_INVALID",
+                                "variantAttributes": null,
+                                "macro": [],
+                                "anchorTag": null,
+                                "itemPlaceholder": null,
+                                "cta": {
+                                    "link": "swiggy://stores/instamart/collection-listing?collectionId=428607&custom_back=true&brand=Nature%20Fresh",
+                                    "text": "Explore all Nature Fresh items",
+                                    "type": "DEEPLINK",
+                                    "metaInfo": null,
+                                    "subtext": "",
+                                    "disabledText": "",
+                                    "additionalInfo": null,
+                                    "strikethroughText": "",
+                                    "tooltip": null,
+                                    "dlsType": "",
+                                    "analytics": {
+                                        "screenName": "",
+                                        "context": "{}",
+                                        "objectValue": "",
+                                        "impressionObjectName": "impression-menu-widget",
+                                        "clickObjectName": "click-cta",
+                                        "attributionContext": "",
+                                        "extraFields": {
+                                            "collectionId": "428607",
+                                            "widgetId": "271014",
+                                            "widgetIdentifier": "BRAND_CTA"
+                                        },
+                                        "position": 0
+                                    },
+                                    "creativeId": "",
+                                    "variant": "",
+                                    "showText": false
+                                },
+                                "refreshConfig": null,
+                                "callout": null,
+                                "styleAttributes": null
+                            }
+                        },
+                        "footer": null,
+                        "meta": null,
+                        "analytics": {
+                            "screenName": "",
+                            "context": "",
+                            "objectValue": "",
+                            "impressionObjectName": "",
+                            "clickObjectName": "",
+                            "attributionContext": "",
+                            "extraFields": {},
+                            "position": 0
+                        },
+                        "animation": null,
+                        "scrollAnchor": null,
+                        "frequencyCapping": null,
+                        "entityId": "",
+                        "entityType": "",
+                        "showArrow": false,
+                        "showScrollIndicator": false,
+                        "disableEntranceAnimation": false,
+                        "scrollIndicatorConfig": null,
+                        "exploreMore": null
+                    },
+                    "relevance": null
+                }
+            },
+            {
+                "card": {
+                    "card": {
+                        "@type": "type.googleapis.com/swiggy.im.v1.TabularCard",
+                        "title": "Highlights",
+                        "content": {
+                            "K99U0GFDK5": {
+                                "lineItems": [
+                                    {
+                                        "title": "Allergen Information",
+                                        "description": "Contains Wheat"
+                                    },
+                                    {
+                                        "title": "Box Contents",
+                                        "description": "1 x Shuddh Chakki Atta"
+                                    },
+                                    {
+                                        "title": "Pack Size",
+                                        "description": "5 kg"
+                                    },
+                                    {
+                                        "title": "Product Type",
+                                        "description": "Atta"
+                                    },
+                                    {
+                                        "title": "Source",
+                                        "description": "India"
+                                    },
+                                    {
+                                        "title": "Speciality",
+                                        "description": "0% Maida"
+                                    },
+                                    {
+                                        "title": "Shelf Life (in days)",
+                                        "description": "92"
+                                    },
+                                    {
+                                        "title": "Expiry Date",
+                                        "description": "29 January 2027"
+                                    }
+                                ]
+                            }
+                        },
+                        "expand": true,
+                        "analytics": null
+                    },
+                    "relevance": null
+                }
+            },
+            {
+                "card": {
+                    "card": {
+                        "@type": "type.googleapis.com/swiggy.im.v1.InfoCard",
+                        "title": "Nutritional Information",
+                        "description": "<ul> \n<li>Calories: 380 kcal</li> \n<li>Sodium: 5 mg</li> \n<li>Potassium: 0 mg</li> \n<li>Total fat: 0 g</li> \n<li>Saturated fat: 0 g</li> \n<li>Polyunsaturated fat: 2 g</li> \n<li>Monounsaturated fat: 0 g</li> \n<li>Trans fat: 0 g</li> \n<li>Sugars: 0 g</li> \n<li>Dietary fiber: 13 g</li> \n<li>Total carbs: 82 g</li> \n<li>Protein: 12 g</li> \n<li>Cholesterol: 0 mg</li> \n</ul>",
+                        "expand": true,
+                        "viewType": "VIEW_TYPE_INNER",
+                        "analytics": null,
+                        "additionalInfo": [],
+                        "styling": null
+                    },
+                    "relevance": null
+                }
+            },
+            {
+                "card": {
+                    "card": {
+                        "@type": "type.googleapis.com/swiggy.im.v1.InfoCard",
+                        "title": "Description",
+                        "description": "<p>Product pack images displayed on this website are intended for reference only and may not accurately reflect the current packaging of the product. The brand owner reserves the right to change, modify, update, or revise product packaging, labeling, artwork, product information, and other visual elements at any time in order to comply with applicable laws, regulations, industry standards, or business requirements, without prior notice.</p>",
+                        "expand": true,
+                        "viewType": "VIEW_TYPE_INNER",
+                        "analytics": null,
+                        "additionalInfo": [],
+                        "styling": null
+                    },
+                    "relevance": null
+                }
+            },
+            {
+                "card": {
+                    "card": {
+                        "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.GridWidget",
+                        "header": {
+                            "title": "Similar Products",
+                            "subtitle": "",
+                            "action": null,
+                            "imageId": "",
+                            "headerStyling": {
+                                "padding": {
+                                    "left": 16,
+                                    "top": 12,
+                                    "right": 16,
+                                    "bottom": 0
+                                },
+                                "titleSize": 0,
+                                "subtitleSize": 0,
+                                "titleColor": "text_color_high_emphasis",
+                                "subtitleColor": "",
+                                "titleFontName": "FONT_NAME_SUBHEADING2_NEUTRAL_BOLD",
+                                "subtitleTopPadding": 0,
+                                "imageStyle": null,
+                                "showSeparator": false,
+                                "subtitleFontName": "FONT_NAME_INVALID",
+                                "colorMap": {},
+                                "gradientStyle": null,
+                                "alignment": "ALIGNMENT_INVALID"
+                            },
+                            "leadingText": "",
+                            "visibility": false,
+                            "tooltip": "",
+                            "analytics": null,
+                            "collapseConfig": null,
+                            "secondaryAction": null,
+                            "shareCta": null,
+                            "isBackNavigation": false,
+                            "chevronHidden": false,
+                            "subtitlePrefixIcon": "",
+                            "hideHeader": false,
+                            "subtitleV2": "",
+                            "headerIconSize": "",
+                            "headerIconId": "",
+                            "mediaConfig": null,
+                            "sectionIntro": null,
+                            "subtitleSuffixIcon": "",
+                            "titleSuffixIconId": "",
+                            "isClickable": false
+                        },
+                        "layout": {
+                            "rows": 1,
+                            "columns": 6,
+                            "horizontalScrollEnabled": true,
+                            "shouldSnap": false,
+                            "itemSpacing": 8,
+                            "lineSpacing": 0,
+                            "widgetPadding": null,
+                            "containerStyle": {
+                                "containerPadding": {
+                                    "left": 16,
+                                    "top": 12,
+                                    "right": 16,
+                                    "bottom": 12
+                                },
+                                "containerCornerRadius": null,
+                                "containerColor": "",
+                                "containerSeparatorConfig": null,
+                                "containerBackgroundGradient": null,
+                                "elevation": "ELEVATION_LEVEL_INVALID"
+                            },
+                            "viewPort": 0,
+                            "scrollBar": null,
+                            "autoScrollConfig": null,
+                            "separatorConfig": null,
+                            "backgroundColor": "",
+                            "widgetBorderStyle": null,
+                            "widgetTheme": null,
+                            "ordering": "ORDERING_INVALID",
+                            "dotScrollBar": null,
+                            "displayStyle": "",
+                            "backgroundAssetId": "",
+                            "pageScrollBar": null,
+                            "scrollAnimationType": "SCROLL_ANIMATION_TYPE_INVALID",
+                            "foregroundAsset": null,
+                            "isInfiniteScroll": false,
+                            "backgroundInfo": null,
+                            "gyroConfig": null,
+                            "customStyle": null,
+                            "arrowEnabled": false,
+                            "edgeToEdgeScroll": false
+                        },
+                        "id": "271015",
+                        "gridElements": {
+                            "infoWithStyle": {
+                                "@type": "type.googleapis.com/swiggy.im.v1.ItemCollectionCard",
+                                "viewType": "VIEW_TYPE_OPEN_ITEM_COLLECTION_V3",
+                                "items": [
+                                    {
+                                        "displayName": "Nature Fresh Atta",
+                                        "brand": "Nature Fresh",
+                                        "inStock": true,
+                                        "isAvail": true,
+                                        "variations": [
+                                            {
+                                                "skuId": "L7OTCU3VUR",
+                                                "spinId": "QUKJ4XVPVM",
+                                                "quantityDescription": "10 kg",
+                                                "displayName": "Nature Fresh Atta",
+                                                "brandName": "Nature Fresh",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/CIW/2026/9/1/fa07db56-dcf4-488d-abde-1cd5fc5ee598_72242_1.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/9/1/b86888a7-718c-455a-b8a4-d32da6dd0f4f_72242_2.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/9/1/0befd128-7a7c-42f8-aec1-fd49e093afa6_72242_3.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/9/1/5add8a54-6000-4e1c-8dbc-3455152882a4_72242_4.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/9/1/82df3fba-bc07-47b7-a38b-41628131dc07_72242_5.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/9/1/cbdf451e-f3f4-4153-93c7-36d0484d3aeb_72242_6.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/9/1/31c14235-007f-4c5c-865c-7eba393ea741_72242_7.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/9/1/ec5b177a-f46a-4479-a3fc-505b43b3d13c_72242_8.png"
+                                                ],
+                                                "listingVariant": true,
+                                                "superSaver": false,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "530",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "495",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "35",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "6% OFF",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": [
+                                                            {
+                                                                "text": "6% OFF",
+                                                                "textColor": "colorPositive"
+                                                            }
+                                                        ]
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Atta",
+                                                "dimensions": {
+                                                    "lengthInCm": 20000,
+                                                    "widthInCm": 1,
+                                                    "heightInCm": 1,
+                                                    "volumeInCc": 20000
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 2,
+                                                    "quantityLimitBreachedMessage": "Only 2 unit(s) of this item can be added per order."
+                                                },
+                                                "inventory": {
+                                                    "inStock": true,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 10000,
+                                                "volumetricWeight": 0,
+                                                "subCategoryType": "Wheat Atta",
+                                                "secondaryQuantityDescription": "",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "MP wheat atta for soft and fluffy rotis",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/9/1/fa07db56-dcf4-488d-abde-1cd5fc5ee598_72242_1.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/9/1/b86888a7-718c-455a-b8a4-d32da6dd0f4f_72242_2.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/9/1/0befd128-7a7c-42f8-aec1-fd49e093afa6_72242_3.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/9/1/5add8a54-6000-4e1c-8dbc-3455152882a4_72242_4.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/9/1/82df3fba-bc07-47b7-a38b-41628131dc07_72242_5.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/9/1/cbdf451e-f3f4-4153-93c7-36d0484d3aeb_72242_6.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/9/1/31c14235-007f-4c5c-865c-7eba393ea741_72242_7.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/9/1/ec5b177a-f46a-4479-a3fc-505b43b3d13c_72242_8.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [],
+                                                "rating": {
+                                                    "value": "4.5",
+                                                    "valueColor": "positive",
+                                                    "count": "15.4k",
+                                                    "backgroundColor": "#DFF9EE",
+                                                    "bgGradient": null,
+                                                    "ratingIconColor": "",
+                                                    "ratingCountTextColor": "",
+                                                    "ratingFontName": "FONT_NAME_INVALID",
+                                                    "ratingCountFontName": "FONT_NAME_INVALID"
+                                                },
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [],
+                                                "superCategory": "Atta, Rice and Dals",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            }
+                                        ],
+                                        "badges": [],
+                                        "source": "",
+                                        "analytics": {
+                                            "screenName": "",
+                                            "context": "{\"itemId\":\"L7OTCU3VUR\",\"parentPid\":\"9I9ERD1O50\",\"slotAvailability\":true}",
+                                            "objectValue": "",
+                                            "impressionObjectName": "item-impression",
+                                            "clickObjectName": "click-item",
+                                            "attributionContext": "",
+                                            "extraFields": {
+                                                "skuAvailable": "true",
+                                                "storeIDflag": "PRIMARY"
+                                            },
+                                            "position": 0
+                                        },
+                                        "productId": "R72SU47ZIC",
+                                        "showQuantity": false,
+                                        "adTrackingContext": "",
+                                        "parentProductId": "4JHQYOSVV9",
+                                        "listingVariantInfo": null,
+                                        "imageBackground": null,
+                                        "viewSimilarCta": null,
+                                        "callouts": [],
+                                        "overlayImageText": "",
+                                        "type": "PRODUCT_TYPE_INVALID",
+                                        "itemCustomization": null
+                                    },
+                                    {
+                                        "displayName": "Better Nutrition Biofortified Wheat Atta | Iron & Zinc",
+                                        "brand": "BETTER NUTRITION",
+                                        "inStock": true,
+                                        "isAvail": true,
+                                        "variations": [
+                                            {
+                                                "skuId": "8B64GWPA8G",
+                                                "spinId": "6C3Z2FTRDX",
+                                                "quantityDescription": "5 kg x 2",
+                                                "displayName": "Better Nutrition Biofortified Wheat Atta | Iron & Zinc",
+                                                "brandName": "BETTER NUTRITION",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/ciw/2026/10/12/2f728248-85d4-4df1-9222-3811faa2689b_1_8cde3893-5699-4409-88a5-de2da047b82b.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/4/22/b9531ff7-cd68-4855-a8f2-796a7b86cb4e_783201_1.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/4/22/96194560-38a3-4727-823b-e9ce5881ddad_783201_2.png",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/10/12/88c1f76a-1f1d-4b39-a5cd-1a197cca1c1b_5111_782019dd-dbf9-41e1-8b01-e63395a248a4.png",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/10/12/b4a00ced-2d16-416f-ae4f-0f53586e477e_5112_96677385-6f2a-4fae-9295-54d34dba77f6.png",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/10/12/7f5795cf-a8f6-43b8-b5af-f128291706bd_5098_AL2_5e73b120-e4a1-4a19-8e3d-e921fe214d49.png",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/10/12/49a2b817-0327-4411-ab60-b5cd3943d021_5114_8c2f11b5-d60b-4caa-9be8-284da1a53303.png",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/10/12/85800836-d6e7-478e-8fbd-480c076bf199_5115_a2f10961-cc68-4365-99fa-45fc4a29c085.png",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/10/12/64fc0fde-344f-44cd-a8d8-836f581f8959_5116_c33baaf4-c64c-4101-b328-f770c255aa6b.png",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/10/12/06a2d1aa-c249-474f-823c-40e088302fde_5118_fb43cc06-0897-4dcb-ae0b-6662d5908df8.png",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/10/12/d01648a2-5171-4546-96be-dae67a2f19fa_5119_7a744a43-eb3f-475a-bac8-51b819ba4dbd.png",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/10/12/660db860-2636-4857-8712-6dbec897746f_p_ef15822c-7b9e-448e-a72f-0c2a235621e5.png"
+                                                ],
+                                                "listingVariant": false,
+                                                "superSaver": true,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "1000",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "890",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "89/kg",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "110",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "11% OFF",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": [
+                                                            {
+                                                                "text": "11% OFF",
+                                                                "textColor": "colorPositive"
+                                                            }
+                                                        ]
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Atta",
+                                                "dimensions": {
+                                                    "lengthInCm": 36,
+                                                    "widthInCm": 52,
+                                                    "heightInCm": 8,
+                                                    "volumeInCc": 14976
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 1,
+                                                    "quantityLimitBreachedMessage": "That\u2019s all we have in stock at the moment!"
+                                                },
+                                                "inventory": {
+                                                    "inStock": true,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 10000,
+                                                "volumetricWeight": 0,
+                                                "subCategoryType": "Wheat Atta",
+                                                "secondaryQuantityDescription": "",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "Nutrient-rich bio-fortified wheat flour",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/10/12/2f728248-85d4-4df1-9222-3811faa2689b_1_8cde3893-5699-4409-88a5-de2da047b82b.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/4/22/b9531ff7-cd68-4855-a8f2-796a7b86cb4e_783201_1.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/4/22/96194560-38a3-4727-823b-e9ce5881ddad_783201_2.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/10/12/88c1f76a-1f1d-4b39-a5cd-1a197cca1c1b_5111_782019dd-dbf9-41e1-8b01-e63395a248a4.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/10/12/b4a00ced-2d16-416f-ae4f-0f53586e477e_5112_96677385-6f2a-4fae-9295-54d34dba77f6.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/10/12/7f5795cf-a8f6-43b8-b5af-f128291706bd_5098_AL2_5e73b120-e4a1-4a19-8e3d-e921fe214d49.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/10/12/49a2b817-0327-4411-ab60-b5cd3943d021_5114_8c2f11b5-d60b-4caa-9be8-284da1a53303.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/10/12/85800836-d6e7-478e-8fbd-480c076bf199_5115_a2f10961-cc68-4365-99fa-45fc4a29c085.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/10/12/64fc0fde-344f-44cd-a8d8-836f581f8959_5116_c33baaf4-c64c-4101-b328-f770c255aa6b.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/10/12/06a2d1aa-c249-474f-823c-40e088302fde_5118_fb43cc06-0897-4dcb-ae0b-6662d5908df8.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/10/12/d01648a2-5171-4546-96be-dae67a2f19fa_5119_7a744a43-eb3f-475a-bac8-51b819ba4dbd.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/10/12/660db860-2636-4857-8712-6dbec897746f_p_ef15822c-7b9e-448e-a72f-0c2a235621e5.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [],
+                                                "rating": {
+                                                    "value": "4.3",
+                                                    "valueColor": "positive",
+                                                    "count": "552",
+                                                    "backgroundColor": "#DFF9EE",
+                                                    "bgGradient": null,
+                                                    "ratingIconColor": "",
+                                                    "ratingCountTextColor": "",
+                                                    "ratingFontName": "FONT_NAME_INVALID",
+                                                    "ratingCountFontName": "FONT_NAME_INVALID"
+                                                },
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [],
+                                                "superCategory": "Atta, Rice and Dals",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            },
+                                            {
+                                                "skuId": "Y46SIQ7QUO",
+                                                "spinId": "02VHRB80M2",
+                                                "quantityDescription": "5 kg",
+                                                "displayName": "Better Nutrition Biofortified Wheat Atta | Iron & Zinc",
+                                                "brandName": "BETTER NUTRITION",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/ciw/2026/10/12/2f728248-85d4-4df1-9222-3811faa2689b_1_8cde3893-5699-4409-88a5-de2da047b82b.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/4/22/b9531ff7-cd68-4855-a8f2-796a7b86cb4e_783201_1.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2026/4/22/96194560-38a3-4727-823b-e9ce5881ddad_783201_2.png",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/10/12/88c1f76a-1f1d-4b39-a5cd-1a197cca1c1b_5111_782019dd-dbf9-41e1-8b01-e63395a248a4.png",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/10/12/b4a00ced-2d16-416f-ae4f-0f53586e477e_5112_96677385-6f2a-4fae-9295-54d34dba77f6.png",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/10/12/7f5795cf-a8f6-43b8-b5af-f128291706bd_5098_AL2_5e73b120-e4a1-4a19-8e3d-e921fe214d49.png",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/10/12/49a2b817-0327-4411-ab60-b5cd3943d021_5114_8c2f11b5-d60b-4caa-9be8-284da1a53303.png",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/10/12/85800836-d6e7-478e-8fbd-480c076bf199_5115_a2f10961-cc68-4365-99fa-45fc4a29c085.png",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/10/12/64fc0fde-344f-44cd-a8d8-836f581f8959_5116_c33baaf4-c64c-4101-b328-f770c255aa6b.png",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/10/12/06a2d1aa-c249-474f-823c-40e088302fde_5118_fb43cc06-0897-4dcb-ae0b-6662d5908df8.png",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/10/12/d01648a2-5171-4546-96be-dae67a2f19fa_5119_7a744a43-eb3f-475a-bac8-51b819ba4dbd.png",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/10/12/660db860-2636-4857-8712-6dbec897746f_p_ef15822c-7b9e-448e-a72f-0c2a235621e5.png"
+                                                ],
+                                                "listingVariant": true,
+                                                "superSaver": false,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "500",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "450",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "90/kg",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "50",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "10% OFF",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": [
+                                                            {
+                                                                "text": "10% OFF",
+                                                                "textColor": "colorPositive"
+                                                            }
+                                                        ]
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Atta",
+                                                "dimensions": {
+                                                    "lengthInCm": 36,
+                                                    "widthInCm": 26,
+                                                    "heightInCm": 8,
+                                                    "volumeInCc": 7488
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 2,
+                                                    "quantityLimitBreachedMessage": "That\u2019s all we have in stock at the moment!"
+                                                },
+                                                "inventory": {
+                                                    "inStock": true,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 5000,
+                                                "volumetricWeight": 0,
+                                                "subCategoryType": "Wheat Atta",
+                                                "secondaryQuantityDescription": "",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "Nutrient-rich bio-fortified wheat flour",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/10/12/2f728248-85d4-4df1-9222-3811faa2689b_1_8cde3893-5699-4409-88a5-de2da047b82b.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/4/22/b9531ff7-cd68-4855-a8f2-796a7b86cb4e_783201_1.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2026/4/22/96194560-38a3-4727-823b-e9ce5881ddad_783201_2.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/10/12/88c1f76a-1f1d-4b39-a5cd-1a197cca1c1b_5111_782019dd-dbf9-41e1-8b01-e63395a248a4.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/10/12/b4a00ced-2d16-416f-ae4f-0f53586e477e_5112_96677385-6f2a-4fae-9295-54d34dba77f6.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/10/12/7f5795cf-a8f6-43b8-b5af-f128291706bd_5098_AL2_5e73b120-e4a1-4a19-8e3d-e921fe214d49.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/10/12/49a2b817-0327-4411-ab60-b5cd3943d021_5114_8c2f11b5-d60b-4caa-9be8-284da1a53303.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/10/12/85800836-d6e7-478e-8fbd-480c076bf199_5115_a2f10961-cc68-4365-99fa-45fc4a29c085.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/10/12/64fc0fde-344f-44cd-a8d8-836f581f8959_5116_c33baaf4-c64c-4101-b328-f770c255aa6b.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/10/12/06a2d1aa-c249-474f-823c-40e088302fde_5118_fb43cc06-0897-4dcb-ae0b-6662d5908df8.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/10/12/d01648a2-5171-4546-96be-dae67a2f19fa_5119_7a744a43-eb3f-475a-bac8-51b819ba4dbd.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/10/12/660db860-2636-4857-8712-6dbec897746f_p_ef15822c-7b9e-448e-a72f-0c2a235621e5.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [],
+                                                "rating": {
+                                                    "value": "4.3",
+                                                    "valueColor": "positive",
+                                                    "count": "552",
+                                                    "backgroundColor": "#DFF9EE",
+                                                    "bgGradient": null,
+                                                    "ratingIconColor": "",
+                                                    "ratingCountTextColor": "",
+                                                    "ratingFontName": "FONT_NAME_INVALID",
+                                                    "ratingCountFontName": "FONT_NAME_INVALID"
+                                                },
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [],
+                                                "superCategory": "Atta, Rice and Dals",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            }
+                                        ],
+                                        "badges": [],
+                                        "source": "",
+                                        "analytics": {
+                                            "screenName": "",
+                                            "context": "{\"itemId\":\"Y46SIQ7QUO\",\"parentPid\":\"9I9ERD1O50\",\"slotAvailability\":true}",
+                                            "objectValue": "",
+                                            "impressionObjectName": "item-impression",
+                                            "clickObjectName": "click-item",
+                                            "attributionContext": "",
+                                            "extraFields": {
+                                                "skuAvailable": "true",
+                                                "storeIDflag": "PRIMARY"
+                                            },
+                                            "position": 0
+                                        },
+                                        "productId": "T4IO8VMQ9N",
+                                        "showQuantity": false,
+                                        "adTrackingContext": "",
+                                        "parentProductId": "E6S8DRVRQQ",
+                                        "listingVariantInfo": null,
+                                        "imageBackground": null,
+                                        "viewSimilarCta": null,
+                                        "callouts": [],
+                                        "overlayImageText": "",
+                                        "type": "PRODUCT_TYPE_INVALID",
+                                        "itemCustomization": null
+                                    },
+                                    {
+                                        "displayName": "Aeroplane Chakki Fresh Atta",
+                                        "brand": "Aeroplane Rice",
+                                        "inStock": true,
+                                        "isAvail": true,
+                                        "variations": [
+                                            {
+                                                "skuId": "466BCFHAWO",
+                                                "spinId": "JO3GCW9DVA",
+                                                "quantityDescription": "5 kg",
+                                                "displayName": "Aeroplane Chakki Fresh Atta",
+                                                "brandName": "Aeroplane Rice",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/ciw/2025/12/16/e33f0976-f281-4565-8750-62c805ca301b_JO3GCW9DVA_MN_15122025.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2025/1/13/ffcb7b7b-047e-4368-bed1-51931a5d4af4_672947_2.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2025/1/13/1f9438f5-ee81-416e-bcec-2450b832ecc4_672947_3.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2025/1/13/ed2f0770-6d81-4f6d-a612-311c149ad478_672947_4.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2025/1/13/855d2826-2656-42ec-96a4-dba9d63d7236_672947_5.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2025/1/13/1042aa0a-8b91-4c5f-bb7a-2cf7718986de_672947_6.png"
+                                                ],
+                                                "listingVariant": true,
+                                                "superSaver": false,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "325",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "205",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "120",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "36% OFF",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": [
+                                                            {
+                                                                "text": "36% OFF",
+                                                                "textColor": "colorPositive"
+                                                            }
+                                                        ]
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Atta",
+                                                "dimensions": {
+                                                    "lengthInCm": 25,
+                                                    "widthInCm": 10,
+                                                    "heightInCm": 40,
+                                                    "volumeInCc": 10000
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 1,
+                                                    "quantityLimitBreachedMessage": "That\u2019s all we have in stock at the moment!"
+                                                },
+                                                "inventory": {
+                                                    "inStock": true,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 5000,
+                                                "volumetricWeight": 0,
+                                                "subCategoryType": "Wheat Atta",
+                                                "secondaryQuantityDescription": "",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "Stone-ground wheat flour for soft rotis",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2025/12/16/e33f0976-f281-4565-8750-62c805ca301b_JO3GCW9DVA_MN_15122025.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2025/1/13/ffcb7b7b-047e-4368-bed1-51931a5d4af4_672947_2.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2025/1/13/1f9438f5-ee81-416e-bcec-2450b832ecc4_672947_3.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2025/1/13/ed2f0770-6d81-4f6d-a612-311c149ad478_672947_4.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2025/1/13/855d2826-2656-42ec-96a4-dba9d63d7236_672947_5.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2025/1/13/1042aa0a-8b91-4c5f-bb7a-2cf7718986de_672947_6.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [],
+                                                "rating": {
+                                                    "value": "4.3",
+                                                    "valueColor": "positive",
+                                                    "count": "3.2k",
+                                                    "backgroundColor": "#DFF9EE",
+                                                    "bgGradient": null,
+                                                    "ratingIconColor": "",
+                                                    "ratingCountTextColor": "",
+                                                    "ratingFontName": "FONT_NAME_INVALID",
+                                                    "ratingCountFontName": "FONT_NAME_INVALID"
+                                                },
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [],
+                                                "superCategory": "Atta, Rice and Dals",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            }
+                                        ],
+                                        "badges": [],
+                                        "source": "",
+                                        "analytics": {
+                                            "screenName": "",
+                                            "context": "{\"itemId\":\"466BCFHAWO\",\"parentPid\":\"9I9ERD1O50\",\"slotAvailability\":true}",
+                                            "objectValue": "",
+                                            "impressionObjectName": "item-impression",
+                                            "clickObjectName": "click-item",
+                                            "attributionContext": "",
+                                            "extraFields": {
+                                                "skuAvailable": "true",
+                                                "storeIDflag": "PRIMARY"
+                                            },
+                                            "position": 0
+                                        },
+                                        "productId": "H5FWJ4CO4N",
+                                        "showQuantity": false,
+                                        "adTrackingContext": "",
+                                        "parentProductId": "C66K8N87NJ",
+                                        "listingVariantInfo": null,
+                                        "imageBackground": null,
+                                        "viewSimilarCta": null,
+                                        "callouts": [],
+                                        "overlayImageText": "",
+                                        "type": "PRODUCT_TYPE_INVALID",
+                                        "itemCustomization": null
+                                    },
+                                    {
+                                        "displayName": "Fortune Chakki Fresh Atta",
+                                        "brand": "Fortune",
+                                        "inStock": true,
+                                        "isAvail": true,
+                                        "variations": [
+                                            {
+                                                "skuId": "YCHIRGCJ0V",
+                                                "spinId": "QP61AMSPCJ",
+                                                "quantityDescription": "10 kg x 2",
+                                                "displayName": "Fortune Chakki Fresh Atta",
+                                                "brandName": "Fortune",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/CIW/2025/12/22/0002952f-af10-4078-ae52-72317a4c3bb4_10774_1.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2025/12/22/c7b8e081-d008-4415-a8cb-406b31810d10_10774_2.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2025/12/22/20181095-9063-4e10-95ad-83e13257df3b_10774_3.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2025/12/22/bd6e1749-1638-46a7-aedd-d1ea4a7377f3_10774_4.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2025/12/22/f91f985c-68b4-4763-8070-80e327a8703e_10774_5.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2025/12/22/95c6945d-00e0-4270-8639-49f53cb90f50_10774_6.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2025/12/22/77a77b8f-53b4-49bc-8c82-94d6f46bb323_10774_7.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2025/12/22/d071f0e4-90cc-426f-8296-36fd91f208d5_10774_8.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2025/12/22/cf2d9c09-ddc4-42e3-93ef-4c6aa07ef82f_10774_9.png"
+                                                ],
+                                                "listingVariant": false,
+                                                "superSaver": false,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "1062",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "1062",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "53.1/kg",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "0",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": []
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Atta",
+                                                "dimensions": {
+                                                    "lengthInCm": 20000,
+                                                    "widthInCm": 1,
+                                                    "heightInCm": 1,
+                                                    "volumeInCc": 20000
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 3,
+                                                    "quantityLimitBreachedMessage": "Only 3 unit(s) of this item can be added per order."
+                                                },
+                                                "inventory": {
+                                                    "inStock": true,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 20000,
+                                                "volumetricWeight": 0,
+                                                "subCategoryType": "Wheat Atta",
+                                                "secondaryQuantityDescription": "",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "Stone-ground whole wheat flour",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2025/12/22/0002952f-af10-4078-ae52-72317a4c3bb4_10774_1.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2025/12/22/c7b8e081-d008-4415-a8cb-406b31810d10_10774_2.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2025/12/22/20181095-9063-4e10-95ad-83e13257df3b_10774_3.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2025/12/22/bd6e1749-1638-46a7-aedd-d1ea4a7377f3_10774_4.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2025/12/22/f91f985c-68b4-4763-8070-80e327a8703e_10774_5.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2025/12/22/95c6945d-00e0-4270-8639-49f53cb90f50_10774_6.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2025/12/22/77a77b8f-53b4-49bc-8c82-94d6f46bb323_10774_7.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2025/12/22/d071f0e4-90cc-426f-8296-36fd91f208d5_10774_8.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2025/12/22/cf2d9c09-ddc4-42e3-93ef-4c6aa07ef82f_10774_9.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [],
+                                                "rating": {
+                                                    "value": "4.5",
+                                                    "valueColor": "positive",
+                                                    "count": "18.7k",
+                                                    "backgroundColor": "#DFF9EE",
+                                                    "bgGradient": null,
+                                                    "ratingIconColor": "",
+                                                    "ratingCountTextColor": "",
+                                                    "ratingFontName": "FONT_NAME_INVALID",
+                                                    "ratingCountFontName": "FONT_NAME_INVALID"
+                                                },
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [],
+                                                "superCategory": "Atta, Rice and Dals",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            },
+                                            {
+                                                "skuId": "D6GPSWKF5B",
+                                                "spinId": "ZYG3M5C66C",
+                                                "quantityDescription": "10 kg",
+                                                "displayName": "Fortune Chakki Fresh Atta",
+                                                "brandName": "Fortune",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/CIW/2025/12/22/0002952f-af10-4078-ae52-72317a4c3bb4_10774_1.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2025/12/22/c7b8e081-d008-4415-a8cb-406b31810d10_10774_2.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2025/12/22/20181095-9063-4e10-95ad-83e13257df3b_10774_3.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2025/12/22/bd6e1749-1638-46a7-aedd-d1ea4a7377f3_10774_4.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2025/12/22/f91f985c-68b4-4763-8070-80e327a8703e_10774_5.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2025/12/22/95c6945d-00e0-4270-8639-49f53cb90f50_10774_6.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2025/12/22/77a77b8f-53b4-49bc-8c82-94d6f46bb323_10774_7.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2025/12/22/d071f0e4-90cc-426f-8296-36fd91f208d5_10774_8.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2025/12/22/cf2d9c09-ddc4-42e3-93ef-4c6aa07ef82f_10774_9.png"
+                                                ],
+                                                "listingVariant": true,
+                                                "superSaver": false,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "531",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "531",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "53.1/kg",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "0",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": []
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Atta",
+                                                "dimensions": {
+                                                    "lengthInCm": 20000,
+                                                    "widthInCm": 1,
+                                                    "heightInCm": 1,
+                                                    "volumeInCc": 20000
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 2,
+                                                    "quantityLimitBreachedMessage": "Only 2 unit(s) of this item can be added per order."
+                                                },
+                                                "inventory": {
+                                                    "inStock": true,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 10000,
+                                                "volumetricWeight": 0,
+                                                "subCategoryType": "Wheat Atta",
+                                                "secondaryQuantityDescription": "",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "Stone-ground whole wheat flour",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2025/12/22/0002952f-af10-4078-ae52-72317a4c3bb4_10774_1.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2025/12/22/c7b8e081-d008-4415-a8cb-406b31810d10_10774_2.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2025/12/22/20181095-9063-4e10-95ad-83e13257df3b_10774_3.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2025/12/22/bd6e1749-1638-46a7-aedd-d1ea4a7377f3_10774_4.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2025/12/22/f91f985c-68b4-4763-8070-80e327a8703e_10774_5.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2025/12/22/95c6945d-00e0-4270-8639-49f53cb90f50_10774_6.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2025/12/22/77a77b8f-53b4-49bc-8c82-94d6f46bb323_10774_7.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2025/12/22/d071f0e4-90cc-426f-8296-36fd91f208d5_10774_8.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2025/12/22/cf2d9c09-ddc4-42e3-93ef-4c6aa07ef82f_10774_9.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [],
+                                                "rating": {
+                                                    "value": "4.5",
+                                                    "valueColor": "positive",
+                                                    "count": "18.7k",
+                                                    "backgroundColor": "#DFF9EE",
+                                                    "bgGradient": null,
+                                                    "ratingIconColor": "",
+                                                    "ratingCountTextColor": "",
+                                                    "ratingFontName": "FONT_NAME_INVALID",
+                                                    "ratingCountFontName": "FONT_NAME_INVALID"
+                                                },
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [],
+                                                "superCategory": "Atta, Rice and Dals",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            }
+                                        ],
+                                        "badges": [],
+                                        "source": "",
+                                        "analytics": {
+                                            "screenName": "",
+                                            "context": "{\"itemId\":\"D6GPSWKF5B\",\"parentPid\":\"9I9ERD1O50\",\"slotAvailability\":true}",
+                                            "objectValue": "",
+                                            "impressionObjectName": "item-impression",
+                                            "clickObjectName": "click-item",
+                                            "attributionContext": "",
+                                            "extraFields": {
+                                                "skuAvailable": "true",
+                                                "storeIDflag": "PRIMARY"
+                                            },
+                                            "position": 0
+                                        },
+                                        "productId": "8MU2RANAER",
+                                        "showQuantity": false,
+                                        "adTrackingContext": "",
+                                        "parentProductId": "1V2PZVRPFW",
+                                        "listingVariantInfo": null,
+                                        "imageBackground": null,
+                                        "viewSimilarCta": null,
+                                        "callouts": [],
+                                        "overlayImageText": "",
+                                        "type": "PRODUCT_TYPE_INVALID",
+                                        "itemCustomization": null
+                                    },
+                                    {
+                                        "displayName": "Fortune Chakki Fresh Atta",
+                                        "brand": "Fortune",
+                                        "inStock": true,
+                                        "isAvail": true,
+                                        "variations": [
+                                            {
+                                                "skuId": "HAIVZ2CC3B",
+                                                "spinId": "588DU2Y6OH",
+                                                "quantityDescription": "5 kg x 2",
+                                                "displayName": "Fortune Chakki Fresh Atta",
+                                                "brandName": "Fortune",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/CIW/2025/12/22/1e8f4348-dcd8-4eec-9886-867adecd2bda_3727_1.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2025/12/22/1a046c7a-1652-4f9a-964f-923ea6a79668_3727_2.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2025/12/22/0a6f17c7-41f8-47fe-a865-c7475e30e43a_3727_3.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2025/12/22/a3986390-919f-4b53-84bb-c4305349ca8c_3727_4.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2025/12/22/f5ad5aad-3ae8-456d-90c4-963b3489d419_3727_5.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2025/12/22/27205ccb-c14e-40f0-8abc-ad45cec58343_3727_6.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2025/12/22/77a77b8f-53b4-49bc-8c82-94d6f46bb323_10774_7.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2025/12/22/d071f0e4-90cc-426f-8296-36fd91f208d5_10774_8.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2025/12/22/b9d468ac-204e-4568-a1c9-abc505bd4cf3_3727_9.png"
+                                                ],
+                                                "listingVariant": false,
+                                                "superSaver": false,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "554",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "548",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "54.8/kg",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "6",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "1% OFF",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": [
+                                                            {
+                                                                "text": "1% OFF",
+                                                                "textColor": "colorPositive"
+                                                            }
+                                                        ]
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Atta",
+                                                "dimensions": {
+                                                    "lengthInCm": 10000,
+                                                    "widthInCm": 1,
+                                                    "heightInCm": 1,
+                                                    "volumeInCc": 10000
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 2,
+                                                    "quantityLimitBreachedMessage": "That\u2019s all we have in stock at the moment!"
+                                                },
+                                                "inventory": {
+                                                    "inStock": true,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 10000,
+                                                "volumetricWeight": 0,
+                                                "subCategoryType": "Wheat Atta",
+                                                "secondaryQuantityDescription": "",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "Traditional whole wheat flour for soft rotis",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2025/12/22/1e8f4348-dcd8-4eec-9886-867adecd2bda_3727_1.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2025/12/22/1a046c7a-1652-4f9a-964f-923ea6a79668_3727_2.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2025/12/22/0a6f17c7-41f8-47fe-a865-c7475e30e43a_3727_3.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2025/12/22/a3986390-919f-4b53-84bb-c4305349ca8c_3727_4.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2025/12/22/f5ad5aad-3ae8-456d-90c4-963b3489d419_3727_5.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2025/12/22/27205ccb-c14e-40f0-8abc-ad45cec58343_3727_6.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2025/12/22/77a77b8f-53b4-49bc-8c82-94d6f46bb323_10774_7.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2025/12/22/d071f0e4-90cc-426f-8296-36fd91f208d5_10774_8.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2025/12/22/b9d468ac-204e-4568-a1c9-abc505bd4cf3_3727_9.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [],
+                                                "rating": {
+                                                    "value": "4.5",
+                                                    "valueColor": "positive",
+                                                    "count": "42.4k",
+                                                    "backgroundColor": "#DFF9EE",
+                                                    "bgGradient": null,
+                                                    "ratingIconColor": "",
+                                                    "ratingCountTextColor": "",
+                                                    "ratingFontName": "FONT_NAME_INVALID",
+                                                    "ratingCountFontName": "FONT_NAME_INVALID"
+                                                },
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [],
+                                                "superCategory": "Atta, Rice and Dals",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            },
+                                            {
+                                                "skuId": "CMCU9QHK61",
+                                                "spinId": "8IFB628KOV",
+                                                "quantityDescription": "5 kg",
+                                                "displayName": "Fortune Chakki Fresh Atta",
+                                                "brandName": "Fortune",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/CIW/2025/12/22/1e8f4348-dcd8-4eec-9886-867adecd2bda_3727_1.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2025/12/22/1a046c7a-1652-4f9a-964f-923ea6a79668_3727_2.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2025/12/22/0a6f17c7-41f8-47fe-a865-c7475e30e43a_3727_3.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2025/12/22/a3986390-919f-4b53-84bb-c4305349ca8c_3727_4.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2025/12/22/f5ad5aad-3ae8-456d-90c4-963b3489d419_3727_5.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2025/12/22/27205ccb-c14e-40f0-8abc-ad45cec58343_3727_6.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2025/12/22/77a77b8f-53b4-49bc-8c82-94d6f46bb323_10774_7.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2025/12/22/d071f0e4-90cc-426f-8296-36fd91f208d5_10774_8.png",
+                                                    "NI_CATALOG/IMAGES/CIW/2025/12/22/b9d468ac-204e-4568-a1c9-abc505bd4cf3_3727_9.png"
+                                                ],
+                                                "listingVariant": true,
+                                                "superSaver": false,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "277",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "277",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "55.4/kg",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "0",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": []
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Atta",
+                                                "dimensions": {
+                                                    "lengthInCm": 10000,
+                                                    "widthInCm": 1,
+                                                    "heightInCm": 1,
+                                                    "volumeInCc": 10000
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 5,
+                                                    "quantityLimitBreachedMessage": "That\u2019s all we have in stock at the moment!"
+                                                },
+                                                "inventory": {
+                                                    "inStock": true,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 5000,
+                                                "volumetricWeight": 0,
+                                                "subCategoryType": "Wheat Atta",
+                                                "secondaryQuantityDescription": "",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "Traditional whole wheat flour for soft rotis",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2025/12/22/1e8f4348-dcd8-4eec-9886-867adecd2bda_3727_1.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2025/12/22/1a046c7a-1652-4f9a-964f-923ea6a79668_3727_2.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2025/12/22/0a6f17c7-41f8-47fe-a865-c7475e30e43a_3727_3.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2025/12/22/a3986390-919f-4b53-84bb-c4305349ca8c_3727_4.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2025/12/22/f5ad5aad-3ae8-456d-90c4-963b3489d419_3727_5.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2025/12/22/27205ccb-c14e-40f0-8abc-ad45cec58343_3727_6.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2025/12/22/77a77b8f-53b4-49bc-8c82-94d6f46bb323_10774_7.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2025/12/22/d071f0e4-90cc-426f-8296-36fd91f208d5_10774_8.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/CIW/2025/12/22/b9d468ac-204e-4568-a1c9-abc505bd4cf3_3727_9.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [],
+                                                "rating": {
+                                                    "value": "4.5",
+                                                    "valueColor": "positive",
+                                                    "count": "42.4k",
+                                                    "backgroundColor": "#DFF9EE",
+                                                    "bgGradient": null,
+                                                    "ratingIconColor": "",
+                                                    "ratingCountTextColor": "",
+                                                    "ratingFontName": "FONT_NAME_INVALID",
+                                                    "ratingCountFontName": "FONT_NAME_INVALID"
+                                                },
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [],
+                                                "superCategory": "Atta, Rice and Dals",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            }
+                                        ],
+                                        "badges": [],
+                                        "source": "",
+                                        "analytics": {
+                                            "screenName": "",
+                                            "context": "{\"itemId\":\"CMCU9QHK61\",\"parentPid\":\"9I9ERD1O50\",\"slotAvailability\":true}",
+                                            "objectValue": "",
+                                            "impressionObjectName": "item-impression",
+                                            "clickObjectName": "click-item",
+                                            "attributionContext": "",
+                                            "extraFields": {
+                                                "skuAvailable": "true",
+                                                "storeIDflag": "PRIMARY"
+                                            },
+                                            "position": 0
+                                        },
+                                        "productId": "MW5MP8UE57",
+                                        "showQuantity": false,
+                                        "adTrackingContext": "",
+                                        "parentProductId": "S0PKTQJRH4",
+                                        "listingVariantInfo": null,
+                                        "imageBackground": null,
+                                        "viewSimilarCta": null,
+                                        "callouts": [],
+                                        "overlayImageText": "",
+                                        "type": "PRODUCT_TYPE_INVALID",
+                                        "itemCustomization": null
+                                    },
+                                    {
+                                        "displayName": "Natureland Organics Whole Wheat Flour",
+                                        "brand": "Natureland Organics",
+                                        "inStock": true,
+                                        "isAvail": true,
+                                        "variations": [
+                                            {
+                                                "skuId": "N0PPSSC19M",
+                                                "spinId": "95CK411O7V",
+                                                "quantityDescription": "3 kg x 2",
+                                                "displayName": "Natureland Organics Whole Wheat Flour",
+                                                "brandName": "Natureland Organics",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/ciw/2026/7/31/a4ea0fe9-ccee-4f08-9e8e-fceb51872ceb_0WheatFlour3kg_MN_f15a6ac8-2e4b-421c-a684-fa15a662edde.jpg",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/7/7/7264360f-f795-4211-8e46-357d974f8f04_UKASJ81V7O_1_857c4c9e-edce-4b55-8e5d-baff98924755.png",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/7/7/dc86c504-94cc-4f3b-9fda-34f195b70c4f_UKASJ81V7O_2_9ab69a87-0d4e-4c32-98b5-62a2c1ba1899.png",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/7/7/aa091e99-6fd3-4c4c-bd70-d5569d158b9b_UKASJ81V7O_3_2c676090-a0d1-433e-8499-19e8e0757bba.png",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/7/7/17378d51-2077-4803-bce7-bd8e3c7e58e9_UKASJ81V7O_4_542a09ef-b5aa-4698-8899-fcc6db4c8846.png",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/7/7/f7b75a89-c506-4cf9-900f-fd596d5bc028_UKASJ81V7O_5_bcc824d9-8f74-4e89-9914-f9ec1a564439.png",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/7/7/c1a43f6d-c7c0-436d-9dd2-50ba834506c5_UKASJ81V7O_6_0aaea01d-0fc6-4d9b-8708-e42228104962.png",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/7/7/551e8db7-89f5-427d-bbb1-b4219a5c2f76_UKASJ81V7O_7_632744d7-e0b6-4b3f-a17d-363d9ea18642.png"
+                                                ],
+                                                "listingVariant": false,
+                                                "superSaver": true,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "496",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "380",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "63.3/kg",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "116",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "23% OFF",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": [
+                                                            {
+                                                                "text": "23% OFF",
+                                                                "textColor": "colorPositive"
+                                                            }
+                                                        ]
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Atta",
+                                                "dimensions": {
+                                                    "lengthInCm": 33,
+                                                    "widthInCm": 46,
+                                                    "heightInCm": 8,
+                                                    "volumeInCc": 12144
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 1,
+                                                    "quantityLimitBreachedMessage": "That\u2019s all we have in stock at the moment!"
+                                                },
+                                                "inventory": {
+                                                    "inStock": true,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 6000,
+                                                "volumetricWeight": 0,
+                                                "subCategoryType": "Wheat Atta",
+                                                "secondaryQuantityDescription": "",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "Stone-ground organic atta for soft rotis",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/7/31/a4ea0fe9-ccee-4f08-9e8e-fceb51872ceb_0WheatFlour3kg_MN_f15a6ac8-2e4b-421c-a684-fa15a662edde.jpg",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/7/7/7264360f-f795-4211-8e46-357d974f8f04_UKASJ81V7O_1_857c4c9e-edce-4b55-8e5d-baff98924755.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/7/7/dc86c504-94cc-4f3b-9fda-34f195b70c4f_UKASJ81V7O_2_9ab69a87-0d4e-4c32-98b5-62a2c1ba1899.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/7/7/aa091e99-6fd3-4c4c-bd70-d5569d158b9b_UKASJ81V7O_3_2c676090-a0d1-433e-8499-19e8e0757bba.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/7/7/17378d51-2077-4803-bce7-bd8e3c7e58e9_UKASJ81V7O_4_542a09ef-b5aa-4698-8899-fcc6db4c8846.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/7/7/f7b75a89-c506-4cf9-900f-fd596d5bc028_UKASJ81V7O_5_bcc824d9-8f74-4e89-9914-f9ec1a564439.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/7/7/c1a43f6d-c7c0-436d-9dd2-50ba834506c5_UKASJ81V7O_6_0aaea01d-0fc6-4d9b-8708-e42228104962.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/7/7/551e8db7-89f5-427d-bbb1-b4219a5c2f76_UKASJ81V7O_7_632744d7-e0b6-4b3f-a17d-363d9ea18642.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [],
+                                                "rating": {
+                                                    "value": "4.3",
+                                                    "valueColor": "positive",
+                                                    "count": "911",
+                                                    "backgroundColor": "#DFF9EE",
+                                                    "bgGradient": null,
+                                                    "ratingIconColor": "",
+                                                    "ratingCountTextColor": "",
+                                                    "ratingFontName": "FONT_NAME_INVALID",
+                                                    "ratingCountFontName": "FONT_NAME_INVALID"
+                                                },
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [],
+                                                "superCategory": "Atta, Rice and Dals",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            },
+                                            {
+                                                "skuId": "FSR12II6C0",
+                                                "spinId": "UKASJ81V7O",
+                                                "quantityDescription": "3 kg",
+                                                "displayName": "Natureland Organics Whole Wheat Flour",
+                                                "brandName": "Natureland Organics",
+                                                "imageIds": [
+                                                    "NI_CATALOG/IMAGES/ciw/2026/7/31/a4ea0fe9-ccee-4f08-9e8e-fceb51872ceb_0WheatFlour3kg_MN_f15a6ac8-2e4b-421c-a684-fa15a662edde.jpg",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/7/7/7264360f-f795-4211-8e46-357d974f8f04_UKASJ81V7O_1_857c4c9e-edce-4b55-8e5d-baff98924755.png",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/7/7/dc86c504-94cc-4f3b-9fda-34f195b70c4f_UKASJ81V7O_2_9ab69a87-0d4e-4c32-98b5-62a2c1ba1899.png",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/7/7/aa091e99-6fd3-4c4c-bd70-d5569d158b9b_UKASJ81V7O_3_2c676090-a0d1-433e-8499-19e8e0757bba.png",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/7/7/17378d51-2077-4803-bce7-bd8e3c7e58e9_UKASJ81V7O_4_542a09ef-b5aa-4698-8899-fcc6db4c8846.png",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/7/7/f7b75a89-c506-4cf9-900f-fd596d5bc028_UKASJ81V7O_5_bcc824d9-8f74-4e89-9914-f9ec1a564439.png",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/7/7/c1a43f6d-c7c0-436d-9dd2-50ba834506c5_UKASJ81V7O_6_0aaea01d-0fc6-4d9b-8708-e42228104962.png",
+                                                    "NI_CATALOG/IMAGES/ciw/2026/7/7/551e8db7-89f5-427d-bbb1-b4219a5c2f76_UKASJ81V7O_7_632744d7-e0b6-4b3f-a17d-363d9ea18642.png"
+                                                ],
+                                                "listingVariant": true,
+                                                "superSaver": false,
+                                                "price": {
+                                                    "mrp": {
+                                                        "currencyCode": "INR",
+                                                        "units": "248",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerPrice": {
+                                                        "currencyCode": "INR",
+                                                        "units": "195",
+                                                        "nanos": 0
+                                                    },
+                                                    "unitLevelPrice": "65/kg",
+                                                    "discountValue": {
+                                                        "currencyCode": "INR",
+                                                        "units": "53",
+                                                        "nanos": 0
+                                                    },
+                                                    "offerApplied": {
+                                                        "listingDescription": "21% OFF",
+                                                        "superOffer": false,
+                                                        "movThreshold": 0,
+                                                        "offerHighlights": [
+                                                            {
+                                                                "text": "21% OFF",
+                                                                "textColor": "colorPositive"
+                                                            }
+                                                        ]
+                                                    },
+                                                    "maxSaverPrice": null,
+                                                    "flashSalePriceDetails": null,
+                                                    "salePrice": null
+                                                },
+                                                "category": "Atta",
+                                                "dimensions": {
+                                                    "lengthInCm": 33,
+                                                    "widthInCm": 23,
+                                                    "heightInCm": 8,
+                                                    "volumeInCc": 6072
+                                                },
+                                                "slotInfo": {
+                                                    "isAvail": true,
+                                                    "message": ""
+                                                },
+                                                "cartAllowedQuantity": {
+                                                    "allowedQuantity": 3,
+                                                    "quantityLimitBreachedMessage": "That\u2019s all we have in stock at the moment!"
+                                                },
+                                                "inventory": {
+                                                    "inStock": true,
+                                                    "lowStockText": ""
+                                                },
+                                                "weightInGrams": 3000,
+                                                "volumetricWeight": 0,
+                                                "subCategoryType": "Wheat Atta",
+                                                "secondaryQuantityDescription": "",
+                                                "podId": "1397624",
+                                                "couponLessOffers": [],
+                                                "shortDescription": "Stone-ground organic atta for soft rotis",
+                                                "externalPharmacyItem": false,
+                                                "rxRequired": false,
+                                                "variationTags": [],
+                                                "medias": [
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/7/31/a4ea0fe9-ccee-4f08-9e8e-fceb51872ceb_0WheatFlour3kg_MN_f15a6ac8-2e4b-421c-a684-fa15a662edde.jpg",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/7/7/7264360f-f795-4211-8e46-357d974f8f04_UKASJ81V7O_1_857c4c9e-edce-4b55-8e5d-baff98924755.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/7/7/dc86c504-94cc-4f3b-9fda-34f195b70c4f_UKASJ81V7O_2_9ab69a87-0d4e-4c32-98b5-62a2c1ba1899.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/7/7/aa091e99-6fd3-4c4c-bd70-d5569d158b9b_UKASJ81V7O_3_2c676090-a0d1-433e-8499-19e8e0757bba.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/7/7/17378d51-2077-4803-bce7-bd8e3c7e58e9_UKASJ81V7O_4_542a09ef-b5aa-4698-8899-fcc6db4c8846.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/7/7/f7b75a89-c506-4cf9-900f-fd596d5bc028_UKASJ81V7O_5_bcc824d9-8f74-4e89-9914-f9ec1a564439.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/7/7/c1a43f6d-c7c0-436d-9dd2-50ba834506c5_UKASJ81V7O_6_0aaea01d-0fc6-4d9b-8708-e42228104962.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    },
+                                                    {
+                                                        "id": "NI_CATALOG/IMAGES/ciw/2026/7/7/551e8db7-89f5-427d-bbb1-b4219a5c2f76_UKASJ81V7O_7_632744d7-e0b6-4b3f-a17d-363d9ea18642.png",
+                                                        "thumbnailId": "",
+                                                        "type": "MEDIA_TYPE_IMAGE",
+                                                        "aspectRatio": null
+                                                    }
+                                                ],
+                                                "attributeTags": [],
+                                                "rating": {
+                                                    "value": "4.3",
+                                                    "valueColor": "positive",
+                                                    "count": "911",
+                                                    "backgroundColor": "#DFF9EE",
+                                                    "bgGradient": null,
+                                                    "ratingIconColor": "",
+                                                    "ratingCountTextColor": "",
+                                                    "ratingFontName": "FONT_NAME_INVALID",
+                                                    "ratingCountFontName": "FONT_NAME_INVALID"
+                                                },
+                                                "sla": null,
+                                                "vegClassifier": "VEG_CLASSIFIER_INVALID",
+                                                "emiInfo": null,
+                                                "aiAttributeTags": [],
+                                                "isWishlisted": false,
+                                                "offerCallouts": [],
+                                                "stealDealInfo": null,
+                                                "offerPanels": [],
+                                                "superCategory": "Atta, Rice and Dals",
+                                                "loudCallout": null,
+                                                "prebookInfo": null,
+                                                "isSwitchItem": false,
+                                                "styleAttributes": null,
+                                                "kycRequired": false
+                                            }
+                                        ],
+                                        "badges": [],
+                                        "source": "",
+                                        "analytics": {
+                                            "screenName": "",
+                                            "context": "{\"itemId\":\"FSR12II6C0\",\"parentPid\":\"9I9ERD1O50\",\"slotAvailability\":true}",
+                                            "objectValue": "",
+                                            "impressionObjectName": "item-impression",
+                                            "clickObjectName": "click-item",
+                                            "attributionContext": "",
+                                            "extraFields": {
+                                                "skuAvailable": "true",
+                                                "storeIDflag": "PRIMARY"
+                                            },
+                                            "position": 0
+                                        },
+                                        "productId": "DAPBIFTIBP",
+                                        "showQuantity": false,
+                                        "adTrackingContext": "",
+                                        "parentProductId": "G9U8P2HVJ3",
+                                        "listingVariantInfo": null,
+                                        "imageBackground": null,
+                                        "viewSimilarCta": null,
+                                        "callouts": [],
+                                        "overlayImageText": "",
+                                        "type": "PRODUCT_TYPE_INVALID",
+                                        "itemCustomization": null
+                                    }
+                                ],
+                                "itemStyle": {
+                                    "width": {
+                                        "type": "TYPE_RELATIVE",
+                                        "value": 0.333,
+                                        "reference": "RELATIVE_DIMENSION_REFERENCE_CONTAINER_WIDTH"
+                                    },
+                                    "height": {
+                                        "type": "TYPE_RELATIVE",
+                                        "value": 1,
+                                        "reference": "RELATIVE_DIMENSION_REFERENCE_WIDTH"
+                                    }
+                                },
+                                "themedItemStyle": null,
+                                "themeType": "THEME_TYPE_INVALID",
+                                "variantAttributes": null,
+                                "macro": [],
+                                "anchorTag": null,
+                                "itemPlaceholder": null,
+                                "cta": null,
+                                "refreshConfig": null,
+                                "callout": null,
+                                "styleAttributes": null
+                            }
+                        },
+                        "footer": null,
+                        "meta": null,
+                        "analytics": {
+                            "screenName": "",
+                            "context": "{\"parentPid\":\"9I9ERD1O50\"}",
+                            "objectValue": "",
+                            "impressionObjectName": "impression-menu-widget",
+                            "clickObjectName": "click-cta",
+                            "attributionContext": "",
+                            "extraFields": {
+                                "collectionId": "95131",
+                                "widgetId": "271015"
+                            },
+                            "position": 0
+                        },
+                        "animation": null,
+                        "scrollAnchor": null,
+                        "frequencyCapping": null,
+                        "entityId": "271015",
+                        "entityType": "IM_WIDGET",
+                        "showArrow": false,
+                        "showScrollIndicator": false,
+                        "disableEntranceAnimation": false,
+                        "scrollIndicatorConfig": null,
+                        "exploreMore": null
+                    },
+                    "relevance": null
+                }
+            },
+            {
+                "card": {
+                    "card": {
+                        "@type": "type.googleapis.com/swiggy.im.v1.InfoCard",
+                        "title": "Seller Details",
+                        "description": "<p>Seller Name: Swinsta Ent Pvt Ltd - Dharampeth<br>FSSAI Number: 11525056000034<br>Address: Gf,CTS No. 135, Village Pandhrabodi, Nagpur, Maharashtra, 440010<br><br>Customer Care: instamart.support@swiggy.in</p>",
+                        "expand": true,
+                        "viewType": "VIEW_TYPE_OUTER",
+                        "analytics": null,
+                        "additionalInfo": [],
+                        "styling": null
+                    },
+                    "relevance": null
+                }
+            },
+            {
+                "card": {
+                    "card": {
+                        "@type": "type.googleapis.com/swiggy.im.v1.InfoCard",
+                        "title": "Other Information",
+                        "description": "<p>Country Of Origin: India. The Shelf life of this product is 90 days from the date of manufacture or packed by.The image(s) shown are representative of the actual product. While every effort has been made to maintain accurate and up to date product related content, it is recommended to read product labels, batch and manufacturing/packing details along with warnings and directions before using or consuming a packed product. For other products or any additional information, please contact the seller and in case you wish to contact the manufacturer/packer, the address mentioned on the product label should be used.</p>",
+                        "expand": true,
+                        "viewType": "VIEW_TYPE_OUTER",
+                        "analytics": null,
+                        "additionalInfo": [],
+                        "styling": null
+                    },
+                    "relevance": null
+                }
+            }
+        ],
+        "communication": null,
+        "firstOffsetRequest": true,
+        "ribbons": [],
+        "cacheExpiryTime": 300,
+        "nextFetch": 0,
+        "configs": {
+            "IM_PAGE_CONFIGS": {
+                "configInfo": [
+                    {
+                        "card": {
+                            "@type": "type.googleapis.com/swiggy.im.v1.PageConfigs",
+                            "serviceabilityStatus": "",
+                            "serviceabilityType": "",
+                            "layoutId": 31250,
+                            "podDetails": {
+                                "podId": "1397624",
+                                "cartConstraints": {
+                                    "maxAllowedItemCount": 200,
+                                    "maxAllowedWeightInGrams": 38000,
+                                    "maxAllowedVolumeInCc": 100000,
+                                    "bulkCartConstraints": {
+                                        "minItemCount": 200,
+                                        "minWeightInGrams": 15000
+                                    }
+                                },
+                                "priority": "PRIORITY_INVALID",
+                                "serviceabilityDetails": null,
+                                "bucketId": "",
+                                "itemFulfilmentPriority": 0
+                            },
+                            "podDetailsList": [
+                                {
+                                    "podId": "1397624",
+                                    "cartConstraints": {
+                                        "maxAllowedItemCount": 200,
+                                        "maxAllowedWeightInGrams": 38000,
+                                        "maxAllowedVolumeInCc": 100000,
+                                        "bulkCartConstraints": {
+                                            "minItemCount": 200,
+                                            "minWeightInGrams": 15000
+                                        }
+                                    },
+                                    "priority": "PRIORITY_PRIMARY",
+                                    "serviceabilityDetails": null,
+                                    "bucketId": "",
+                                    "itemFulfilmentPriority": 0
+                                }
+                            ],
+                            "discountInfo": null,
+                            "showImLauncherDialog": false,
+                            "metaInfo": "",
+                            "showAiSearchResults": false,
+                            "contextualDiscoveryWidgetShownOnSrp": false,
+                            "cartConstraints": {
+                                "maxAllowedItemCount": 200,
+                                "maxAllowedWeightInGrams": 38000,
+                                "maxAllowedVolumeInCc": 100000,
+                                "bulkCartConstraints": {
+                                    "minItemCount": 200,
+                                    "minWeightInGrams": 15000
+                                }
+                            },
+                            "featureFlags": null,
+                            "printDetails": null,
+                            "encodedLoyaltyCtx": "",
+                            "themeConfig": null,
+                            "widgetPaginationState": "",
+                            "userPassDetails": null,
+                            "eligibleForTobaccoHalfCard": false,
+                            "aiSearchEligible": false,
+                            "bxgyVersion": "BXGY_VERSION_INVALID"
+                        },
+                        "relevance": null
+                    }
+                ]
+            }
+        },
+        "hasFooter": false,
+        "encodedIrctcInfo": "",
+        "searchResultsOffset": "0",
+        "isOnboarded": false,
+        "poiType": "",
+        "analytics": null,
+        "requestId": "5dfc620a-42a2-4c42-bf90-40ba1b0eaf4b",
+        "statusCode": 0
+    },
+    "statusCode": 0
+}
