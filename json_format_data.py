@@ -33,13 +33,17 @@ def load_data():
             for k in new_id:
                 skuid = k.get('skuId')
                 spinId = k.get('spinId')
-                variations = {'skuId': skuid,'spinId': spinId}
-                 
-            # print(variations)
+                all_img = k.get('imageIds')
+                variations = {'skuId': skuid,'spinId': spinId,"Images": all_img}
+                # print(variations)
+        
+            for media_img in new_id:
+                for new_img in media_img.get('medias',[]):
+                    old_img = new_img.get('id')
+                    media_image = {"Images": old_img}
+            # print(media_image)
 
 
-# data.cards[0].card.card.gridElements.infoWithStyle.items[0].variations[0].imageIds
-# data.cards[0].card.card.gridElements.infoWithStyle.items[0].variations[0].medias[0].id
             for price in new_id:
                 mrp = price.get('price').get('mrp').get('units')
                 offerPrice = price.get('price').get('offerPrice').get('units')
@@ -69,6 +73,7 @@ def load_data():
             add_data = {
                 "Items": output_detail,
                 "variations": variations,
+                "Media": media_image,
                 "price": price_dict,
                 "category": category,
                 "rating": rating
@@ -78,7 +83,7 @@ def load_data():
             # print(new_data)
 
         new_dict = {"Items": new_data}
-        print(new_dict)
+        # print(new_dict)
         
 
     new_file = f"D:/Python Program/29thDec/new_output.json"
